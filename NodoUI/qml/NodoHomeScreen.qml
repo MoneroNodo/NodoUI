@@ -80,7 +80,7 @@ Item {
             anchors.left: mainAppWindowRectangle.left
             anchors.leftMargin: 0
             height: NodoSystem.topMenuButtonHeight
-            implicitWidth: 1450//newsButton.x + newsButton.width
+            implicitWidth: 1460//newsButton.x + newsButton.width
 
             background: Rectangle {
                 color: "black"
@@ -137,7 +137,6 @@ Item {
                 anchors.leftMargin: NodoSystem.nodoTopMargin
                 height: NodoSystem.topMenuButtonHeight
                 text: qsTr("LWS")
-                width: 150//nodeButton.width
                 font.pixelSize: NodoSystem.topMenuButtonFontSize
                 // enabled: syncInfo.getSyncPercentage() == 100
                 onClicked: {
