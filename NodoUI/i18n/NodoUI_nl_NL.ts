@@ -45,19 +45,19 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="105"/>
         <source>Flip Display</source>
-        <translation type="unfinished"></translation>
+        <translation>Flip-display</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="175"/>
         <source>Sync Dot</source>
-        <translation type="unfinished"></translation>
+        <translation>Sync Dot</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="526"/>
         <source>News</source>
-        <translation type="unfinished"></translation>
+        <translation>Nieuws</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -66,7 +66,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="444"/>
         <source>Price Ticker</source>
-        <translation type="unfinished"></translation>
+        <translation>Prijsticker</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -74,7 +74,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Classic</source>
-        <translation type="unfinished"></translation>
+        <translation>Analoge klok Classic</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -82,7 +82,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Modern</source>
-        <translation type="unfinished"></translation>
+        <translation>Moderne analoge klok</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -90,7 +90,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Display Off</source>
-        <translation type="unfinished"></translation>
+        <translation>Scherm uit</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -98,17 +98,17 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>None</source>
-        <translation type="unfinished"></translation>
+        <translation>Geen</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="270"/>
         <source>Start after</source>
-        <translation type="unfinished"></translation>
+        <translation>Begin na</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="289"/>
         <source>minutes</source>
-        <translation type="unfinished">minuten</translation>
+        <translation>notulen</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="314"/>
@@ -118,12 +118,12 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="346"/>
         <source>Keyboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Toetsenbord</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="380"/>
         <source>24h Time</source>
-        <translation type="unfinished"></translation>
+        <translation>24-uursnotatie</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
@@ -138,7 +138,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="547"/>
         <source>MANAGE</source>
-        <translation type="unfinished"></translation>
+        <translation>BEHEREN</translation>
     </message>
     <message>
         <source>Keyboard Layout</source>
@@ -165,22 +165,22 @@
     <message>
         <location filename="../qml/DeviceLogsScreen.qml" line="28"/>
         <source>MONERO</source>
-        <translation type="unfinished"></translation>
+        <translation>MONERO</translation>
     </message>
     <message>
         <location filename="../qml/DeviceLogsScreen.qml" line="40"/>
         <source>NODOUI</source>
-        <translation type="unfinished"></translation>
+        <translation>NODOUI</translation>
     </message>
     <message>
         <location filename="../qml/DeviceLogsScreen.qml" line="53"/>
         <source>LWS</source>
-        <translation type="unfinished"></translation>
+        <translation>LWS</translation>
     </message>
     <message>
         <location filename="../qml/DeviceLogsScreen.qml" line="64"/>
         <source>KERNEL</source>
-        <translation type="unfinished"></translation>
+        <translation>KERNEL</translation>
     </message>
 </context>
 <context>
@@ -228,7 +228,7 @@
     <message>
         <location filename="../qml/DevicePinScreen.qml" line="29"/>
         <source>PIN SETTINGS</source>
-        <translation type="unfinished"></translation>
+        <translation>PIN-INSTELLINGEN</translation>
     </message>
 </context>
 <context>
@@ -246,12 +246,12 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="169"/>
         <source>CHANGE ADMIN PASSWORD</source>
-        <translation type="unfinished"></translation>
+        <translation>BEHEERDERSWACHTWOORD WIJZIGEN</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="293"/>
         <source>Confirm with PIN to change the password</source>
-        <translation type="unfinished"></translation>
+        <translation>Bevestig met je pincode om het wachtwoord te wijzigen</translation>
     </message>
     <message>
         <source>Old Password</source>
@@ -277,12 +277,12 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="47"/>
         <source>Change PIN and toggle device lock using PIN</source>
-        <translation type="unfinished"></translation>
+        <translation>PIN wijzigen en de apparaatvergrendeling met de PIN in- of uitschakelen</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="73"/>
         <source>Change Admin Password and toggle SSH for remote access</source>
-        <translation type="unfinished"></translation>
+        <translation>Het beheerderswachtwoord wijzigen en SSH in- of uitschakelen voor toegang op afstand</translation>
     </message>
     <message>
         <source>Shutdown</source>
@@ -291,7 +291,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="158"/>
         <source>Safe Shutdown</source>
-        <translation type="unfinished"></translation>
+        <translation>Veilig afsluiten</translation>
     </message>
     <message>
         <source>Recovery</source>
@@ -300,48 +300,48 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="29"/>
         <source>PIN SETTINGS</source>
-        <translation type="unfinished"></translation>
+        <translation>PIN-INSTELLINGEN</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="55"/>
         <source>ADMIN &amp; SSH</source>
-        <translation type="unfinished"></translation>
+        <translation>ADMIN &amp; SSH</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="81"/>
         <source>LOGS</source>
-        <translation type="unfinished"></translation>
+        <translation>LOGS</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="98"/>
         <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
-        <translation type="unfinished"></translation>
+        <translation>Logbestanden bekijken voor Monero Daemon, NodoUI, LWS en Kernel</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="106"/>
         <source>RESTART</source>
-        <translation type="unfinished"></translation>
+        <translation>OPNIEUW STARTEN</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="128"/>
         <source>Safe Restart</source>
-        <translation type="unfinished"></translation>
+        <translation>Veilige herstart</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="136"/>
         <source>SHUTDOWN</source>
-        <translation type="unfinished"></translation>
+        <translation>AFSLUITING</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="166"/>
         <location filename="../qml/DeviceSystemScreen.qml" line="231"/>
         <source>RECOVERY</source>
-        <translation type="unfinished"></translation>
+        <translation>HERSTEL</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="188"/>
         <source>Access recovery options</source>
-        <translation type="unfinished"></translation>
+        <translation>Toegang tot herstelopties</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="256"/>
@@ -351,27 +351,27 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="268"/>
         <source>Attempts to fix filesystem errors without deleting data.</source>
-        <translation type="unfinished"></translation>
+        <translation>Probeert fouten in het bestandssysteem te herstellen zonder gegevens te verwijderen.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="294"/>
         <source>Delete and resync blockchain</source>
-        <translation type="unfinished"></translation>
+        <translation>Blockchain verwijderen en opnieuw synchroniseren</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="306"/>
         <source>Also deletes all LWS data.</source>
-        <translation type="unfinished"></translation>
+        <translation>Hiermee worden ook alle LWS-gegevens verwijderd.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="332"/>
         <source>Factory Reset</source>
-        <translation type="unfinished"></translation>
+        <translation>Fabrieksinstellingen herstellen</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="344"/>
         <source>Reset all settings back to Factory defaults.</source>
-        <translation type="unfinished"></translation>
+        <translation>Alle instellingen terugzetten naar de fabrieksinstellingen.</translation>
     </message>
     <message>
         <source>Purge and resync blockchain</source>
@@ -381,7 +381,7 @@
         <location filename="../qml/DeviceSystemScreen.qml" line="354"/>
         <location filename="../qml/DeviceSystemScreen.qml" line="360"/>
         <source>START</source>
-        <translation type="unfinished"></translation>
+        <translation>START</translation>
     </message>
     <message>
         <source>Start</source>
@@ -397,17 +397,17 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="57"/>
         <source>UPDATE ALL</source>
-        <translation type="unfinished"></translation>
+        <translation>ALLES BIJWERKEN</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="81"/>
         <source>Force Updates, if found, this button will stay greyed out during the update process.</source>
-        <translation type="unfinished"></translation>
+        <translation>Updates geforceerd uitvoeren; indien er updates worden gevonden, blijft deze knop tijdens het updateproces grijs weergegeven.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="96"/>
         <source>AUTOMATIC UPDATES</source>
-        <translation type="unfinished"></translation>
+        <translation>AUTOMATISCHE UPDATES</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
@@ -432,12 +432,12 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="280"/>
         <source>Linux System</source>
-        <translation type="unfinished"></translation>
+        <translation>Linux-systeem</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
         <source>Updates will still run for Monero, LWS and MoneroPay.</source>
-        <translation type="unfinished"></translation>
+        <translation>Er zullen nog steeds updates worden uitgevoerd voor Monero, LWS en MoneroPay.</translation>
     </message>
 </context>
 <context>
@@ -484,7 +484,7 @@ Waarschuwing: Het stortingsadres is publiekelijk in te zien. Voor uw privacy, ge
     <message>
         <location filename="../qml/MoneroLWSActiveScreen.qml" line="58"/>
         <source>NONE</source>
-        <translation type="unfinished"></translation>
+        <translation>GEEN</translation>
     </message>
 </context>
 <context>
@@ -497,12 +497,12 @@ Waarschuwing: Het stortingsadres is publiekelijk in te zien. Voor uw privacy, ge
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="76"/>
         <source>RESCAN</source>
-        <translation type="unfinished"></translation>
+        <translation>OPNIEUW SCANNEN</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="102"/>
         <source>DEACTIVATE</source>
-        <translation type="unfinished"></translation>
+        <translation>UITSCHAKELEN</translation>
     </message>
     <message>
         <source>Deactivate</source>
@@ -523,12 +523,12 @@ Waarschuwing: Het stortingsadres is publiekelijk in te zien. Voor uw privacy, ge
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="78"/>
         <source>LIGHT WALLET SERVER ADDRESS</source>
-        <translation type="unfinished"></translation>
+        <translation>ADRES VAN DE LIGHT WALLET-SERVER</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="97"/>
         <source>Clearnet</source>
-        <translation type="unfinished"></translation>
+        <translation>Clearnet</translation>
     </message>
     <message>
         <source>Close</source>
@@ -539,33 +539,33 @@ Waarschuwing: Het stortingsadres is publiekelijk in te zien. Voor uw privacy, ge
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="134"/>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="163"/>
         <source>CLOSE</source>
-        <translation type="unfinished"></translation>
+        <translation>SLUITEN</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="126"/>
         <source>Tor</source>
-        <translation type="unfinished"></translation>
+        <translation>Tor</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="155"/>
         <source>I2P</source>
-        <translation type="unfinished"></translation>
+        <translation>I2P</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="180"/>
         <source>On your Light Wallet, enter a URL as Server Address. If your Light Wallet does not support wallet creation requests, manually add it below.</source>
-        <translation type="unfinished"></translation>
+        <translation>Voer in je Light Wallet een URL in als serveradres. Als je Light Wallet geen verzoeken voor het aanmaken van een wallet ondersteunt, voeg deze dan hieronder handmatig toe.</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="194"/>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="242"/>
         <source>ADD WALLET</source>
-        <translation type="unfinished"></translation>
+        <translation>PORTEMONNEE TOEVOEGEN</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="224"/>
         <source>Private View Key</source>
-        <translation type="unfinished"></translation>
+        <translation>Toegangscode voor de besloten vernissage</translation>
     </message>
     <message>
         <source>Private Viewkey</source>
@@ -574,7 +574,7 @@ Waarschuwing: Het stortingsadres is publiekelijk in te zien. Voor uw privacy, ge
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="265"/>
         <source>Adding wallets is not possible while the Monero Daemon is not synchronized.</source>
-        <translation type="unfinished"></translation>
+        <translation>Het is niet mogelijk om portemonnees toe te voegen zolang de Monero-daemon niet gesynchroniseerd is.</translation>
     </message>
     <message>
         <source>Add Account</source>
@@ -586,7 +586,7 @@ Waarschuwing: Het stortingsadres is publiekelijk in te zien. Voor uw privacy, ge
     <message>
         <location filename="../qml/MoneroLWSInactiveScreen.qml" line="57"/>
         <source>NONE</source>
-        <translation type="unfinished"></translation>
+        <translation>GEEN</translation>
     </message>
 </context>
 <context>
@@ -599,12 +599,12 @@ Waarschuwing: Het stortingsadres is publiekelijk in te zien. Voor uw privacy, ge
     <message>
         <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="68"/>
         <source>REACTIVATE</source>
-        <translation type="unfinished"></translation>
+        <translation>OPNIEUW ACTIVEREN</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="83"/>
         <source>DELETE</source>
-        <translation type="unfinished"></translation>
+        <translation>VERWIJDEREN</translation>
     </message>
     <message>
         <source>Reactivate</source>
@@ -620,7 +620,7 @@ Waarschuwing: Het stortingsadres is publiekelijk in te zien. Voor uw privacy, ge
     <message>
         <location filename="../qml/MoneroLWSMainScreen.qml" line="72"/>
         <source>ADD WALLET</source>
-        <translation type="unfinished"></translation>
+        <translation>PORTEMONNEE TOEVOEGEN</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSMainScreen.qml" line="92"/>
@@ -668,7 +668,7 @@ Waarschuwing: Het stortingsadres is publiekelijk in te zien. Voor uw privacy, ge
     <message>
         <location filename="../qml/MoneroPayPaymentsScreen.qml" line="67"/>
         <source>CLEAR ALL PAYMENTS</source>
-        <translation type="unfinished"></translation>
+        <translation>ALLE BETALINGEN WISSEN</translation>
     </message>
 </context>
 <context>
@@ -686,7 +686,7 @@ Waarschuwing: Het stortingsadres is publiekelijk in te zien. Voor uw privacy, ge
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="86"/>
         <source>Confirming</source>
-        <translation type="unfinished"></translation>
+        <translation>Bevestigen</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="89"/>
@@ -696,27 +696,27 @@ Waarschuwing: Het stortingsadres is publiekelijk in te zien. Voor uw privacy, ge
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="92"/>
         <source>Waiting</source>
-        <translation type="unfinished">Wachten</translation>
+        <translation>Wachten</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="131"/>
         <source>Address</source>
-        <translation type="unfinished">Adres</translation>
+        <translation>Adres</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="189"/>
         <source>CLEAR PAYMENT</source>
-        <translation type="unfinished"></translation>
+        <translation>BETALING VOLTOOID</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="203"/>
         <source>VIEW QR</source>
-        <translation type="unfinished"></translation>
+        <translation>QR-code bekijken</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="215"/>
         <source>CLOSE</source>
-        <translation type="unfinished"></translation>
+        <translation>SLUITEN</translation>
     </message>
     <message>
         <source>Close</source>
@@ -773,17 +773,17 @@ Waarschuwing: Het stortingsadres is publiekelijk in te zien. Voor uw privacy, ge
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="116"/>
         <source>AWAITING PAYMENT</source>
-        <translation type="unfinished"></translation>
+        <translation>IN AFWACHTING VAN BETALING</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="127"/>
         <source>NEW PAYMENT</source>
-        <translation type="unfinished"></translation>
+        <translation>NIEUWE BETALING</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="169"/>
         <source>Address</source>
-        <translation type="unfinished">Adres</translation>
+        <translation>Adres</translation>
     </message>
     <message>
         <source>Deposit Address</source>
@@ -818,17 +818,17 @@ Waarschuwing: Het stortingsadres is publiekelijk in te zien. Voor uw privacy, ge
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="122"/>
         <source>PAYMENT RECEIVED</source>
-        <translation type="unfinished"></translation>
+        <translation>BETALING ONTVANGEN</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="134"/>
         <source>NEW PAYMENT</source>
-        <translation type="unfinished"></translation>
+        <translation>NIEUWE BETALING</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="151"/>
         <source>VIEW PAYMENTS</source>
-        <translation type="unfinished"></translation>
+        <translation>BETALINGEN BEKIJKEN</translation>
     </message>
     <message>
         <source>Deposit Address</source>
@@ -855,7 +855,7 @@ Waarschuwing: Het stortingsadres is publiekelijk in te zien. Voor uw privacy, ge
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="187"/>
         <source>Address</source>
-        <translation type="unfinished">Adres</translation>
+        <translation>Adres</translation>
     </message>
 </context>
 <context>
@@ -874,7 +874,7 @@ Waarschuwing: Het stortingsadres is publiekelijk in te zien. Voor uw privacy, ge
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="152"/>
         <source>Note (optional)</source>
-        <translation type="unfinished"></translation>
+        <translation>Opmerking (optioneel)</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="172"/>
@@ -889,7 +889,7 @@ Waarschuwing: Het stortingsadres is publiekelijk in te zien. Voor uw privacy, ge
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="227"/>
         <source>RECEIVE</source>
-        <translation type="unfinished">ONTVANGEN</translation>
+        <translation>ONTVANGEN</translation>
     </message>
     <message>
         <source>Note (Optional)</source>
@@ -925,32 +925,32 @@ Waarschuwing: Het stortingsadres is publiekelijk in te zien. Voor uw privacy, ge
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="120"/>
         <source>MONEROPAY DEPOSIT ADDRESS</source>
-        <translation type="unfinished"></translation>
+        <translation>MONEROPAY-STORTINGSADRES</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="132"/>
         <source>Address</source>
-        <translation type="unfinished">Adres</translation>
+        <translation>Adres</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="154"/>
         <source>SET ADDRESS</source>
-        <translation type="unfinished"></translation>
+        <translation>ADRES INSTELLEN</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="176"/>
         <source>CLEAR ADDRESS</source>
-        <translation type="unfinished"></translation>
+        <translation>ADRES WISSEN</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="183"/>
         <source>Reset</source>
-        <translation type="unfinished"></translation>
+        <translation>Opnieuw instellen</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
         <source>Received transactions will periodically be sent to this address.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ontvangen transacties worden regelmatig naar dit adres verzonden.</translation>
     </message>
 </context>
 <context>
@@ -989,27 +989,27 @@ Waarschuwing: Het stortingsadres is publiekelijk in te zien. Voor uw privacy, ge
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
         <source>Outgoing Peers</source>
-        <translation type="unfinished">Uitgaande verbindingen</translation>
+        <translation>Vertrekkende leden van het Hogerhuis</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="179"/>
         <source>Incoming Peers</source>
-        <translation type="unfinished">Inkomende verbindingen</translation>
+        <translation>Nieuwe collega’s</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="210"/>
         <source>Upload Speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Uploadsnelheid</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="301"/>
         <source>Download Speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Downloadsnelheid</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="406"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation type="unfinished"></translation>
+        <translation>De Monero-daemon wordt opnieuw opgestart om de wijzigingen door te voeren.</translation>
     </message>
     <message>
         <source>Incoming peers limit</source>
@@ -1039,32 +1039,32 @@ Waarschuwing: Het stortingsadres is publiekelijk in te zien. Voor uw privacy, ge
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="42"/>
         <source>NODE IP BANLIST</source>
-        <translation type="unfinished"></translation>
+        <translation>BLOKKERINGSLIJST VOOR NODE-IP-ADRESSEN</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="72"/>
         <source>Boog900</source>
-        <translation type="unfinished"></translation>
+        <translation>Boog900</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="103"/>
         <source>gui.xmr.pm</source>
-        <translation type="unfinished"></translation>
+        <translation>gui.xmr.pm</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="134"/>
         <source>DNS Banlist</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS-blokkeerlijst</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="146"/>
         <source>APPLY</source>
-        <translation type="unfinished"></translation>
+        <translation>AANMELDEN</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="165"/>
         <source>CLEAR</source>
-        <translation type="unfinished"></translation>
+        <translation>WISSEN</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="200"/>
@@ -1072,9 +1072,14 @@ Waarschuwing: Het stortingsadres is publiekelijk in te zien. Voor uw privacy, ge
 
 Blocking the IP addresses by default is technically possible, but it would set a precedent of blocking IP addresses by a decision making process that is not decentralized. MRL has decided to ask node operators to block these IP addresses voluntarily instead of by default. We recommend enabling all banlists until a more permanent solution can be found.
 
-More info on this issue and FAQs can be found on Monero&apos;s Official Repo:
+More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation type="unfinished"></translation>
+        <translation>Het Monero Research Lab (MRL) heeft besloten om alle Monero-node-beheerders aan te bevelen een blokkeerlijst in te stellen met IP-adressen van vermoedelijke spionagenodes. Deze spionagenodes kunnen de privacy van Monero-gebruikers aantasten.
+
+Het standaard blokkeren van de IP-adressen is technisch mogelijk, maar dit zou een precedent scheppen waarbij IP-adressen worden geblokkeerd via een besluitvormingsproces dat niet gedecentraliseerd is. Het MRL heeft daarom besloten om node-beheerders te vragen deze IP-adressen vrijwillig te blokkeren in plaats van standaard. We raden aan om alle blokkeerlijsten in te schakelen totdat er een meer permanente oplossing kan worden gevonden.
+
+Meer informatie over dit onderwerp en veelgestelde vragen zijn te vinden op de officiële repository van Monero:
+https://github.com/monero-project/meta/issues/1124</translation>
     </message>
     <message>
         <source>Apply</source>
@@ -1087,7 +1092,7 @@ https://github.com/monero-project/meta/issues/1124</source>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="185"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation type="unfinished"></translation>
+        <translation>De Monero-daemon wordt opnieuw opgestart om de wijzigingen door te voeren.</translation>
     </message>
 </context>
 <context>
@@ -1095,17 +1100,17 @@ https://github.com/monero-project/meta/issues/1124</source>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="126"/>
         <source>Hidden RPC</source>
-        <translation type="unfinished"></translation>
+        <translation>Verborgen RPC</translation>
     </message>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="159"/>
         <source>Allow wallets to connect only through Tor and I2P, enable on untrusted networks.</source>
-        <translation type="unfinished"></translation>
+        <translation>Zorg ervoor dat wallets alleen via Tor en I2P verbinding kunnen maken; schakel deze optie in op onbetrouwbare netwerken.</translation>
     </message>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation type="unfinished"></translation>
+        <translation>Schakel ‘Hidden RPC’ in via NODE &gt; TOR &gt; ‘Route All Through Tor’, om de Monero-daemon volledig anoniem te maken.</translation>
     </message>
 </context>
 <context>
@@ -1113,17 +1118,17 @@ https://github.com/monero-project/meta/issues/1124</source>
     <message>
         <location filename="../qml/NodeI2PScreen.qml" line="107"/>
         <source>I2P</source>
-        <translation type="unfinished"></translation>
+        <translation>I2P</translation>
     </message>
     <message>
         <location filename="../qml/NodeI2PScreen.qml" line="140"/>
         <source>Broadcast and receive transactions through I2P.</source>
-        <translation type="unfinished"></translation>
+        <translation>Transacties verzenden en ontvangen via I2P.</translation>
     </message>
     <message>
         <location filename="../qml/NodeI2PScreen.qml" line="154"/>
         <source>I2P b32 Address</source>
-        <translation type="unfinished">I2P b32-adres</translation>
+        <translation>I2P b32-adres</translation>
     </message>
 </context>
 <context>
@@ -1135,17 +1140,17 @@ https://github.com/monero-project/meta/issues/1124</source>
     <message>
         <location filename="../qml/NodeMainScreen.qml" line="29"/>
         <source>CLEARNET</source>
-        <translation type="unfinished"></translation>
+        <translation>CLEARNET</translation>
     </message>
     <message>
         <location filename="../qml/NodeMainScreen.qml" line="39"/>
         <source>TOR</source>
-        <translation type="unfinished"></translation>
+        <translation>TOR</translation>
     </message>
     <message>
         <location filename="../qml/NodeMainScreen.qml" line="50"/>
         <source>I2P</source>
-        <translation type="unfinished"></translation>
+        <translation>I2P</translation>
     </message>
     <message>
         <location filename="../qml/NodeMainScreen.qml" line="60"/>
@@ -1155,12 +1160,12 @@ https://github.com/monero-project/meta/issues/1124</source>
     <message>
         <location filename="../qml/NodeMainScreen.qml" line="70"/>
         <source>PRIVATE</source>
-        <translation type="unfinished"></translation>
+        <translation>PRIVÉ</translation>
     </message>
     <message>
         <location filename="../qml/NodeMainScreen.qml" line="80"/>
         <source>BANLIST</source>
-        <translation type="unfinished"></translation>
+        <translation>BANLIJST</translation>
     </message>
 </context>
 <context>
@@ -1173,7 +1178,7 @@ https://github.com/monero-project/meta/issues/1124</source>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password to use this node.</source>
-        <translation type="unfinished"></translation>
+        <translation>Stel in dat gebruikers hun gebruikersnaam en wachtwoord moeten invoeren om dit knooppunt te kunnen gebruiken.</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="146"/>
@@ -1188,7 +1193,7 @@ https://github.com/monero-project/meta/issues/1124</source>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="202"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation type="unfinished"></translation>
+        <translation>De Monero-daemon wordt opnieuw opgestart om de wijzigingen door te voeren.</translation>
     </message>
 </context>
 <context>
@@ -1196,27 +1201,27 @@ https://github.com/monero-project/meta/issues/1124</source>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="106"/>
         <source>Tor</source>
-        <translation type="unfinished"></translation>
+        <translation>Tor</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="139"/>
         <source>Broadcast and receive transactions through Tor.</source>
-        <translation type="unfinished"></translation>
+        <translation>Transacties verzenden en ontvangen via Tor.</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="156"/>
         <source>Route All Through Tor</source>
-        <translation type="unfinished"></translation>
+        <translation>Route helemaal door Tor</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
         <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
-        <translation type="unfinished"></translation>
+        <translation>Blockchain-synchronisatie via Tor, inclusief updates, koersweergave en nieuws.</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="203"/>
         <source>Onion Address</source>
-        <translation type="unfinished">Onion-adres</translation>
+        <translation>Onion-adres</translation>
     </message>
 </context>
 <context>
@@ -1785,14 +1790,16 @@ Het Admin-wachtwoord wordt gebruikt om via SSH te kunnen inloggen op de Nodo. De
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="106"/>
         <source>Language</source>
-        <translation type="unfinished">Taal</translation>
+        <translation>Taal</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="147"/>
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation type="unfinished"></translation>
+        <translation>Stel uw beheerderswachtwoord in. Het beheerderswachtwoord moet uit minimaal 8 tekens bestaan, met hoofdletters en kleine letters, een cijfer en een speciaal teken.
+
+Het beheerderswachtwoord wordt gebruikt om via SSH op afstand verbinding te maken met Nodo. U kunt het later wijzigen via APPARAAT &gt; SYSTEEM &gt; BEHEERDER &amp; SSH.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
@@ -1810,17 +1817,17 @@ The Admin Password is used to connect to Nodo remotely via SSH. It can be change
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="31"/>
         <source>Enable All Banlists</source>
-        <translation type="unfinished"></translation>
+        <translation>Alle banlijsten inschakelen</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="54"/>
         <source>Boog900, gui.xmr.pm, DNS Banlist</source>
-        <translation type="unfinished"></translation>
+        <translation>Boog900, gui.xmr.pm, DNS-blokkeerlijst</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="66"/>
         <source>APPLY</source>
-        <translation type="unfinished"></translation>
+        <translation>AANMELDEN</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="87"/>
@@ -1828,9 +1835,14 @@ The Admin Password is used to connect to Nodo remotely via SSH. It can be change
 
 Blocking the IP addresses by default is technically possible, but it would set a precedent of blocking IP addresses by a decision making process that is not decentralized. MRL has decided to ask node operators to block these IP addresses voluntarily instead of by default. We recommend enabling all banlists until a more permanent solution can be found.
 
-More info on this issue and FAQs can be found on Monero&apos;s Official Repo:
+More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation type="unfinished"></translation>
+        <translation>Het Monero Research Lab (MRL) heeft besloten om alle Monero-node-beheerders aan te bevelen een blokkeerlijst in te stellen met IP-adressen van vermoedelijke spionagenodes. Deze spionagenodes kunnen de privacy van Monero-gebruikers aantasten.
+
+Het standaard blokkeren van de IP-adressen is technisch mogelijk, maar dit zou een precedent scheppen waarbij IP-adressen worden geblokkeerd via een besluitvormingsproces dat niet gedecentraliseerd is. Het MRL heeft daarom besloten om node-beheerders te vragen deze IP-adressen vrijwillig te blokkeren in plaats van standaard. We raden aan om alle blokkeerlijsten in te schakelen totdat er een meer permanente oplossing is gevonden.
+
+Meer informatie over dit onderwerp en veelgestelde vragen zijn te vinden op de officiële repository van Monero:
+https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -1848,7 +1860,9 @@ Deze kan later worden aangepast onder APPARAAT -&gt; PIN-codes</translation>
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation type="unfinished"></translation>
+        <translation>Stel je 6-cijferige ontgrendelings-PIN in. De ontgrendelings-PIN wordt gebruikt om het apparaat te ontgrendelen.
+
+Je kunt deze later wijzigen via APPARAAT &gt; SYSTEEM &gt; PIN-INSTELLINGEN.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
@@ -1870,7 +1884,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoFirstTimeRebootScreen.qml" line="33"/>
         <source>Nodo will now reboot.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nodo wordt nu opnieuw opgestart.</translation>
     </message>
 </context>
 <context>
@@ -1892,7 +1906,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="154"/>
         <source>MONEROPAY</source>
-        <translation type="unfinished"></translation>
+        <translation>MONEROPAY</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="139"/>
@@ -1925,17 +1939,17 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="162"/>
         <source>CHANGE LOCK PIN</source>
-        <translation type="unfinished"></translation>
+        <translation>SLUITPIN VERVANGEN</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="175"/>
         <source>New Lock PIN</source>
-        <translation type="unfinished">Nieuwe PIN-code</translation>
+        <translation>Nieuwe PIN-code voor het slot</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="216"/>
         <source>APPLY</source>
-        <translation type="unfinished"></translation>
+        <translation>AANMELDEN</translation>
     </message>
     <message>
         <source>Apply</source>
@@ -2035,59 +2049,59 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="51"/>
         <source>CLOSE</source>
-        <translation type="unfinished"></translation>
+        <translation>SLUITEN</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="52"/>
         <source>CANCEL</source>
-        <translation type="unfinished"></translation>
+        <translation>ANNULEREN</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="53"/>
         <source>NEW CONNECTION</source>
-        <translation type="unfinished"></translation>
+        <translation>NIEUWE VERBINDING</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="54"/>
         <location filename="../qml/NodoMessages.qml" line="59"/>
         <source>CONNECT</source>
-        <translation type="unfinished"></translation>
+        <translation>CONNECT</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="55"/>
         <location filename="../qml/NodoMessages.qml" line="60"/>
         <source>CONNECTING</source>
-        <translation type="unfinished"></translation>
+        <translation>VERBINDEN</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="56"/>
         <source>APPLY</source>
-        <translation type="unfinished"></translation>
+        <translation>AANMELDEN</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="57"/>
         <source>APPLY PORT</source>
-        <translation type="unfinished"></translation>
+        <translation>POORT TOEPASSEN</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="58"/>
         <source>FORGET</source>
-        <translation type="unfinished"></translation>
+        <translation>VERGEET</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="61"/>
         <source>DISCONNECT</source>
-        <translation type="unfinished"></translation>
+        <translation>VERBINDING VERBREKEN</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="62"/>
         <source>DISCONNECTING</source>
-        <translation type="unfinished"></translation>
+        <translation>VERBINDING VERBREKEN</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="65"/>
         <source>Ethernet Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Ethernet-naam</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="66"/>
@@ -2148,83 +2162,83 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="77"/>
         <source>Current Network</source>
-        <translation type="unfinished"></translation>
+        <translation>Huidig netwerk</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="78"/>
         <source>Available Networks</source>
-        <translation type="unfinished"></translation>
+        <translation>Beschikbare netwerken</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="79"/>
         <source>ADVANCED</source>
-        <translation type="unfinished"></translation>
+        <translation>GEAVANCEERD</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="81"/>
         <location filename="../qml/NodoMessages.qml" line="120"/>
         <source>Ethernet cable disconnected!</source>
-        <translation type="unfinished"></translation>
+        <translation>Ethernetkabel losgeraakt!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="84"/>
         <source>Loading</source>
-        <translation type="unfinished"></translation>
+        <translation>Bezig met laden</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="85"/>
         <source>New PIN is set</source>
-        <translation type="unfinished"></translation>
+        <translation>De nieuwe pincode is ingesteld</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="86"/>
         <source>PIN codes do not match.</source>
-        <translation type="unfinished"></translation>
+        <translation>De pincodes komen niet overeen.</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="87"/>
         <source>Failed to change password</source>
-        <translation type="unfinished"></translation>
+        <translation>Het wijzigen van het wachtwoord is mislukt</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="88"/>
         <source>Password changed successfully</source>
-        <translation type="unfinished"></translation>
+        <translation>Het wachtwoord is succesvol gewijzigd</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="89"/>
-        <source>Input field can&apos;t be empty!</source>
-        <translation type="unfinished"></translation>
+        <source>Input field can't be empty!</source>
+        <translation>Het invoerveld mag niet leeg zijn!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="90"/>
         <source>ACCEPT</source>
-        <translation type="unfinished"></translation>
+        <translation>ACCEPTEREN</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="93"/>
         <source>Old password is incorrect!</source>
-        <translation type="unfinished"></translation>
+        <translation>Het oude wachtwoord is onjuist!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="122"/>
         <source>New PIN is set.</source>
-        <translation type="unfinished"></translation>
+        <translation>De nieuwe pincode is ingesteld.</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="123"/>
         <source>Password does not meet requirements.</source>
-        <translation type="unfinished"></translation>
+        <translation>Het wachtwoord voldoet niet aan de vereisten.</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="151"/>
         <source>Starting</source>
-        <translation type="unfinished"></translation>
+        <translation>Beginnen</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="152"/>
         <source>Stopping</source>
-        <translation type="unfinished"></translation>
+        <translation>Stoppen</translation>
     </message>
     <message>
         <source>Current network</source>
@@ -2270,7 +2284,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <translation type="vanished">Wachtwoord succesvol veranderd.</translation>
     </message>
     <message>
-        <source>Input field can&apos;t be Empty!</source>
+        <source>Input field can't be Empty!</source>
         <translation type="vanished">Invoervelden kunnen niet leeg zijn!</translation>
     </message>
     <message>
@@ -2330,7 +2344,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="118"/>
-        <source>IP couldn&apos;t be read!</source>
+        <source>IP couldn't be read!</source>
         <translation>IP-adres kon niet worden gelezen!</translation>
     </message>
     <message>
@@ -2347,7 +2361,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <translation type="vanished">Kon de Block Explorer service niet aanpassen!</translation>
     </message>
     <message>
-        <source>Password doesn&apos;t meet requirements.</source>
+        <source>Password doesn't meet requirements.</source>
         <translation type="vanished">Wachtwoord voldoet niet aan de vereisten.</translation>
     </message>
     <message>
@@ -2479,47 +2493,47 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="102"/>
         <source>DISCONNECTED</source>
-        <translation type="unfinished"></translation>
+        <translation>VERBINDING VERBROKEN</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="107"/>
         <source>SYNCHRONIZED (100%)</source>
-        <translation type="unfinished"></translation>
+        <translation>GESYNCHRONISEERD (100%)</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="111"/>
         <source>SYNCHRONIZING (</source>
-        <translation type="unfinished"></translation>
+        <translation>SYNCHRONISEREN (</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="117"/>
         <source>NOT SYNCHRONIZING</source>
-        <translation type="unfinished"></translation>
+        <translation>WORDT NIET GESYNCHRONISEERD</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="121"/>
         <source>WAITING</source>
-        <translation type="unfinished"></translation>
+        <translation>WACHTEN</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="219"/>
         <source>MONERO DAEMON</source>
-        <translation type="unfinished"></translation>
+        <translation>MONERO-DAEMON</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="246"/>
         <source>Height</source>
-        <translation type="unfinished">Hoogte</translation>
+        <translation>Hoogte</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="270"/>
         <source>Seeds</source>
-        <translation type="unfinished"></translation>
+        <translation>Zaden</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="282"/>
         <source>Peers</source>
-        <translation type="unfinished"></translation>
+        <translation>Leeftijdsgenoten</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="330"/>
@@ -2529,47 +2543,47 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="360"/>
         <source>SERVICES</source>
-        <translation type="unfinished"></translation>
+        <translation>DIENSTEN</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="375"/>
         <source>Daemon</source>
-        <translation type="unfinished"></translation>
+        <translation>Daemon</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="387"/>
         <source>Tor</source>
-        <translation type="unfinished"></translation>
+        <translation>Tor</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="399"/>
         <source>I2P</source>
-        <translation type="unfinished"></translation>
+        <translation>I2P</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="411"/>
         <source>LWS</source>
-        <translation type="unfinished"></translation>
+        <translation>LWS</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="454"/>
         <source>SYSTEM</source>
-        <translation type="unfinished">SYSTEEM</translation>
+        <translation>SYSTEEM</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="505"/>
         <source>Blockchain</source>
-        <translation type="unfinished"></translation>
+        <translation>Blockchain</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="517"/>
         <source>Storage</source>
-        <translation type="unfinished"></translation>
+        <translation>Opslag</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>
         <source>Uptime</source>
-        <translation type="unfinished"></translation>
+        <translation>Beschikbaarheid</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>
@@ -2610,7 +2624,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../src/NodoSystemControl.cpp" line="332"/>
         <location filename="../src/NodoSystemControl.cpp" line="337"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>Fout</translation>
     </message>
 </context>
 <context>
@@ -2623,7 +2637,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="6"/>
         <source>(UTC +00:00) Greenwich Mean Time (GMT)</source>
-        <translation type="unfinished"></translation>
+        <translation>(UTC +00:00) Greenwich Mean Time (GMT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="7"/>
@@ -2832,7 +2846,8 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation type="unfinished"></translation>
+        <translation>Wordt over 5 seconden uitgeschakeld.
+Laat los om te annuleren.</translation>
     </message>
     <message>
         <source>The device will shutdown in 3 seconds. Release the power button to cancel.</source>
