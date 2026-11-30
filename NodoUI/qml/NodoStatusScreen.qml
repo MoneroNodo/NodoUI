@@ -502,7 +502,7 @@ Rectangle {
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
             itemSize: labelSize + 20
-            itemText: qsTr("Blockchain")
+            itemText: qsTr("SSD")
             valueText: systemMessages.messages[NodoMessages.Message.Loading]
         }
 
