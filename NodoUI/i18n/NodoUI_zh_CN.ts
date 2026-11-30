@@ -6,17 +6,17 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="35"/>
         <source>Brightness</source>
-        <translation>亮度</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="73"/>
         <source>Night Mode</source>
-        <translation>夜间模式</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="209"/>
         <source>Screensaver</source>
-        <translation>屏幕保护程序</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -24,33 +24,33 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Digital Clock</source>
-        <translation>数字时钟</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="105"/>
         <source>Flip Display</source>
-        <translation>翻转显示屏</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="175"/>
         <source>Sync Dot</source>
-        <translation>同步点</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="527"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="526"/>
         <source>News</source>
-        <translation>新闻</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="228"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="445"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="444"/>
         <source>Price Ticker</source>
-        <translation>价格行情</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -58,7 +58,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Classic</source>
-        <translation>经典指针钟</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -66,7 +66,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Modern</source>
-        <translation>现代风格的指针式时钟</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -74,7 +74,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Display Off</source>
-        <translation>屏幕关闭</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -82,62 +82,62 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>None</source>
-        <translation>无</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="270"/>
         <source>Start after</source>
-        <translation>从……开始</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="289"/>
         <source>minutes</source>
-        <translation>分钟</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="315"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="314"/>
         <source>Language</source>
-        <translation>语言</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="347"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="346"/>
         <source>Keyboard</source>
-        <translation>键盘</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="381"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="380"/>
         <source>24h Time</source>
-        <translation>24小时制</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="411"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
         <source>Time Zone</source>
-        <translation>时区</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="475"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="474"/>
         <source>Currency</source>
-        <translation>货币</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="548"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="547"/>
         <source>MANAGE</source>
-        <translation>管理</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="358"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="357"/>
         <source>QWERTY</source>
-        <translation>QWERTY</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="358"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="357"/>
         <source>QWERTZ</source>
-        <translation>QWERTZ</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="358"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="357"/>
         <source>AZERTY</source>
-        <translation>AZERTY</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -145,22 +145,22 @@
     <message>
         <location filename="../qml/DeviceLogsScreen.qml" line="28"/>
         <source>MONERO</source>
-        <translation>MONERO</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceLogsScreen.qml" line="41"/>
+        <location filename="../qml/DeviceLogsScreen.qml" line="40"/>
         <source>NODOUI</source>
-        <translation>NODOUI</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceLogsScreen.qml" line="55"/>
+        <location filename="../qml/DeviceLogsScreen.qml" line="53"/>
         <source>LWS</source>
-        <translation>LWS</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceLogsScreen.qml" line="67"/>
+        <location filename="../qml/DeviceLogsScreen.qml" line="64"/>
         <source>KERNEL</source>
-        <translation>KERNEL</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -168,27 +168,27 @@
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="29"/>
         <source>WI-FI</source>
-        <translation>WI-FI</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceMainScreen.qml" line="40"/>
+        <location filename="../qml/DeviceMainScreen.qml" line="39"/>
         <source>ETHERNET</source>
-        <translation>以太网</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceMainScreen.qml" line="51"/>
+        <location filename="../qml/DeviceMainScreen.qml" line="49"/>
         <source>SYSTEM</source>
-        <translation>系统</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceMainScreen.qml" line="61"/>
+        <location filename="../qml/DeviceMainScreen.qml" line="58"/>
         <source>UPDATES</source>
-        <translation>最新动态</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceMainScreen.qml" line="72"/>
+        <location filename="../qml/DeviceMainScreen.qml" line="68"/>
         <source>DISPLAY</source>
-        <translation>显示</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -196,7 +196,7 @@
     <message>
         <location filename="../qml/DevicePinScreen.qml" line="29"/>
         <source>PIN SETTINGS</source>
-        <translation>PIN 设置</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -204,288 +204,288 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="119"/>
         <source>SSH</source>
-        <translation>SSH</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="152"/>
         <source>Username</source>
-        <translation>用户名</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="168"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="169"/>
         <source>CHANGE ADMIN PASSWORD</source>
-        <translation>更改管理员密码</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="291"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="293"/>
         <source>Confirm with PIN to change the password</source>
-        <translation>请输入PIN码以确认更改密码</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="227"/>
         <source>New Password</source>
-        <translation>新密码</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="265"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="266"/>
         <source>Re-enter New Password</source>
-        <translation>再次输入新密码</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>DeviceSystemScreen</name>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="49"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="47"/>
         <source>Change PIN and toggle device lock using PIN</source>
-        <translation>更改 PIN 码并使用 PIN 码开启或关闭设备锁定</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="77"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="73"/>
         <source>Change Admin Password and toggle SSH for remote access</source>
-        <translation>更改管理员密码并启用/禁用 SSH 以进行远程访问</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="168"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="158"/>
         <source>Safe Shutdown</source>
-        <translation>安全关机</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="29"/>
         <source>PIN SETTINGS</source>
-        <translation>PIN 设置</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="57"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="55"/>
         <source>ADMIN &amp; SSH</source>
-        <translation>ADMIN 和 SSH</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="85"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="81"/>
         <source>LOGS</source>
-        <translation>日志</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="104"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="98"/>
         <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
-        <translation>查看门罗币守护进程、NodoUI、LWS 和内核的日志</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="112"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="106"/>
         <source>RESTART</source>
-        <translation>重新启动</translation>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="128"/>
+        <source>Safe Restart</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="136"/>
-        <source>Safe Restart</source>
-        <translation>安全重启</translation>
-    </message>
-    <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="144"/>
         <source>SHUTDOWN</source>
-        <translation>关机</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="176"/>
-        <location filename="../qml/DeviceSystemScreen.qml" line="244"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="166"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="231"/>
         <source>RECOVERY</source>
-        <translation>恢复</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="200"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="188"/>
         <source>Access recovery options</source>
-        <translation>访问恢复选项</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="269"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="256"/>
         <source>Attempt to recover filesystem</source>
-        <translation>尝试恢复文件系统</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="282"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="268"/>
         <source>Attempts to fix filesystem errors without deleting data.</source>
-        <translation>尝试在不删除数据的情况下修复文件系统错误。</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="308"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="294"/>
         <source>Delete and resync blockchain</source>
-        <translation>删除并重新同步区块链</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="321"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="306"/>
         <source>Also deletes all LWS data.</source>
-        <translation>同时还会删除所有 LWS 数据。</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="347"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="332"/>
         <source>Factory Reset</source>
-        <translation>恢复出厂设置</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="360"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="344"/>
         <source>Reset all settings back to Factory defaults.</source>
-        <translation>将所有设置重置为出厂默认值。</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="370"/>
-        <location filename="../qml/DeviceSystemScreen.qml" line="377"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="354"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="360"/>
         <source>START</source>
-        <translation>开始</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>DeviceUpdatesScreen</name>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="58"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="57"/>
         <source>UPDATE ALL</source>
-        <translation>更新全部</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="83"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="81"/>
         <source>Force Updates, if found, this button will stay greyed out during the update process.</source>
-        <translation>强制更新：如果检测到更新，此按钮在更新过程中将保持灰色不可用状态。</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="99"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="96"/>
         <source>AUTOMATIC UPDATES</source>
-        <translation>自动更新</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="115"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
         <source>Nodo</source>
-        <translation>Nodo</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="158"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
         <source>Monero Daemon</source>
-        <translation>门罗币守护进程</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="201"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
         <source>Monero LWS</source>
-        <translation>门罗币 LWS</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="244"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
         <source>MoneroPay</source>
-        <translation>MoneroPay</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="287"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="280"/>
         <source>Linux System</source>
-        <translation>Linux 系统</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="313"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
         <source>Updates will still run for Monero, LWS and MoneroPay.</source>
-        <translation>Monero、LWS 和 MoneroPay 的更新仍将继续进行。</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>MoneroLWSActiveScreen</name>
     <message>
-        <location filename="../qml/MoneroLWSActiveScreen.qml" line="59"/>
-        <source>None</source>
-        <translation>无</translation>
+        <location filename="../qml/MoneroLWSActiveScreen.qml" line="58"/>
+        <source>NONE</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>MoneroLWSActiveScreenDelegate</name>
     <message>
-        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="54"/>
+        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="55"/>
         <source>Height</source>
-        <translation>高度</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="75"/>
+        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="76"/>
         <source>RESCAN</source>
-        <translation>重新扫描</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="102"/>
         <source>DEACTIVATE</source>
-        <translation>停用</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="65"/>
+        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="66"/>
         <source>Rescan Height</source>
-        <translation>重新扫描高度</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>MoneroLWSAddAccountScreen</name>
     <message>
-        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="79"/>
+        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="78"/>
         <source>LIGHT WALLET SERVER ADDRESS</source>
-        <translation>轻量级钱包服务器地址</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="98"/>
+        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="97"/>
         <source>Clearnet</source>
-        <translation>Clearnet</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="104"/>
-        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="132"/>
-        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="160"/>
-        <source>Close</source>
-        <translation>关闭</translation>
+        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="105"/>
+        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="134"/>
+        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="163"/>
+        <source>CLOSE</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="125"/>
+        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="126"/>
         <source>Tor</source>
-        <translation>Tor</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="153"/>
+        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="155"/>
         <source>I2P</source>
-        <translation>I2P</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="178"/>
+        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="180"/>
         <source>On your Light Wallet, enter a URL as Server Address. If your Light Wallet does not support wallet creation requests, manually add it below.</source>
-        <translation>在您的 Light Wallet 中，将一个 URL 作为服务器地址输入。如果您的 Light Wallet 不支持钱包创建请求，请在下方手动添加。</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="193"/>
-        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="238"/>
+        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="194"/>
+        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="242"/>
         <source>ADD WALLET</source>
-        <translation>添加钱包</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="222"/>
+        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="224"/>
         <source>Private View Key</source>
-        <translation>私人预览密钥</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="263"/>
+        <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="265"/>
         <source>Adding wallets is not possible while the Monero Daemon is not synchronized.</source>
-        <translation>在门罗币守护进程未同步时，无法添加钱包。</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>MoneroLWSInactiveScreen</name>
     <message>
-        <location filename="../qml/MoneroLWSInactiveScreen.qml" line="58"/>
-        <source>None</source>
-        <translation>无</translation>
+        <location filename="../qml/MoneroLWSInactiveScreen.qml" line="57"/>
+        <source>NONE</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>MoneroLWSInactiveScreenDelegate</name>
     <message>
-        <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="54"/>
+        <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="55"/>
         <source>Height</source>
-        <translation>高度</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="67"/>
+        <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="68"/>
         <source>REACTIVATE</source>
-        <translation>重新激活</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="85"/>
+        <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="83"/>
         <source>DELETE</source>
-        <translation>DELETE</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -493,17 +493,17 @@
     <message>
         <location filename="../qml/MoneroLWSMainScreen.qml" line="72"/>
         <source>ADD WALLET</source>
-        <translation>添加钱包</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSMainScreen.qml" line="94"/>
+        <location filename="../qml/MoneroLWSMainScreen.qml" line="92"/>
         <source>ACTIVE</source>
-        <translation>ACTIVE</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSMainScreen.qml" line="105"/>
+        <location filename="../qml/MoneroLWSMainScreen.qml" line="102"/>
         <source>INACTIVE</source>
-        <translation>已停用</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -511,17 +511,17 @@
     <message>
         <location filename="../qml/MoneroPayMainScreen.qml" line="86"/>
         <source>RECEIVE</source>
-        <translation>接收</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroPayMainScreen.qml" line="103"/>
+        <location filename="../qml/MoneroPayMainScreen.qml" line="102"/>
         <source>PAYMENTS</source>
-        <translation>付款</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroPayMainScreen.qml" line="113"/>
+        <location filename="../qml/MoneroPayMainScreen.qml" line="111"/>
         <source>SETTINGS</source>
-        <translation>设置</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -529,7 +529,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreen.qml" line="67"/>
         <source>CLEAR ALL PAYMENTS</source>
-        <translation>清除所有付款</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -537,62 +537,62 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="78"/>
         <source>Status</source>
-        <translation>状态</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="83"/>
         <source>Received</source>
-        <translation>已收到</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="86"/>
         <source>Confirming</source>
-        <translation>确认</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="89"/>
         <source>Not Received</source>
-        <translation>未收到</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="92"/>
         <source>Waiting</source>
-        <translation>等待</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="129"/>
+        <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="131"/>
         <source>Address</source>
-        <translation>地址</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="186"/>
+        <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="189"/>
         <source>CLEAR PAYMENT</source>
-        <translation>支付完成</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="201"/>
+        <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="203"/>
         <source>VIEW QR</source>
-        <translation>查看二维码</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="214"/>
+        <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="215"/>
         <source>CLOSE</source>
-        <translation>关闭</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="227"/>
+        <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="228"/>
         <source>Timestamp</source>
-        <translation>时间戳</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="158"/>
+        <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="160"/>
         <source>Transaction ID</source>
-        <translation>交易 ID</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="177"/>
+        <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="180"/>
         <source>Note</source>
-        <translation>注</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -600,32 +600,32 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="66"/>
         <source>XMR</source>
-        <translation>XMR</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="105"/>
         <source>Timestamp</source>
-        <translation>时间戳</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="116"/>
         <source>AWAITING PAYMENT</source>
-        <translation>等待付款</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="127"/>
         <source>NEW PAYMENT</source>
-        <translation>新支付方式</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="170"/>
+        <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="169"/>
         <source>Address</source>
-        <translation>地址</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="91"/>
         <source>Note</source>
-        <translation>注</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -633,42 +633,42 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="61"/>
         <source>XMR</source>
-        <translation>XMR</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="102"/>
         <source>Timestamp</source>
-        <translation>时间戳</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="122"/>
         <source>PAYMENT RECEIVED</source>
-        <translation>已收到款项</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="134"/>
         <source>NEW PAYMENT</source>
-        <translation>新支付方式</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="152"/>
+        <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="151"/>
         <source>VIEW PAYMENTS</source>
-        <translation>查看付款记录</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="202"/>
+        <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="201"/>
         <source>Transaction ID</source>
-        <translation>交易 ID</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="88"/>
         <source>Note</source>
-        <translation>注</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="189"/>
+        <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="187"/>
         <source>Address</source>
-        <translation>地址</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -676,66 +676,66 @@
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="67"/>
         <source>XMR</source>
-        <translation>XMR</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="92"/>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="134"/>
         <source>Value out of range</source>
-        <translation>值超出范围</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="152"/>
         <source>Note (optional)</source>
-        <translation>注（可选）</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="172"/>
         <source>Block Confirmations</source>
-        <translation>区块确认</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="207"/>
         <source>0 Confirmations</source>
-        <translation>0 条确认</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="227"/>
         <source>RECEIVE</source>
-        <translation>接收</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>MoneroPaySettingsConfigScreen</name>
     <message>
-        <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="121"/>
+        <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="120"/>
         <source>MONEROPAY DEPOSIT ADDRESS</source>
-        <translation>MONEROPAY 充值地址</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="132"/>
         <source>Address</source>
-        <translation>地址</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="154"/>
         <source>SET ADDRESS</source>
-        <translation>设置地址</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="177"/>
+        <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="176"/>
         <source>CLEAR ADDRESS</source>
-        <translation>清除地址</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="185"/>
+        <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="183"/>
         <source>Reset</source>
-        <translation>重置</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="200"/>
+        <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
         <source>Received transactions will periodically be sent to this address.</source>
-        <translation>收到的交易将定期发送到该地址。</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -743,7 +743,7 @@
     <message>
         <location filename="../qml/NewsMainScreen.qml" line="56"/>
         <source>No feeds available</source>
-        <translation>没有可用订阅源</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -751,91 +751,86 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="19"/>
         <source>kB/s</source>
-        <translation>kB/s</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
         <source>Outgoing Peers</source>
-        <translation>出站对等节点</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="179"/>
         <source>Incoming Peers</source>
-        <translation>即将加入的同侪</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="210"/>
         <source>Upload Speed</source>
-        <translation>上传速度</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodeBandwidthScreen.qml" line="302"/>
+        <location filename="../qml/NodeBandwidthScreen.qml" line="301"/>
         <source>Download Speed</source>
-        <translation>下载速度</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodeBandwidthScreen.qml" line="410"/>
+        <location filename="../qml/NodeBandwidthScreen.qml" line="406"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>门罗币守护进程将重新启动以应用更改。</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodeBandwidthScreen.qml" line="253"/>
-        <location filename="../qml/NodeBandwidthScreen.qml" line="345"/>
+        <location filename="../qml/NodeBandwidthScreen.qml" line="252"/>
+        <location filename="../qml/NodeBandwidthScreen.qml" line="343"/>
         <source>Unlimited</source>
-        <translation>无限</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>NodeBanlistScreen</name>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="43"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="42"/>
         <source>NODE IP BANLIST</source>
-        <translation>节点 IP 封禁列表</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="73"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="72"/>
         <source>Boog900</source>
-        <translation>Boog900</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="104"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="103"/>
         <source>gui.xmr.pm</source>
-        <translation>gui.xmr.pm</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="135"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="134"/>
         <source>DNS Banlist</source>
-        <translation>DNS 封禁列表</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="148"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="146"/>
         <source>APPLY</source>
-        <translation>申请</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="168"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="165"/>
         <source>CLEAR</source>
-        <translation>CLEAR</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="189"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="185"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>门罗币守护进程将重启以应用更改。</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="205"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="200"/>
         <source>The Monero Research Lab (MRL) has decided to recommend that all Monero node operators enable a ban list of suspected spy node IP addresses. The spy nodes can reduce the privacy of Monero users.
 
 Blocking the IP addresses by default is technically possible, but it would set a precedent of blocking IP addresses by a decision making process that is not decentralized. MRL has decided to ask node operators to block these IP addresses voluntarily instead of by default. We recommend enabling all banlists until a more permanent solution can be found.
 
-More info on this issue and FAQs can be found on Monero's Official Repo:
+More info on this issue and FAQs can be found on Monero&apos;s Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>门罗币研究实验室（MRL）已决定建议所有门罗币节点运营商启用一份疑似间谍节点IP地址的黑名单。这些间谍节点可能会降低门罗币用户的隐私保护水平。
-
-虽然从技术上讲可以默认屏蔽这些 IP 地址，但这将开创一个先例，即通过非去中心化的决策流程来屏蔽 IP 地址。MRL 决定要求节点运营商自愿屏蔽这些 IP 地址，而非默认屏蔽。我们建议启用所有黑名单，直到找到更持久的解决方案为止。
-
-有关此问题的更多信息和常见问题解答，请参见门罗币官方代码库：
-https://github.com/monero-project/meta/issues/1124</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -843,17 +838,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="126"/>
         <source>Hidden RPC</source>
-        <translation>隐藏的 RPC</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodeClearnetScreen.qml" line="160"/>
+        <location filename="../qml/NodeClearnetScreen.qml" line="159"/>
         <source>Allow wallets to connect only through Tor and I2P, enable on untrusted networks.</source>
-        <translation>仅允许钱包通过 Tor 和 I2P 连接，并在不可信网络中启用此功能。</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodeClearnetScreen.qml" line="177"/>
+        <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>通过“节点 &gt; TOR &gt; 所有流量均经由Tor路由”启用隐藏RPC，以实现门罗币守护进程的完全匿名化。</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -861,17 +856,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeI2PScreen.qml" line="107"/>
         <source>I2P</source>
-        <translation>I2P</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodeI2PScreen.qml" line="141"/>
+        <location filename="../qml/NodeI2PScreen.qml" line="140"/>
         <source>Broadcast and receive transactions through I2P.</source>
-        <translation>通过 I2P 广播和接收交易。</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodeI2PScreen.qml" line="153"/>
+        <location filename="../qml/NodeI2PScreen.qml" line="154"/>
         <source>I2P b32 Address</source>
-        <translation>I2P b32 地址</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -879,32 +874,32 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeMainScreen.qml" line="29"/>
         <source>CLEARNET</source>
-        <translation>CLEARNET</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodeMainScreen.qml" line="40"/>
+        <location filename="../qml/NodeMainScreen.qml" line="39"/>
         <source>TOR</source>
-        <translation>TOR</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodeMainScreen.qml" line="52"/>
+        <location filename="../qml/NodeMainScreen.qml" line="50"/>
         <source>I2P</source>
-        <translation>I2P</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodeMainScreen.qml" line="63"/>
+        <location filename="../qml/NodeMainScreen.qml" line="60"/>
         <source>BANDWIDTH</source>
-        <translation>带宽</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodeMainScreen.qml" line="74"/>
+        <location filename="../qml/NodeMainScreen.qml" line="70"/>
         <source>PRIVATE</source>
-        <translation>私密</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodeMainScreen.qml" line="85"/>
+        <location filename="../qml/NodeMainScreen.qml" line="80"/>
         <source>BANLIST</source>
-        <translation>禁卡表</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -912,27 +907,27 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="79"/>
         <source>Private Node</source>
-        <translation>私有节点</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodePrivateNodeScreen.qml" line="106"/>
+        <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password to use this node.</source>
-        <translation>要求钱包输入用户名和密码才能使用此节点。</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodePrivateNodeScreen.qml" line="143"/>
+        <location filename="../qml/NodePrivateNodeScreen.qml" line="146"/>
         <source>Username</source>
-        <translation>用户名</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodePrivateNodeScreen.qml" line="156"/>
+        <location filename="../qml/NodePrivateNodeScreen.qml" line="161"/>
         <source>Password</source>
-        <translation>密码</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodePrivateNodeScreen.qml" line="199"/>
+        <location filename="../qml/NodePrivateNodeScreen.qml" line="202"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>门罗币守护进程将重启以应用更改。</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -940,27 +935,27 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="106"/>
         <source>Tor</source>
-        <translation>Tor</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodeTorScreen.qml" line="140"/>
+        <location filename="../qml/NodeTorScreen.qml" line="139"/>
         <source>Broadcast and receive transactions through Tor.</source>
-        <translation>通过Tor发送和接收交易。</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodeTorScreen.qml" line="157"/>
+        <location filename="../qml/NodeTorScreen.qml" line="156"/>
         <source>Route All Through Tor</source>
-        <translation>全程穿越托尔的路线</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodeTorScreen.qml" line="191"/>
+        <location filename="../qml/NodeTorScreen.qml" line="189"/>
         <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
-        <translation>通过Tor进行区块链同步，包括更新、行情 ticker 和新闻。</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="203"/>
         <source>Onion Address</source>
-        <translation>洋葱地址</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -968,512 +963,512 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="5"/>
         <source>AED</source>
-        <translation>AED</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="6"/>
         <source>ARS</source>
-        <translation>ARS</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="7"/>
         <source>AUD</source>
-        <translation>澳元</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="8"/>
         <source>BCH</source>
-        <translation>BCH</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="9"/>
         <source>BDT</source>
-        <translation>BDT</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="10"/>
         <source>BHD</source>
-        <translation>BHD</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="11"/>
         <source>BRL</source>
-        <translation>BRL</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="12"/>
         <source>BTC</source>
-        <translation>BTC</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="13"/>
         <source>CAD</source>
-        <translation>CAD</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="14"/>
         <source>CHF</source>
-        <translation>CHF</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="15"/>
         <source>CLP</source>
-        <translation>CLP</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="16"/>
         <source>CNY</source>
-        <translation>CNY</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="17"/>
         <source>CZK</source>
-        <translation>CZK</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="18"/>
         <source>DKK</source>
-        <translation>DKK</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="19"/>
         <source>ETH</source>
-        <translation>ETH</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="20"/>
         <source>EUR</source>
-        <translation>欧元</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="21"/>
         <source>GBP</source>
-        <translation>英镑</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="22"/>
         <source>GEL</source>
-        <translation>GEL</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="23"/>
         <source>HKD</source>
-        <translation>港元</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="24"/>
         <source>HUF</source>
-        <translation>HUF</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="25"/>
         <source>IDR</source>
-        <translation>IDR</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="26"/>
         <source>ILS</source>
-        <translation>ILS</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="27"/>
         <source>INR</source>
-        <translation>INR</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="28"/>
         <source>JPY</source>
-        <translation>日元</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="29"/>
         <source>KRW</source>
-        <translation>韩元</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="30"/>
         <source>KWD</source>
-        <translation>KWD</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="31"/>
         <source>LTC</source>
-        <translation>LTC</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="32"/>
         <source>LKR</source>
-        <translation>LKR</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="33"/>
         <source>MMK</source>
-        <translation>MMK</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="34"/>
         <source>MXN</source>
-        <translation>MXN</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="35"/>
         <source>MYR</source>
-        <translation>MYR</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="36"/>
         <source>NGN</source>
-        <translation>NGN</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="37"/>
         <source>NOK</source>
-        <translation>挪威克朗</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="38"/>
         <source>NZD</source>
-        <translation>NZD</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="39"/>
         <source>PHP</source>
-        <translation>PHP</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="40"/>
         <source>PKR</source>
-        <translation>PKR</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="41"/>
         <source>PLN</source>
-        <translation>PLN</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="42"/>
         <source>RUB</source>
-        <translation>RUB</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="43"/>
         <source>SAR</source>
-        <translation>SAR</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="44"/>
         <source>SEK</source>
-        <translation>SEK</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="45"/>
         <source>SGD</source>
-        <translation>SGD</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="46"/>
         <source>THB</source>
-        <translation>泰铢</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="47"/>
         <source>TRY</source>
-        <translation>TRY</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="48"/>
         <source>TWD</source>
-        <translation>TWD</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="49"/>
         <source>USD</source>
-        <translation>美元</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="50"/>
         <source>UAH</source>
-        <translation>UAH</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="51"/>
         <source>VEF</source>
-        <translation>VEF</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="52"/>
         <source>VND</source>
-        <translation>越南盾</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="53"/>
         <source>XAG</source>
-        <translation>XAG</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="54"/>
         <source>XAU</source>
-        <translation>XAU</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="55"/>
         <source>ZAR</source>
-        <translation>ZAR</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="59"/>
         <source>United Arab Emirates Dirham</source>
-        <translation>阿联酋迪拉姆</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="60"/>
         <source>Argentine Peso</source>
-        <translation>阿根廷比索</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="61"/>
         <source>Australian Dollar</source>
-        <translation>澳元</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="62"/>
         <source>Bitcoin Cash</source>
-        <translation>比特币现金</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="63"/>
         <source>Bangladeshi Taka</source>
-        <translation>孟加拉塔卡</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="64"/>
         <source>Bahraini Dinar</source>
-        <translation>巴林第纳尔</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="65"/>
         <source>Brazilian Real</source>
-        <translation>巴西雷亚尔</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="66"/>
         <source>Bitcoin</source>
-        <translation>比特币</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="67"/>
         <source>Canadian Dollar</source>
-        <translation>加元</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="68"/>
         <source>Swiss Franc</source>
-        <translation>瑞士法郎</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="69"/>
         <source>Chilean Peso</source>
-        <translation>智利比索</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="70"/>
         <source>Chinese Yuan</source>
-        <translation>人民币</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="71"/>
         <source>Czech Koruna</source>
-        <translation>捷克克朗</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="72"/>
         <source>Danish Krone</source>
-        <translation>丹麦克朗</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="73"/>
         <source>Ethereum</source>
-        <translation>以太坊</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="74"/>
         <source>Euro</source>
-        <translation>欧元</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="75"/>
         <source>British Pound Sterling</source>
-        <translation>英镑</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="76"/>
         <source>Georgian Lari</source>
-        <translation>格鲁吉亚拉里</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="77"/>
         <source>Hong Kong Dollar</source>
-        <translation>港元</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="78"/>
         <source>Hungarian Forint</source>
-        <translation>匈牙利福林</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="79"/>
         <source>Indonesian Rupiah</source>
-        <translation>印尼盾</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="80"/>
         <source>Israeli New Shekel</source>
-        <translation>以色列新谢克尔</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="81"/>
         <source>Indian Rupee</source>
-        <translation>印度卢比</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="82"/>
         <source>Japanese Yen</source>
-        <translation>日元</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="83"/>
         <source>South Korean Won</source>
-        <translation>韩元</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="84"/>
         <source>Kuwaiti Dinar</source>
-        <translation>科威特第纳尔</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="85"/>
         <source>Litecoin</source>
-        <translation>莱特币</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="86"/>
         <source>Sri Lankan Rupee</source>
-        <translation>斯里兰卡卢比</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="87"/>
         <source>Myanmar Kyat</source>
-        <translation>缅甸缅元</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="88"/>
         <source>Mexican Peso</source>
-        <translation>墨西哥比索</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="89"/>
         <source>Malaysian Ringgit</source>
-        <translation>马来西亚林吉特</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="90"/>
         <source>Nigerian Naira</source>
-        <translation>尼日利亚奈拉</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="91"/>
         <source>Norwegian Krone</source>
-        <translation>挪威克朗</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="92"/>
         <source>New Zealand Dollar</source>
-        <translation>新西兰元</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="93"/>
         <source>Philippine Peso</source>
-        <translation>菲律宾比索</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="94"/>
         <source>Pakistani Rupee</source>
-        <translation>巴基斯坦卢比</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="95"/>
         <source>Polish Zloty</source>
-        <translation>波兰兹罗提</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="96"/>
         <source>Russian Ruble</source>
-        <translation>俄罗斯卢布</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="97"/>
         <source>Saudi Riyal</source>
-        <translation>沙特里亚尔</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="98"/>
         <source>Swedish Krona</source>
-        <translation>瑞典克朗</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="99"/>
         <source>Singapore Dollar</source>
-        <translation>新加坡元</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="100"/>
         <source>Thai Baht</source>
-        <translation>泰铢</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="101"/>
         <source>Turkish Lira</source>
-        <translation>土耳其里拉</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="102"/>
         <source>New Taiwan Dollar</source>
-        <translation>新台币</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="103"/>
         <source>United States Dollar</source>
-        <translation>美元</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="104"/>
         <source>Ukrainian Hryvnia</source>
-        <translation>乌克兰格里夫纳</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="105"/>
         <source>Venezuelan Bolívar</source>
-        <translation>委内瑞拉玻利瓦尔</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="106"/>
         <source>Vietnamese Dong</source>
-        <translation>越南盾</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="107"/>
         <source>Silver Ounce</source>
-        <translation>盎司银</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="108"/>
         <source>Gold Ounce</source>
-        <translation>金盎司</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="109"/>
         <source>South African Rand</source>
-        <translation>南非兰特</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -1481,26 +1476,24 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="106"/>
         <source>Language</source>
-        <translation>语言</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="148"/>
+        <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="147"/>
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>请设置管理员密码。管理员密码应至少包含 8 个字符，并包含大写字母、小写字母、数字和一个特殊字符。
-
-管理员密码用于通过 SSH 远程连接到 Nodo。您稍后可在“设备 &gt; 系统 &gt; 管理员与 SSH”中更改该密码。</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="168"/>
+        <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
         <source>New Admin Password</source>
-        <translation>新的管理员密码</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="206"/>
+        <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="207"/>
         <source>Re-enter Admin Password</source>
-        <translation>请重新输入管理员密码</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -1508,32 +1501,27 @@ The Admin Password is used to connect to Nodo remotely via SSH. It can be change
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="31"/>
         <source>Enable All Banlists</source>
-        <translation>启用所有封禁列表</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="55"/>
+        <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="54"/>
         <source>Boog900, gui.xmr.pm, DNS Banlist</source>
-        <translation>Boog900、gui.xmr.pm、DNS 封禁列表</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="68"/>
+        <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="66"/>
         <source>APPLY</source>
-        <translation>申请</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="90"/>
+        <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="87"/>
         <source>The Monero Research Lab (MRL) has decided to recommend that all Monero node operators enable a ban list of suspected spy node IP addresses. The spy nodes can reduce the privacy of Monero users.
 
 Blocking the IP addresses by default is technically possible, but it would set a precedent of blocking IP addresses by a decision making process that is not decentralized. MRL has decided to ask node operators to block these IP addresses voluntarily instead of by default. We recommend enabling all banlists until a more permanent solution can be found.
 
-More info on this issue and FAQs can be found on Monero's Official Repo:
+More info on this issue and FAQs can be found on Monero&apos;s Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>门罗币研究实验室（MRL）已决定建议所有门罗币节点运营商启用一份疑似间谍节点IP地址的黑名单。这些间谍节点可能会降低门罗币用户的隐私保护水平。
-
-虽然从技术上讲可以默认屏蔽这些 IP 地址，但这将开创一个先例，即通过非去中心化的决策流程来屏蔽 IP 地址。MRL 决定要求节点运营商自愿屏蔽这些 IP 地址，而非默认屏蔽。我们建议启用所有黑名单，直到找到更持久的解决方案为止。
-
-有关此问题的更多信息和常见问题解答，请参见门罗币官方代码库：
-https://github.com/monero-project/meta/issues/1124</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -1543,19 +1531,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>请设置您的 6 位锁屏密码。锁屏密码用于解锁设备。
-
-您稍后可在“设备”&gt;“系统”&gt;“密码设置”中更改该密码。</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="86"/>
+        <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
         <source>New Lock PIN</source>
-        <translation>新锁屏密码</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="104"/>
+        <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="105"/>
         <source>Re-enter Lock PIN</source>
-        <translation>重新输入锁定密码</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -1563,7 +1549,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoFirstTimeRebootScreen.qml" line="33"/>
         <source>Nodo will now reboot.</source>
-        <translation>Nodo 现在将重新启动。</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -1571,27 +1557,27 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="112"/>
         <source>DEVICE</source>
-        <translation>设备</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoHomeScreen.qml" line="127"/>
+        <location filename="../qml/NodoHomeScreen.qml" line="126"/>
         <source>NODE</source>
-        <translation>NODE</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoHomeScreen.qml" line="157"/>
+        <location filename="../qml/NodoHomeScreen.qml" line="154"/>
         <source>MONEROPAY</source>
-        <translation>MONEROPAY</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoHomeScreen.qml" line="141"/>
+        <location filename="../qml/NodoHomeScreen.qml" line="139"/>
         <source>LWS</source>
-        <translation>LWS</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoHomeScreen.qml" line="171"/>
+        <location filename="../qml/NodoHomeScreen.qml" line="167"/>
         <source>NEWS</source>
-        <translation>新闻</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -1599,37 +1585,37 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="70"/>
         <source>Lock with PIN</source>
-        <translation>使用密码锁定</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="113"/>
         <source>Lock after</source>
-        <translation>锁定后</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="142"/>
         <source>minutes</source>
-        <translation>分钟</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="164"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="162"/>
         <source>CHANGE LOCK PIN</source>
-        <translation>更换锁芯</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="175"/>
         <source>New Lock PIN</source>
-        <translation>新锁屏密码</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="214"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="216"/>
         <source>APPLY</source>
-        <translation>申请</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="196"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="198"/>
         <source>Re-enter New PIN</source>
-        <translation>重新输入新密码</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -1637,12 +1623,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="73"/>
         <source>Incorrect PIN</source>
-        <translation>PIN 码错误</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="27"/>
         <source>Enter PIN</source>
-        <translation>输入PIN码</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -1650,297 +1636,297 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="51"/>
         <source>CLOSE</source>
-        <translation>关闭</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="52"/>
         <source>CANCEL</source>
-        <translation>取消</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="53"/>
         <source>NEW CONNECTION</source>
-        <translation>新连接</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="54"/>
         <location filename="../qml/NodoMessages.qml" line="59"/>
         <source>CONNECT</source>
-        <translation>CONNECT</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="55"/>
         <location filename="../qml/NodoMessages.qml" line="60"/>
         <source>CONNECTING</source>
-        <translation>连接</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="56"/>
         <source>APPLY</source>
-        <translation>申请</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="57"/>
         <source>APPLY PORT</source>
-        <translation>应用端口</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="58"/>
         <source>FORGET</source>
-        <translation>FORGET</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="61"/>
         <source>DISCONNECT</source>
-        <translation>断开连接</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="62"/>
         <source>DISCONNECTING</source>
-        <translation>断开连接</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="63"/>
         <source>Ethernet</source>
-        <translation>以太网</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="64"/>
         <source>Wi-Fi</source>
-        <translation>Wi-Fi</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="65"/>
         <source>Ethernet Name</source>
-        <translation>以太网名称</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="66"/>
         <source>SSID</source>
-        <translation>SSID</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="67"/>
         <source>DHCP</source>
-        <translation>DHCP</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="68"/>
         <location filename="../qml/NodoMessages.qml" line="82"/>
         <source>Address</source>
-        <translation>地址</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="69"/>
         <source>Subnet Mask</source>
-        <translation>子网掩码</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="70"/>
         <source>Router</source>
-        <translation>路由器</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="71"/>
         <source>DNS</source>
-        <translation>DNS</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="72"/>
         <source>Device Speed</source>
-        <translation>设备速度</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="73"/>
         <source>Signal Strength</source>
-        <translation>信号强度</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="74"/>
         <source>Security Type</source>
-        <translation>安全类型</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="75"/>
         <source>Frequency</source>
-        <translation>频率</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="76"/>
         <source>Password</source>
-        <translation>密码</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="77"/>
         <source>Current Network</source>
-        <translation>当前网络</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="78"/>
         <source>Available Networks</source>
-        <translation>可用网络</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="79"/>
         <source>ADVANCED</source>
-        <translation>高级</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="81"/>
         <location filename="../qml/NodoMessages.qml" line="120"/>
         <source>Ethernet cable disconnected!</source>
-        <translation>以太网线已断开！</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="84"/>
         <source>Loading</source>
-        <translation>正在加载</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="85"/>
         <source>New PIN is set</source>
-        <translation>已设置新PIN码</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="86"/>
         <source>PIN codes do not match.</source>
-        <translation>PIN码不匹配。</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="87"/>
         <source>Failed to change password</source>
-        <translation>密码更改失败</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="88"/>
         <source>Password changed successfully</source>
-        <translation>密码已成功更改</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="89"/>
-        <source>Input field can't be empty!</source>
-        <translation>输入字段不能为空！</translation>
+        <source>Input field can&apos;t be empty!</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="90"/>
         <source>ACCEPT</source>
-        <translation>接受</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="93"/>
         <source>Old password is incorrect!</source>
-        <translation>旧密码不正确！</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="122"/>
         <source>New PIN is set.</source>
-        <translation>新密码已设置。</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="123"/>
         <source>Password does not meet requirements.</source>
-        <translation>密码不符合要求。</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="151"/>
         <source>Starting</source>
-        <translation>开始</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="152"/>
         <source>Stopping</source>
-        <translation>停止</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="80"/>
         <location filename="../qml/NodoMessages.qml" line="119"/>
         <source>No network device found!</source>
-        <translation>未找到网络设备！</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="83"/>
         <source>Port</source>
-        <translation>港口</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="91"/>
         <source>Blockchain storage not found!</source>
-        <translation>未找到区块链存储！</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="92"/>
         <source>New blockchain storage found!</source>
-        <translation>发现新的区块链存储！</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="113"/>
         <source>No Error</source>
-        <translation>无错误</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="114"/>
         <source>Restarting tor service failed!</source>
-        <translation>重启 Tor 服务失败！</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="115"/>
         <source>Restarting monerod service failed!</source>
-        <translation>重启 monerod 服务失败！</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="116"/>
         <source>Connection to Network Manager service failed!</source>
-        <translation>连接到 Network Manager 服务失败！</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="117"/>
         <source>Connection to Nodonm service failed!</source>
-        <translation>连接到 Nodonm 服务失败！</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="118"/>
-        <source>IP couldn't be read!</source>
-        <translation>无法读取 IP 地址！</translation>
+        <source>IP couldn&apos;t be read!</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="121"/>
         <source>Something is wrong!</source>
-        <translation>出问题了！</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="124"/>
         <source>Passwords do not match.</source>
-        <translation>密码不匹配。</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="135"/>
         <source>Waiting</source>
-        <translation>等待</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="136"/>
         <source>Connected</source>
-        <translation>已连接</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="137"/>
         <source>No Internet</source>
-        <translation>无网络</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="138"/>
         <source>Disconnected</source>
-        <translation>断开连接</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="149"/>
         <source>Active</source>
-        <translation>有效</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="150"/>
         <source>Inactive</source>
-        <translation>已停用</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -1948,157 +1934,157 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoPopup.qml" line="17"/>
         <source>Are you sure?</source>
-        <translation>你确定吗？</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>NodoStatusScreen</name>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="236"/>
+        <location filename="../qml/NodoStatusScreen.qml" line="235"/>
         <source>Synchronized</source>
-        <translation>同步</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="236"/>
+        <location filename="../qml/NodoStatusScreen.qml" line="235"/>
         <source>Synchronizing</source>
-        <translation>同步中</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="96"/>
-        <location filename="../qml/NodoStatusScreen.qml" line="320"/>
-        <source>Update available</source>
-        <translation>有更新可用</translation>
-    </message>
-    <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="247"/>
-        <source>Block Height</source>
-        <translation>区块高度</translation>
-    </message>
-    <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="259"/>
-        <source>Version</source>
-        <translation>版本</translation>
-    </message>
-    <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="271"/>
-        <source>Outgoing Peers</source>
-        <translation>出站对等节点</translation>
-    </message>
-    <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="283"/>
-        <source>Incoming Peers</source>
-        <translation>即将加入的同侪</translation>
-    </message>
-    <message>
         <location filename="../qml/NodoStatusScreen.qml" line="319"/>
+        <source>Update available</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/NodoStatusScreen.qml" line="258"/>
+        <source>Version</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/NodoStatusScreen.qml" line="318"/>
         <source>Update</source>
-        <translation>更新</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="96"/>
-        <location filename="../qml/NodoStatusScreen.qml" line="320"/>
+        <location filename="../qml/NodoStatusScreen.qml" line="319"/>
         <source>Up to date</source>
-        <translation>最新</translation>
-    </message>
-    <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="102"/>
-        <source>Disconnected</source>
-        <translation>断开连接</translation>
-    </message>
-    <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="107"/>
-        <source>Synchronized (100%)</source>
-        <translation>已同步（100%）</translation>
-    </message>
-    <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="111"/>
-        <source>Synchronizing (</source>
-        <translation>同步（</translation>
-    </message>
-    <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="117"/>
-        <source>Not Synchronizing</source>
-        <translation>未同步</translation>
-    </message>
-    <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="121"/>
-        <source>Waiting</source>
-        <translation>等待</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="219"/>
         <source>MONERO DAEMON</source>
-        <translation>门罗守护进程</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="331"/>
+        <location filename="../qml/NodoStatusScreen.qml" line="246"/>
+        <source>Height</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/NodoStatusScreen.qml" line="270"/>
+        <source>Seeds</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/NodoStatusScreen.qml" line="282"/>
+        <source>Peers</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/NodoStatusScreen.qml" line="330"/>
         <source>Network</source>
-        <translation>网络</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="361"/>
+        <location filename="../qml/NodoStatusScreen.qml" line="360"/>
         <source>SERVICES</source>
-        <translation>服务</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="377"/>
+        <location filename="../qml/NodoStatusScreen.qml" line="375"/>
         <source>Daemon</source>
-        <translation>守护进程</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="389"/>
+        <location filename="../qml/NodoStatusScreen.qml" line="387"/>
         <source>Tor</source>
-        <translation>Tor</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="401"/>
+        <location filename="../qml/NodoStatusScreen.qml" line="399"/>
         <source>I2P</source>
-        <translation>I2P</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="413"/>
+        <location filename="../qml/NodoStatusScreen.qml" line="411"/>
         <source>LWS</source>
-        <translation>LWS</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="456"/>
+        <location filename="../qml/NodoStatusScreen.qml" line="454"/>
         <source>SYSTEM</source>
-        <translation>系统</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="508"/>
+        <location filename="../qml/NodoStatusScreen.qml" line="505"/>
         <source>Blockchain</source>
-        <translation>区块链</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="520"/>
+        <location filename="../qml/NodoStatusScreen.qml" line="517"/>
         <source>Storage</source>
-        <translation>存储</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="532"/>
+        <location filename="../qml/NodoStatusScreen.qml" line="529"/>
         <source>Uptime</source>
-        <translation>正常运行时间</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="425"/>
+        <location filename="../qml/NodoStatusScreen.qml" line="423"/>
         <source>MoneroPay</source>
-        <translation>MoneroPay</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="472"/>
+        <location filename="../qml/NodoStatusScreen.qml" line="102"/>
+        <source>DISCONNECTED</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/NodoStatusScreen.qml" line="107"/>
+        <source>SYNCHRONIZED (100%)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/NodoStatusScreen.qml" line="111"/>
+        <source>SYNCHRONIZING (</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/NodoStatusScreen.qml" line="117"/>
+        <source>NOT SYNCHRONIZING</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/NodoStatusScreen.qml" line="121"/>
+        <source>WAITING</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/NodoStatusScreen.qml" line="469"/>
         <source>CPU</source>
-        <translation>CPU</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="484"/>
+        <location filename="../qml/NodoStatusScreen.qml" line="481"/>
         <source>Temperature</source>
-        <translation>温度</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="496"/>
+        <location filename="../qml/NodoStatusScreen.qml" line="493"/>
         <source>RAM</source>
-        <translation>RAM</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -2107,7 +2093,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../src/NodoSystemControl.cpp" line="332"/>
         <location filename="../src/NodoSystemControl.cpp" line="337"/>
         <source>Error</source>
-        <translation>错误</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -2115,207 +2101,207 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="5"/>
         <source>(UTC +00:00) Coordinated Universal Time (UTC)</source>
-        <translation>(UTC +00:00) 协调世界时（UTC）</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="6"/>
         <source>(UTC +00:00) Greenwich Mean Time (GMT)</source>
-        <translation>(UTC +00:00) 格林尼治标准时间 (GMT)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="7"/>
         <source>(UTC +01:00) Central European Time (CET)</source>
-        <translation>(UTC +01:00) 中欧时间 (CET)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="8"/>
         <source>(UTC +02:00) Eastern European Time (EET)</source>
-        <translation>(UTC +02:00) 东欧时间 (EET)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="9"/>
         <source>(UTC +03:00) Moscow Standard Time (MSK)</source>
-        <translation>(UTC +03:00) 莫斯科标准时间 (MSK)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="10"/>
         <source>(UTC +03:30) Iran Standard Time (IRST)</source>
-        <translation>(UTC +03:30) 伊朗标准时间 (IRST)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="11"/>
         <source>(UTC +04:00) Gulf Standard Time (GST)</source>
-        <translation>(UTC +04:00) 海湾标准时间 (GST)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="12"/>
         <source>(UTC +04:30) Afghanistan Time (AFT)</source>
-        <translation>(UTC +04:30) 阿富汗时间 (AFT)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="13"/>
         <source>(UTC +05:00) Pakistan Standard Time (PKT)</source>
-        <translation>(UTC +05:00) 巴基斯坦标准时间 (PKT)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="14"/>
         <source>(UTC +05:30) Indian Standard Time (IST)</source>
-        <translation>(UTC +05:30) 印度标准时间 (IST)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="15"/>
         <source>(UTC +05:45) Nepal Time (NPT)</source>
-        <translation>(UTC +05:45) 尼泊尔时间 (NPT)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="16"/>
         <source>(UTC +06:00) Bangladesh Standard Time (BST)</source>
-        <translation>(UTC +06:00) 孟加拉标准时间 (BST)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="17"/>
         <source>(UTC +06:30) Myanmar Time (MMT)</source>
-        <translation>(UTC +06:30) 缅甸时间 (MMT)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="18"/>
         <source>(UTC +07:00) Indochina Time (ICT)</source>
-        <translation>(UTC +07:00) 印度支那时间 (ICT)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="19"/>
         <source>(UTC +08:00) China Standard Time (CST)</source>
-        <translation>(UTC +08:00) 中国标准时间 (CST)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="20"/>
         <source>(UTC +08:45) Australian Central Western Standard Time (ACWST)</source>
-        <translation>(UTC +08:45) 澳大利亚中西部标准时间 (ACWST)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="21"/>
         <source>(UTC +09:00) Japan Standard Time (JST)</source>
-        <translation>(UTC +09:00) 日本标准时间 (JST)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="22"/>
         <source>(UTC +09:30) Australian Central Standard Time (ACST)</source>
-        <translation>(UTC +09:30) 澳大利亚中部标准时间 (ACST)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="23"/>
         <source>(UTC +10:00) Australian Eastern Standard Time (AEST)</source>
-        <translation>(UTC +10:00) 澳大利亚东部标准时间 (AEST)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="24"/>
         <source>(UTC +10:30) Lord Howe Standard Time (LHST)</source>
-        <translation>(UTC +10:30) 霍华德勋爵标准时间（LHST）</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="25"/>
         <source>(UTC +11:00) Solomon Islands Time (SBT)</source>
-        <translation>(UTC +11:00) 所罗门群岛时间 (SBT)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="26"/>
         <source>(UTC +11:30) Norfolk Time (NFT)</source>
-        <translation>(UTC +11:30) 诺福克时间 (NFT)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="27"/>
         <source>(UTC +12:00) New Zealand Standard Time (NZST)</source>
-        <translation>(UTC +12:00) 新西兰标准时间 (NZST)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="28"/>
         <source>(UTC +12:45) Chatham Standard Time (CHAST)</source>
-        <translation>(UTC +12:45) 查塔姆标准时间 (CHAST)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="29"/>
         <source>(UTC +13:00) Tonga Time (TOT)</source>
-        <translation>(UTC +13:00) 汤加时间 (TOT)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="30"/>
         <source>(UTC +14:00) Line Islands Time (LINT)</source>
-        <translation>(UTC +14:00) 线群岛时间 (LINT)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="31"/>
         <source>(UTC -01:00) Azores Time (AZOT)</source>
-        <translation>(UTC -01:00) 亚速尔群岛时间 (AZOT)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="32"/>
         <source>(UTC -02:00) Fernando de Noronha Time (FNT)</source>
-        <translation>(UTC -02:00) 费尔南多·迪诺罗尼亚时间 (FNT)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="33"/>
         <source>(UTC -03:00) Amazon Standard Time (AMT)</source>
-        <translation>(UTC -03:00) 亚马逊标准时间 (AMT)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="34"/>
         <source>(UTC -03:30) Newfoundland Standard Time (NST)</source>
-        <translation>(UTC -03:30) 新foundland标准时间 (NST)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="35"/>
         <source>(UTC -04:00) Atlantic Standard Time (AST)</source>
-        <translation>(UTC -04:00) 大西洋标准时间 (AST)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="36"/>
         <source>(UTC -04:30) Venezuelan Standard Time (VET)</source>
-        <translation>(UTC -04:30) 委内瑞拉标准时间 (VET)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="37"/>
         <source>(UTC -05:00) Eastern Standard Time (EST)</source>
-        <translation>(UTC -05:00) 东部标准时间 (EST)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="38"/>
         <source>(UTC -06:00) Central Standard Time (CST)</source>
-        <translation>(UTC -06:00) 中部标准时间 (CST)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="39"/>
         <source>(UTC -07:00) Mountain Standard Time (MST)</source>
-        <translation>(UTC -07:00) 落基山标准时间 (MST)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="40"/>
         <source>(UTC -08:00) Pacific Standard Time (PST)</source>
-        <translation>(UTC -08:00) 太平洋标准时间 (PST)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="41"/>
         <source>(UTC -09:00) Alaska Standard Time (AKST)</source>
-        <translation>(UTC -09:00) 阿拉斯加标准时间 (AKST)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="42"/>
         <source>(UTC -10:00) Hawaii-Aleutian Standard Time (HAST)</source>
-        <translation>(UTC -10:00) 夏威夷-阿留申标准时间 (HAST)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="43"/>
         <source>(UTC -11:00) Samoa Standard Time (SST)</source>
-        <translation>(UTC -11:00) 萨摩亚标准时间 (SST)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="44"/>
         <source>(UTC -12:00) Baker Island Time (BIT)</source>
-        <translation>(UTC -12:00) 贝克岛时间 (BIT)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="45"/>
         <source>(UTC -13:00) Niue Time (NUT)</source>
-        <translation>(UTC -13:00) 纽埃时间 (NUT)</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -2323,14 +2309,13 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/main.qml" line="53"/>
         <source>NodoUI</source>
-        <translation>NodoUI</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>5秒后关机。
-松开即可取消。</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 </TS>
