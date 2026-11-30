@@ -62,6 +62,8 @@ Item
     property color dataFieldTextBGColorNightModeOn: "#212121" //RGB 33
     property color dataFieldTextBGColorNightModeOff: "#212121"
 
+    property int buttonWidth: 420
+
     property color buttonTextColorNightModeOn: defaultColorNightModeOff //"#F5F5F5"			//1TEXT FONT//
     property color buttonBGColorNightModeOn: defaultColorNightModeOn //"#AE0000"							//NMCOLOR2//			
 
