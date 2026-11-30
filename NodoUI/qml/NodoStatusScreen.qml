@@ -242,8 +242,8 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: labelSize + 40
-            itemText: qsTr("Block Height")
+            itemSize: 380//labelSize + 40
+            itemText: qsTr("Height")
             valueText: nodoSystemStatus.getIntValueFromKey("height")
         }
 
@@ -254,7 +254,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: labelSize + 40
+            itemSize: 380//labelSize + 40
             itemText: qsTr("Version")
             valueText: nodoSystemStatus.getIntValueFromKey("version")
         }
@@ -266,8 +266,8 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: labelSize + 40
-            itemText: qsTr("Outgoing Peers")
+            itemSize: 380//labelSize + 40
+            itemText: qsTr("Seeds")
             valueText: nodoSystemStatus.getIntValueFromKey("outgoing_connections_count")
         }
 
@@ -278,8 +278,8 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: labelSize + 40
-            itemText: qsTr("Incoming Peers")
+            itemSize: 380//labelSize + 40
+            itemText: qsTr("Peers")
             valueText: nodoSystemStatus.getIntValueFromKey("incoming_connections_count")
         }
 /*
@@ -290,7 +290,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: componentWidth
             height: statusScreenInfoFieldHeight
-            itemSize: labelSize + 40
+            itemSize: 380//labelSize + 40
             itemText: qsTr("White Peerlist")
             valueText: nodoSystemStatus.getIntValueFromKey("white_peerlist_size")
         }
@@ -302,7 +302,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: labelSize + 40
+            itemSize: 380//labelSize + 40
             itemText: qsTr("Grey Peerlist")
             valueText: nodoSystemStatus.getIntValueFromKey("grey_peerlist_size")
         }
@@ -314,7 +314,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: labelSize + 40
+            itemSize: 380//labelSize + 40
             itemText: qsTr("Update")
             valueText: (true === nodoSystemStatus.getBoolValueFromKey("update_available")) ? qsTr("Update available") : qsTr("Up to date")
         }
@@ -326,7 +326,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: labelSize + 40
+            itemSize: 380//labelSize + 40
             itemText: qsTr("Network")
         }
     }
