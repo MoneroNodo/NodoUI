@@ -50,6 +50,7 @@ sudo cp $NODO_DAEMON_PROJECT_PATH/config/logind.conf /etc/systemd/
 /usr/lib/qt6/bin/lupdate $NODO_UI_PROJECT_PATH/NodoUI.pro
 /usr/lib/qt6/bin/lrelease $NODO_UI_PROJECT_PATH/NodoUI.pro
 
+sudo rm $NODO_I18N_PATH/*.qm
 sudo cp $NODO_UI_PROJECT_PATH/i18n/*.qm $NODO_I18N_PATH
 
 #permissions etc.
