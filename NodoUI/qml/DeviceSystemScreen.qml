@@ -5,19 +5,41 @@ import QtQuick.VirtualKeyboard
 import NodoSystem 1.1
 import NodoCanvas 1.0
 
+Item {
+        function onCalculateMaximumTextLabelLength() {
+        if(deviceLockPinSettingsButton.labelRectRoundSize > labelSize)
+            labelSize = deviceLockPinSettingsButton.labelRectRoundSize
+
+        if(deviceSSHButton.labelRectRoundSize > labelSize)
+            labelSize = deviceSSHButton.labelRectRoundSize + 1
+
+        if(deviceLogsButton.labelRectRoundSize > labelSize)
+            labelSize = deviceLogsButton.labelRectRoundSize + 1
+
+        if(systemResetButton.labelRectRoundSize > labelSize)
+            labelSize = systemResetButton.labelRectRoundSize + 1
+
+        if(systemShutdownButton.labelRectRoundSize > labelSize)
+            labelSize = systemShutdownButton.labelRectRoundSize + 1
+
+        if(systemRecoveryButton.labelRectRoundSize > labelSize)
+            labelSize = systemRecoveryButton.labelRectRoundSize + 1
+
 Rectangle {
     id: deviceSystemMainScreen
     anchors.fill: parent
     color: "black"
 
-    property int buttonWidth: 380
     property bool shouldReboot: false
+
+    Component.onCompleted: {
+        onCalculateMaximumTextLabelLength()
+    }
 
     Rectangle {
         id: deviceSystemScreen
         anchors.fill: parent
 
-        property int buttonSize: 380
         property int buttonTopMargin: 40
         color: "black"
         visible: true
@@ -28,7 +50,7 @@ Rectangle {
             anchors.top: deviceSystemScreen.top
             text: qsTr("PIN SETTINGS")
             height: NodoSystem.nodoItemHeight
-            width: deviceSystemScreen.buttonSize
+            width: labelSize //NodoSystem.buttonWidth
             font.pixelSize: NodoSystem.buttonTextFontSize
             onClicked: { pageLoader.source = "DeviceLockPinScreen.qml" }
         }
@@ -53,7 +75,7 @@ Rectangle {
             anchors.top: deviceLockPinSettingsButton.bottom
             anchors.topMargin: deviceSystemScreen.buttonTopMargin
             text: qsTr("ADMIN & SSH")
-            width: deviceSystemScreen.buttonSize
+            width: labelSize //NodoSystem.buttonWidth
             height: NodoSystem.nodoItemHeight
             font.pixelSize: NodoSystem.buttonTextFontSize
             onClicked: { pageLoader.source = "DeviceSSHScreen.qml" }
@@ -80,7 +102,7 @@ Rectangle {
             anchors.topMargin: deviceSystemScreen.buttonTopMargin
             text: qsTr("LOGS")
             height: NodoSystem.nodoItemHeight
-            width: deviceSystemScreen.buttonSize
+            width: labelSize //NodoSystem.buttonWidth
             font.pixelSize: NodoSystem.buttonTextFontSize
             onClicked: { pageLoader.source = "DeviceLogsScreen.qml" }
         }
@@ -105,7 +127,7 @@ Rectangle {
             anchors.topMargin: deviceSystemScreen.buttonTopMargin + 30
             text: qsTr("RESTART")
             height: NodoSystem.nodoItemHeight
-            width: deviceSystemScreen.buttonSize
+            width: labelSize //NodoSystem.buttonWidth
             font.pixelSize: NodoSystem.buttonTextFontSize
             onClicked: {
                 deviceSystemPopup.commandID = 0;
@@ -135,7 +157,7 @@ Rectangle {
             anchors.topMargin: deviceSystemScreen.buttonTopMargin
             text: qsTr("SHUTDOWN")
             height: NodoSystem.nodoItemHeight
-            width: deviceSystemScreen.buttonSize
+            width: labelSize //NodoSystem.buttonWidth
             font.pixelSize: NodoSystem.buttonTextFontSize
             onClicked: {
                 deviceSystemPopup.commandID = 1;
@@ -165,7 +187,7 @@ Rectangle {
             anchors.topMargin: deviceSystemScreen.buttonTopMargin + 30
             text: qsTr("RECOVERY")
             height: NodoSystem.nodoItemHeight
-            width: deviceSystemScreen.buttonSize
+            width: labelSize //NodoSystem.buttonWidth
             font.pixelSize: NodoSystem.buttonTextFontSize
             backgroundColor:  NodoSystem.highlightedColorNightModeOn
             onClicked: {
@@ -265,7 +287,7 @@ Rectangle {
                     verticalAlignment: Text.AlignVCenter
                     font.pixelSize: NodoSystem.descriptionTextFontSize
                     color: nodoControl.appTheme ? NodoSystem.descriptionTextFontColorNightModeOn : NodoSystem.descriptionTextFontColorNightModeOff
-                    text: qsTr("Attempts to fix filesystem errors without deleting data.")
+                    text: qsTr("Fix filesystem errors without deleting data.")
                 }
             }
 
@@ -303,7 +325,7 @@ Rectangle {
                     verticalAlignment: Text.AlignVCenter
                     font.pixelSize: NodoSystem.descriptionTextFontSize
                     color: nodoControl.appTheme ? NodoSystem.descriptionTextFontColorNightModeOn : NodoSystem.descriptionTextFontColorNightModeOff
-                    text: qsTr("Also deletes all LWS data.")
+                    text: qsTr("Will delete all LWS data.")
                 }
             }
 
@@ -341,7 +363,7 @@ Rectangle {
                     verticalAlignment: Text.AlignVCenter
                     font.pixelSize: NodoSystem.descriptionTextFontSize
                     color: nodoControl.appTheme ? NodoSystem.descriptionTextFontColorNightModeOn : NodoSystem.descriptionTextFontColorNightModeOff
-                    text: qsTr("Reset all settings back to Factory defaults.")
+                    text: qsTr("Reset all settings to Factory defaults.")
                 }
 
             }
@@ -353,7 +375,7 @@ Rectangle {
                 anchors.topMargin: NodoSystem.nodoTopMargin
                 text: qsTr("START")
                 height: NodoSystem.nodoItemHeight
-                width: 380
+                width: NodoSystem.buttonWidth
                 font.pixelSize: NodoSystem.buttonTextFontSize
                 onClicked: {
                     deviceSystemPopup.commandID = 2;
@@ -369,7 +391,7 @@ Rectangle {
                 anchors.leftMargin: 16
                 text: systemMessages.messages[NodoMessages.Message.Cancel]
                 height: NodoSystem.nodoItemHeight
-                width: 380
+                width: NodoSystem.buttonWidth
                 font.pixelSize: NodoSystem.buttonTextFontSize
                 onClicked: {
                     deviceSystemScreen.visible = true
@@ -406,4 +428,5 @@ Rectangle {
             close()
         }
     }
+}
 }
