@@ -430,7 +430,7 @@ Rectangle {
         anchors.left: systemStatus.right
         anchors.top: statusScreen.top
         anchors.topMargin: 42
-        width: 710
+        width: 680
         anchors.leftMargin: cardMargin
         //anchors.rightMargin: 2//cardMargin
         height: uptimeField.y + uptimeField.height + componentBottomMargin
@@ -514,7 +514,7 @@ Rectangle {
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
             itemSize: uptimeField.paintedWidth
-            itemText: qsTr("Storage")
+            itemText: qsTr("eMMC")
             valueText: systemMessages.messages[NodoMessages.Message.Loading]
         }
 
