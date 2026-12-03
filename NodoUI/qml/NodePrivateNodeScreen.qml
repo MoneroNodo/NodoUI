@@ -9,7 +9,6 @@ Item {
     id: nodePrivateNodeScreen
     property int labelSize: 0
     property int inputFieldWidth: 1200
-    property int buttonWidth: 380
     property bool isRPCEnabled
     property int rpcPort
 
@@ -21,16 +20,17 @@ Item {
     }
 
     function onCalculateMaximumTextLabelLength() {
-
+        if(privateNodeSwitchText.itemSize > labelSize)
+        labelSize = privateNodeSwitchText.itemSize + 1
 
         if(privateNodePortField.labelRectRoundSize > labelSize)
-        labelSize = privateNodePortField.labelRectRoundSize
+        labelSize = privateNodePortField.labelRectRoundSize + 1
 
         if(privateNodeUserNameField.labelRectRoundSize > labelSize)
-        labelSize = privateNodeUserNameField.labelRectRoundSize
+        labelSize = privateNodeUserNameField.labelRectRoundSize + 1
 
         if(privateNodePasswordField.labelRectRoundSize > labelSize)
-        labelSize = privateNodePasswordField.labelRectRoundSize
+        labelSize = privateNodePasswordField.labelRectRoundSize + 1
     }
 
     Connections {
@@ -75,7 +75,7 @@ Item {
             height: privateNodeSwitchRect.height
             anchors.top: privateNodeSwitchRect.top
             anchors.left: privateNodeSwitchRect.left
-            itemSize: buttonWidth
+            itemSize: labelSize
             text: qsTr("Private Node")
         }
 
@@ -112,7 +112,7 @@ Item {
         anchors.topMargin: NodoSystem.nodoTopMargin
         height: NodoSystem.nodoItemHeight
         width: buttonWidth + privateNodeSwitch.width 
-        itemSize: buttonWidth
+        itemSize: labelSize
         valueFontSize: NodoSystem.monospaceInfoFontSize
         fontFamily: NodoSystem.fontJetBrainsMono.name
         itemText: systemMessages.messages[NodoMessages.Message.Port]
@@ -140,7 +140,7 @@ Item {
         anchors.topMargin: NodoSystem.nodoTopMargin
         width: inputFieldWidth
         height: NodoSystem.nodoItemHeight
-        itemSize: buttonWidth
+        itemSize: labelSize
         valueFontSize: NodoSystem.monospaceInfoFontSize
         fontFamily: NodoSystem.fontJetBrainsMono.name
         itemText: qsTr("Username")
@@ -155,7 +155,7 @@ Item {
         anchors.topMargin: NodoSystem.nodoTopMargin
         width: inputFieldWidth
         height: NodoSystem.nodoItemHeight
-        itemSize: buttonWidth
+        itemSize: labelSize
         valueFontSize: NodoSystem.monospaceInfoFontSize
         fontFamily: NodoSystem.fontJetBrainsMono.name
         itemText: qsTr("Password")
@@ -171,7 +171,7 @@ Item {
         anchors.topMargin: NodoSystem.nodoTopMargin
         text: systemMessages.messages[NodoMessages.Message.Apply]
         height: NodoSystem.nodoItemHeight
-        width: 380
+        width: labelSize
         font.pixelSize: NodoSystem.buttonTextFontSize
         isActive: false
         onPressed:

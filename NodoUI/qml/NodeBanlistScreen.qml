@@ -11,7 +11,6 @@ Item {
 
     property int labelSize: 0
     property int checkBoxMargin: 0
-    property int buttonWidth: 380
 
     Component.onCompleted: {
         onCalculateMaximumTextLabelLength()
@@ -65,7 +64,7 @@ Item {
 
             NodoLabel {
                 id: nodeBanlistScreenIndex1Text
-                width: buttonWidth - nodeBanlistScreenIndex1Check.width
+                width: NodoSystem.buttonWidth - nodeBanlistScreenIndex1Check.width
                 height: nodeBanlistScreenIndex1Check.height
                 anchors.left: nodeBanlistScreenIndex1Check.right
                 anchors.leftMargin: nodeBanlistScreen.checkBoxMargin
@@ -96,7 +95,7 @@ Item {
 
             NodoLabel {
                 id: nodeBanlistScreenIndex2Text
-                width: buttonWidth - nodeBanlistScreenIndex2Check.width
+                width: NodoSystem.buttonWidth - nodeBanlistScreenIndex2Check.width
                 height: nodeBanlistScreenIndex2Check.height
                 anchors.left: nodeBanlistScreenIndex2Check.right
                 anchors.leftMargin: nodeBanlistScreen.checkBoxMargin
@@ -127,7 +126,7 @@ Item {
 
             NodoLabel {
                 id: nodeBanlistScreenIndex3Text
-                width: buttonWidth - nodeBanlistScreenIndex3Check.width
+                width: nodeBanlistScreenIndex3Text.paintedWidth + nodeBanlistScreenIndex3Check.width
                 height: nodeBanlistScreenIndex3Check.height
                 anchors.left: nodeBanlistScreenIndex3Check.right
                 anchors.leftMargin: nodeBanlistScreen.checkBoxMargin
@@ -142,7 +141,7 @@ Item {
         anchors.topMargin: NodoSystem.nodoTopMargin -2
         height: NodoSystem.nodoItemHeight
         font.pixelSize: NodoSystem.buttonTextFontSize
-        width: 380 //nodeBanlistScreenIndex3Check.width + nodeBanlistScreenIndex3Text.width
+        width: NodoSystem.buttonWidth
         text: qsTr("APPLY")
         isActive: false
         onClicked: {
@@ -160,7 +159,7 @@ Item {
         anchors.top: applyBanlistButton.top
         anchors.leftMargin: 25
         height: NodoSystem.nodoItemHeight
-        width: 380
+        width: NodoSystem.buttonWidth
         font.pixelSize: NodoSystem.buttonTextFontSize
         text: qsTr("CLEAR")
         onClicked: {

@@ -130,16 +130,16 @@ Item {
 
     function onCalculateMaximumTextLabelLength() {
         if(incomingPeersLimitField.labelRectRoundSize > labelSize)
-            labelSize = incomingPeersLimitField.labelRectRoundSize + 10
+            labelSize = incomingPeersLimitField.labelRectRoundSize + 1
 
         if(outgoingPeersLimitField.labelRectRoundSize > labelSize)
-            labelSize = outgoingPeersLimitField.labelRectRoundSize + 10
+            labelSize = outgoingPeersLimitField.labelRectRoundSize + 1
 
         if(rateLimitUpField.labelRectRoundSize > labelSize)
-            labelSize = rateLimitUpField.labelRectRoundSize + 10
+            labelSize = rateLimitUpField.labelRectRoundSize + 1
 
         if(rateLimitDownField.labelRectRoundSize > labelSize)
-            labelSize = rateLimitDownField.labelRectRoundSize + 10
+            labelSize = rateLimitDownField.labelRectRoundSize + 1
     }
 
     NodoInputField {
@@ -148,8 +148,8 @@ Item {
         anchors.top: nodeBandwidthScreen.top
         width: inputFieldWidth
         height: NodoSystem.nodoItemHeight
-        itemSize: buttonWidth
-        itemText: qsTr("Outgoing Peers")
+        itemSize: labelSize
+        itemText: qsTr("Seeds")
         valueText: outgoingPeersLimit
         textFlag: Qt.ImhDigitsOnly
         readOnlyFlag: inputFieldReadOnly
@@ -175,8 +175,8 @@ Item {
         anchors.topMargin: NodoSystem.nodoTopMargin
         width: inputFieldWidth
         height: NodoSystem.nodoItemHeight
-        itemSize: buttonWidth
-        itemText: qsTr("Incoming Peers")
+        itemSize: labelSize
+        itemText: qsTr("Peers")
         valueText: incomingPeersLimit
         textFlag: Qt.ImhDigitsOnly
         readOnlyFlag: inputFieldReadOnly
@@ -206,7 +206,7 @@ Item {
             id: rateLimitUpField
             width: inputFieldWidth
             height: NodoSystem.nodoItemHeight
-            itemSize: buttonWidth
+            itemSize: labelSize
             itemText: qsTr("Upload Speed")
             textFlag: Qt.ImhDigitsOnly
             validator: IntValidator{bottom: 0}
@@ -248,7 +248,7 @@ Item {
                 height: rateLimitUpUnlimitedSwitchRect.height
                 anchors.left: rateLimitUpUnlimitedSwitchRect.left
                 anchors.top: rateLimitUpUnlimitedSwitchRect.top
-                width: buttonWidth - 80
+                width: labelSize
                 text: qsTr("Unlimited")
             }
 
@@ -297,7 +297,7 @@ Item {
             anchors.top: rateLimitDownFieldRect.top
             width: inputFieldWidth
             height: NodoSystem.nodoItemHeight
-            itemSize: buttonWidth
+            itemSize: labelSize
             itemText: qsTr("Download Speed")
             textFlag: Qt.ImhDigitsOnly
             validator: IntValidator{bottom: 0}
@@ -339,7 +339,7 @@ Item {
                 height: rateLimitDownUnlimitedSwitchRect.height
                 anchors.left: rateLimitDownUnlimitedSwitchRect.left
                 anchors.top: rateLimitDownUnlimitedSwitchRect.top
-                width: buttonWidth - 80
+                width: labelSize
                 text: qsTr("Unlimited")
             }
 
@@ -380,7 +380,7 @@ Item {
         anchors.left: nodeBandwidthScreen.left
         anchors.top: rateLimitDownFieldRect.bottom
         anchors.topMargin: NodoSystem.nodoTopMargin
-        width: 380
+        width: NodoSystem.buttonWidth
         text: systemMessages.messages[NodoMessages.Message.Apply]
         height: NodoSystem.nodoItemHeight
         font.pixelSize: NodoSystem.buttonTextFontSize
