@@ -123,7 +123,7 @@ Rectangle {
     }
 
     function onCalculateMaximumTextLabelLength() {
-        if(syncStatusField.labelRectRoundSize > labelSize)
+/*        if(syncStatusField.labelRectRoundSize > labelSize)
             labelSize = syncStatusField.labelRectRoundSize
 
         if(currentBlockHeightField.labelRectRoundSize > labelSize)
@@ -137,19 +137,19 @@ Rectangle {
 
         if(incomingConnectionsField.labelRectRoundSize > labelSize)
             labelSize = incomingConnectionsField.labelRectRoundSize
-/*
+
         if(whitePeerlistSizeField.labelRectRoundSize > labelSize)
             labelSize = whitePeerlistSizeField.labelRectRoundSize
 
         if(greyPeerlistSizeField.labelRectRoundSize > labelSize)
             labelSize = greyPeerlistSizeField.labelRectRoundSize
-*/
+
         if(updateAvailableField.labelRectRoundSize > labelSize)
             labelSize = updateAvailableField.labelRectRoundSize
 
         if(networkConnectionField.labelRectRoundSize > labelSize)
             labelSize = networkConnectionField.labelRectRoundSize
-/*
+
         if(moneroNodeField.labelRectRoundSize > labelSize)
             labelSize = moneroNodeField.labelRectRoundSize
 
@@ -164,22 +164,22 @@ Rectangle {
 
         //if(moneroPayField.labelRectRoundSize > labelSize)
         //    labelSize = moneroPayField.labelRectRoundSize
-
+*/
         if(cpuField.labelRectRoundSize > labelSize)
-            labelSize = cpuField.labelRectRoundSize
+            labelSize = cpuField.labelRectRoundSize + 1
 
         if(cpuTemperatureField.labelRectRoundSize > labelSize)
-            labelSize = cpuTemperatureField.labelRectRoundSize
+            labelSize = cpuTemperatureField.labelRectRoundSize + 1
 
         if(ramField.labelRectRoundSize > labelSize)
             labelSize = ramField.labelRectRoundSize
 
         if(blockchainStorageField.labelRectRoundSize > labelSize)
-            labelSize = blockchainStorageField.labelRectRoundSize
+            labelSize = blockchainStorageField.labelRectRoundSize + 1
 
         if(systemStorageField.labelRectRoundSize > labelSize)
-            labelSize = systemStorageField.labelRectRoundSize
-*/
+            labelSize = systemStorageField.labelRectRoundSize + 1
+
     }
 
     NodoCanvas {
@@ -242,7 +242,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: 380//labelSize + 40
+            itemSize: 330
             itemText: qsTr("Height")
             valueText: nodoSystemStatus.getIntValueFromKey("height")
         }
@@ -254,7 +254,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: 380//labelSize + 40
+            itemSize: 330
             itemText: qsTr("Version")
             valueText: nodoSystemStatus.getIntValueFromKey("version")
         }
@@ -266,7 +266,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: 380//labelSize + 40
+            itemSize: 330
             itemText: qsTr("Seeds")
             valueText: nodoSystemStatus.getIntValueFromKey("outgoing_connections_count")
         }
@@ -278,7 +278,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: 380//labelSize + 40
+            itemSize: 330
             itemText: qsTr("Peers")
             valueText: nodoSystemStatus.getIntValueFromKey("incoming_connections_count")
         }
@@ -290,7 +290,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: componentWidth
             height: statusScreenInfoFieldHeight
-            itemSize: 380//labelSize + 40
+            itemSize: 330
             itemText: qsTr("White Peerlist")
             valueText: nodoSystemStatus.getIntValueFromKey("white_peerlist_size")
         }
@@ -302,7 +302,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: 380//labelSize + 40
+            itemSize: 330
             itemText: qsTr("Grey Peerlist")
             valueText: nodoSystemStatus.getIntValueFromKey("grey_peerlist_size")
         }
@@ -314,7 +314,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: 380//labelSize + 40
+            itemSize: 330
             itemText: qsTr("Update")
             valueText: (true === nodoSystemStatus.getBoolValueFromKey("update_available")) ? qsTr("Update available") : qsTr("Up to date")
         }
@@ -326,7 +326,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: 380//labelSize + 40
+            itemSize: 330//labelSize + 40
             itemText: qsTr("Network")
         }
     }
@@ -338,7 +338,7 @@ Rectangle {
         anchors.top: statusScreen.top
         anchors.topMargin: 42
         anchors.leftMargin: cardMargin
-        width: 460
+        width: 490
         height: moneroPayField.y + moneroPayField.height + componentBottomMargin
         color: NodoSystem.dataFieldTextBGColorNightModeOff
 
@@ -371,7 +371,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: labelSize - 60
+            itemSize: 245
             itemText: qsTr("Daemon")
             valueText: ""
         }
@@ -383,7 +383,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: labelSize - 60
+            itemSize: 245
             itemText: qsTr("Tor")
             valueText: ""
         }
@@ -395,7 +395,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: labelSize - 60
+            itemSize: 245
             itemText: qsTr("I2P")
             valueText: ""
         }
@@ -407,7 +407,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: labelSize - 60
+            itemSize: 245
             itemText: qsTr("LWS")
             valueText: ""
         }
@@ -419,7 +419,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: labelSize - 60
+            itemSize: 245
             itemText: qsTr("MoneroPay")
             valueText: ""
         }
@@ -465,7 +465,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: labelSize + 20
+            itemSize: uptimeField.paintedWidth
             itemText: qsTr("CPU")
             valueText: systemMessages.messages[NodoMessages.Message.Loading]
         }
@@ -477,7 +477,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: labelSize + 20
+            itemSize: uptimeField.paintedWidth
             itemText: qsTr("Temperature")
             valueText: systemMessages.messages[NodoMessages.Message.Loading]
         }
@@ -489,7 +489,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: labelSize + 20
+            itemSize: uptimeField.paintedWidth
             itemText: qsTr("RAM")
             valueText: systemMessages.messages[NodoMessages.Message.Loading]
         }
@@ -501,7 +501,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: labelSize + 20
+            itemSize: uptimeField.paintedWidth
             itemText: qsTr("SSD")
             valueText: systemMessages.messages[NodoMessages.Message.Loading]
         }
@@ -513,7 +513,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: labelSize + 20
+            itemSize: uptimeField.paintedWidth
             itemText: qsTr("Storage")
             valueText: systemMessages.messages[NodoMessages.Message.Loading]
         }
@@ -525,7 +525,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: labelSize + 20
+            itemSize: uptimeField.paintedWidth
             itemText: qsTr("Uptime")
             valueText: systemMessages.messages[NodoMessages.Message.Loading]
         }
