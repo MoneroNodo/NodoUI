@@ -5,6 +5,18 @@ import QtQuick.VirtualKeyboard
 import NodoSystem 1.1
 import NodoCanvas 1.0
 
+Rectangle {
+    id: deviceSystemMainScreen
+    anchors.fill: parent
+    color: "black"
+
+    property bool shouldReboot: false
+    property int labelSize: 0
+
+    Component.onCompleted: {
+        onCalculateMaximumTextLabelLength()
+    }
+
 Item {
         function onCalculateMaximumTextLabelLength() {
         if(deviceLockPinSettingsButton.labelRectRoundSize > labelSize)
@@ -24,18 +36,8 @@ Item {
 
         if(systemRecoveryButton.labelRectRoundSize > labelSize)
             labelSize = systemRecoveryButton.labelRectRoundSize + 1
-
-Rectangle {
-    id: deviceSystemMainScreen
-    anchors.fill: parent
-    color: "black"
-
-    property bool shouldReboot: false
-
-    Component.onCompleted: {
-        onCalculateMaximumTextLabelLength()
-    }
-
+        }
+        
     Rectangle {
         id: deviceSystemScreen
         anchors.fill: parent
