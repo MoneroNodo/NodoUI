@@ -186,7 +186,7 @@ Item {
             verticalAlignment: Text.AlignVCenter
             font.pixelSize: NodoSystem.descriptionTextFontSize
             color: nodoControl.appTheme ? NodoSystem.descriptionTextFontColorNightModeOn : NodoSystem.descriptionTextFontColorNightModeOff
-            text: qsTr("Blockchain sync through Tor, includes Updates, Price Ticker and News.")
+            text: qsTr("Route all data including blockchain sync through Tor.")
         }
     }
 
@@ -195,6 +195,7 @@ Item {
         anchors.left: nodeTorScreen.left
         anchors.top: torRouteSwitchRect.bottom
         anchors.topMargin: NodoSystem.nodoTopMargin
+        anchors.leftMargin: NodoSystem.padding
         width: infoFieldWidth
         height: NodoSystem.nodoItemHeight
         itemSize: labelSize
@@ -209,6 +210,7 @@ Item {
         anchors.left: nodeTorScreen.left
         anchors.top: torOnionAddressField.bottom
         anchors.topMargin: NodoSystem.nodoTopMargin
+        anchors.leftMargin: NodoSystem.padding
         width: labelSize + torSwitch.width
         height: NodoSystem.nodoItemHeight
         itemSize: labelSize

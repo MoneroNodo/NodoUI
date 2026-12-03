@@ -20,8 +20,8 @@ Item {
     }
 
     function onCalculateMaximumTextLabelLength() {
-        if(privateNodeSwitchText.itemSize > labelSize)
-        labelSize = privateNodeSwitchText.itemSize + 1
+        if(privateNodeSwitchText.labelRectRoundSize > labelSize)
+        labelSize = privateNodeSwitchText.labelRectRoundSize + 1
 
         if(privateNodePortField.labelRectRoundSize > labelSize)
         labelSize = privateNodePortField.labelRectRoundSize + 1
@@ -102,7 +102,7 @@ Item {
         verticalAlignment: Text.AlignVCenter
         font.pixelSize: NodoSystem.descriptionTextFontSize
         color: nodoControl.appTheme ? NodoSystem.descriptionTextFontColorNightModeOn : NodoSystem.descriptionTextFontColorNightModeOff
-        text: qsTr("Require wallets to enter a username and password to use this node.")
+        text: qsTr("Require wallets to enter a username and password.")
     }
 
     NodoInfoField {

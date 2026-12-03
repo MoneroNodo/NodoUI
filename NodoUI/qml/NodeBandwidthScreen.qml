@@ -8,7 +8,7 @@ import NodoCanvas 1.0
 Item {
     id: nodeBandwidthScreen
     property int labelSize: 0
-    property int inputFieldWidth: 550
+    property int inputFieldWidth: 800
     property int buttonWidth: 380
     property bool inputFieldReadOnly: false
     property bool switchCheckable: true

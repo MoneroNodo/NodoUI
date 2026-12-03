@@ -146,6 +146,7 @@ Item {
         anchors.left: nodeI2PScreen.left
         anchors.top: i2pSwitchRect.bottom
         anchors.topMargin: NodoSystem.nodoTopMargin
+        anchors.leftMargin: NodoSystem.padding
         width: infoFieldWidth
         height: NodoSystem.nodoItemHeight
         itemSize: labelSize
@@ -160,6 +161,7 @@ Item {
         anchors.left: nodeI2PScreen.left
         anchors.top: i2pAddressField.bottom
         anchors.topMargin: NodoSystem.nodoTopMargin
+        anchors.leftMargin: NodoSystem.padding
         width: labelSize + i2pSwitch.width
         height: NodoSystem.nodoItemHeight
         itemSize: labelSize

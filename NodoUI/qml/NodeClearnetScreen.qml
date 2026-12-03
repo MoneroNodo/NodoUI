@@ -180,6 +180,7 @@ Item {
         anchors.left: nodeClearnetScreen.left
         anchors.top: hiddenRPCSwitchDescription2.bottom
         anchors.topMargin: (NodoSystem.nodoTopMargin*3) + 5
+        anchors.leftMargin: NodoSystem.padding
         width: labelSize + 360
         height: NodoSystem.nodoItemHeight
         itemSize: labelSize
@@ -194,6 +195,7 @@ Item {
         anchors.left: nodeClearnetScreen.left
         anchors.top: clearnetAddressField.bottom
         anchors.topMargin: NodoSystem.nodoTopMargin
+        anchors.leftMargin: NodoSystem.padding
         width: labelSize + hiddenRPCSwitch.width
         height: NodoSystem.nodoItemHeight
         itemSize: labelSize

@@ -18,13 +18,13 @@ Item {
 
     function onCalculateMaximumTextLabelLength() {
         if(nodeBanlistScreenIndex1Text.labelRectRoundSize > labelSize)
-        labelSize = nodeBanlistScreenIndex1Text.labelRectRoundSize
+        labelSize = nodeBanlistScreenIndex1Text.labelRectRoundSize + 1
 
         if(nodeBanlistScreenIndex2Text.labelRectRoundSize > labelSize)
-        labelSize = nodeBanlistScreenIndex2Text.labelRectRoundSize
+        labelSize = nodeBanlistScreenIndex2Text.labelRectRoundSize + 1
 
         if(nodeBanlistScreenIndex3Text.labelRectRoundSize > labelSize)
-        labelSize = nodeBanlistScreenIndex3Text.labelRectRoundSize
+        labelSize = nodeBanlistScreenIndex3Text.labelRectRoundSize + 1
     }
 
     Text {
@@ -64,7 +64,7 @@ Item {
 
             NodoLabel {
                 id: nodeBanlistScreenIndex1Text
-                width: NodoSystem.buttonWidth - nodeBanlistScreenIndex1Check.width
+                width: labelSize //NodoSystem.buttonWidth - nodeBanlistScreenIndex1Check.width
                 height: nodeBanlistScreenIndex1Check.height
                 anchors.left: nodeBanlistScreenIndex1Check.right
                 anchors.leftMargin: nodeBanlistScreen.checkBoxMargin
@@ -95,7 +95,7 @@ Item {
 
             NodoLabel {
                 id: nodeBanlistScreenIndex2Text
-                width: NodoSystem.buttonWidth - nodeBanlistScreenIndex2Check.width
+                width: labelSize //NodoSystem.buttonWidth - nodeBanlistScreenIndex2Check.width
                 height: nodeBanlistScreenIndex2Check.height
                 anchors.left: nodeBanlistScreenIndex2Check.right
                 anchors.leftMargin: nodeBanlistScreen.checkBoxMargin
@@ -126,7 +126,7 @@ Item {
 
             NodoLabel {
                 id: nodeBanlistScreenIndex3Text
-                width: nodeBanlistScreenIndex3Text.paintedWidth + nodeBanlistScreenIndex3Check.width
+                width: labelSize //nodeBanlistScreenIndex3Text.paintedWidth + nodeBanlistScreenIndex3Check.width
                 height: nodeBanlistScreenIndex3Check.height
                 anchors.left: nodeBanlistScreenIndex3Check.right
                 anchors.leftMargin: nodeBanlistScreen.checkBoxMargin
