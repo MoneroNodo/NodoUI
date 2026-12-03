@@ -73,8 +73,8 @@ NodoCanvas {
         anchors.topMargin: NodoSystem.cardTopMargin
         anchors.leftMargin: NodoSystem.cardLeftMargin
         height: NodoSystem.nodoItemHeight
-        itemSize: 200
-        width: 610
+        itemSize: 210
+        width: 700
         itemText: qsTr("Status")
         valueText: {
             switch (paymentStatus)
@@ -98,7 +98,7 @@ NodoCanvas {
         id: moneroPayReceivedXMRValueField
         anchors.right: moneroPayReceivedFiatValueField.left
         anchors.top: moneroPayReceivedPaymentStatusField.top
-        anchors.rightMargin: 25
+        anchors.rightMargin: 20
         height: NodoSystem.nodoItemHeight
         itemSize: 130
         width: 575
@@ -124,7 +124,7 @@ NodoCanvas {
         anchors.top: moneroPayReceivedPaymentStatusField.bottom
         anchors.topMargin: fieldTopMargin
         height: NodoSystem.nodoItemHeight
-        itemSize: 200
+        itemSize: 210
         width: 1890
         valueFontSize: NodoSystem.monospaceAddressFontSize
         fontFamily: NodoSystem.fontJetBrainsMono.name
@@ -155,7 +155,7 @@ NodoCanvas {
                 NodoInfoField {
                     id: infoField
                     height: NodoSystem.nodoItemHeight
-                    itemSize: 380
+                    itemSize: infoField.paintedWidth
                     width: ListView.view.width
                     itemText: qsTr("Transaction ID")
                     valueText: model.trID
@@ -188,7 +188,7 @@ NodoCanvas {
         anchors.topMargin: fieldTopMargin
         text: qsTr("CLEAR PAYMENT")
         height: NodoSystem.nodoItemHeight
-        width: 380
+        width: moneroPayReceivedRemovePaymentButton.paintedWidth
         font.pixelSize: NodoSystem.buttonTextFontSize
         onClicked: {
             moneroPay.deletePayment(depositAddress)
@@ -202,7 +202,7 @@ NodoCanvas {
         anchors.leftMargin: NodoSystem.subMenuTopMargin
         text: qsTr("VIEW QR")
         height: NodoSystem.nodoItemHeight
-        width: 380
+        width: moneroPayReceivedQRCodeButton.paintedWidth
         font.pixelSize: NodoSystem.buttonTextFontSize
         onClicked: {
             mainRectPopup.qrCodeData = "monero:" + depositAddress + "?tx_amount=" + (xmrAmount)
@@ -221,9 +221,9 @@ NodoCanvas {
         id: moneroPayReceivedTimestampField
         anchors.right: mainRect.right
         anchors.top: moneroPayReceivedQRCodeButton.top
-        anchors.rightMargin: 10
+        anchors.rightMargin: 25
         height: NodoSystem.nodoItemHeight
-        itemSize: 300
+        itemSize: moneroPayReceivedTimestampField.paintedWidth
         width: 745
         itemText: qsTr("Timestamp")
         valueText: timestamp

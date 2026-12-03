@@ -128,7 +128,7 @@ Item {
             width: infoFieldSize
             height: NodoSystem.nodoItemHeight
             fontFamily: NodoSystem.fontJetBrainsMono.name
-            itemSize: 200
+            itemSize: 210
             itemText: qsTr("Address")
             readOnlyFlag: inputFieldReadOnly
             valueFontSize: NodoSystem.monospaceAddressFontSize
@@ -153,7 +153,7 @@ Item {
         anchors.topMargin: NodoSystem.nodoTopMargin
         text: qsTr("SET ADDRESS")
         height: NodoSystem.nodoItemHeight
-        width: buttonWidth
+        width: moneroPaySettingsSetDepositAddressButton.paintedWidth
         font.pixelSize: NodoSystem.buttonTextFontSize
         isActive: (address && setButtonActive)
         onClicked: {
@@ -175,7 +175,7 @@ Item {
 		anchors.leftMargin: 25
         text: qsTr("CLEAR ADDRESS")
         height: NodoSystem.nodoItemHeight
-        width: buttonWidth
+        width: moneroPaySettingsClearAddressButton.paintedWidth
         font.pixelSize: NodoSystem.buttonTextFontSize
         isActive: clearButtonActive
         onClicked: {

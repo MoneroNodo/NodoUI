@@ -220,7 +220,7 @@ Item {
         anchors.top: moneroLWSMainAddressInput.bottom
         anchors.topMargin: NodoSystem.nodoTopMargin
         width: infoFieldSize
-        itemSize: 380
+        itemSize: moneroLWSPrivateViewkeyLabel.paintedWidth
         itemText: qsTr("Private View Key")
         valueFontSize: NodoSystem.monospaceAddressFontSize
         fontFamily: NodoSystem.fontJetBrainsMono.name
@@ -241,7 +241,7 @@ Item {
         anchors.topMargin: NodoSystem.nodoTopMargin
         text: qsTr("ADD WALLET")
         height: NodoSystem.nodoItemHeight
-        width: 380 //labelSize
+        width: moneroLWSAddAccountButton.paintedWidth //380 //labelSize
         font.pixelSize: NodoSystem.buttonTextFontSize
         isActive: moneroLWSAddAccountScreen.walletInfoValid()
 
