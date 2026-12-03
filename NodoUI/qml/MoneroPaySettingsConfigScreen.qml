@@ -180,7 +180,7 @@ Item {
         isActive: clearButtonActive
         onClicked: {
             moneroPaySettingsScreenPopup.commandID = 0;
-            moneroPaySettingsScreenPopup.applyButtonText = qsTr("Reset")
+            moneroPaySettingsScreenPopup.applyButtonText = qsTr("RESET")
             moneroPaySettingsScreenPopup.open();
             moneroPaySettingsAddressInput.valueText = ""
             moneroPaySettingsViewkeyLabel.valueText = ""
