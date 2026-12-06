@@ -114,7 +114,7 @@ Item {
             height: deviceSSHSwitchRect.height
             anchors.left: deviceSSHSwitchRect.left
             anchors.top: deviceSSHSwitchRect.top
-            itemSize: buttonWidth
+            itemSize: NodoSystem.buttonWidth
             text: qsTr("SSH")
         }
 
@@ -145,7 +145,7 @@ Item {
         anchors.left: deviceSSHScreen.left
         anchors.top: deviceSSHSwitchRect.bottom
         anchors.topMargin: NodoSystem.nodoTopMargin
-        itemSize: buttonWidth
+        itemSize: NodoSystem.buttonWidth
         width: deviceSSHSwitchText.width + deviceSSHSwitchRectSwitch.width
         height: NodoSystem.nodoItemHeight
         itemText: qsTr("Username")
@@ -175,7 +175,7 @@ Item {
         anchors.topMargin: NodoSystem.cardTopMargin
         width: inputFieldWidth
         height: NodoSystem.nodoItemHeight
-        itemSize: buttonWidth
+        itemSize: NodoSystem.buttonWidth
         itemText: qsTr("Old Password")
         valueText: ""
         readOnlyFlag: deviceSSHScreen.inputFieldReadOnly
@@ -222,7 +222,7 @@ Item {
         anchors.topMargin: NodoSystem.cardTopMargin
         width: inputFieldWidth
         height: NodoSystem.nodoItemHeight
-        itemSize: buttonWidth
+        itemSize: NodoSystem.buttonWidth
         itemText: qsTr("New Password")
         valueFontSize: NodoSystem.monospaceInfoFontSize
         fontFamily: NodoSystem.fontJetBrainsMono.name
