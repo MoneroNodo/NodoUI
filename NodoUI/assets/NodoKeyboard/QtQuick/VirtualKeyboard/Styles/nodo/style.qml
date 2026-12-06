@@ -143,7 +143,6 @@ KeyboardStyle {
                 visible: text.length !== 0
                 text: control.actionId !== EnterKeyAction.None ? control.displayText : ""
                 clip: true
-                fontSizeMode: Text.HorizontalFit
                 horizontalAlignment: Text.AlignHCenter
                 verticalAlignment: Text.AlignVCenter
                 color: keyTextColor

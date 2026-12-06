@@ -17,8 +17,6 @@ Label {
     width: itemSize > 0 ? itemSize : labelRectRoundSize
 
     font.pixelSize: NodoSystem.infoFieldItemFontSize
-    fontSizeMode: Text.HorizontalFit
-    minimumPointSize: NodoSystem.textFontSize / 2
     verticalAlignment: Text.AlignVCenter
     color: nodoControl.appTheme ? NodoSystem.dataFieldTextColorNightModeOn  : NodoSystem.dataFieldTextColorNightModeOff
 

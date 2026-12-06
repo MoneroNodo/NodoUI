@@ -45,8 +45,6 @@ TabButton {
         leftPadding: control.textLeftPadding
         rightPadding: control.textRightPadding
         textFormat: Text.PlainText
-        fontSizeMode: Text.HorizontalFit
-        minimumPointSize: NodoSystem.textFontSize / 2
     }
 }
 

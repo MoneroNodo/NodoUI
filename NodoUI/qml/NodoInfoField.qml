@@ -36,8 +36,6 @@ Item {
             verticalAlignment: Text.AlignVCenter
             font.pixelSize: itemFontSize
             color: nodoControl.appTheme ? NodoSystem.dataFieldTextColorNightModeOn  : NodoSystem.dataFieldTextColorNightModeOff
-            fontSizeMode: Text.HorizontalFit
-            minimumPointSize: NodoSystem.textFontSize / 2
         }
     }
 
@@ -59,8 +57,6 @@ Item {
             verticalAlignment: Text.AlignVCenter
             font.pixelSize: valueFontSize
             color: nodoControl.appTheme ? NodoSystem.descriptionTextFontColorNightModeOn  : NodoSystem.descriptionTextFontColorNightModeOff
-            fontSizeMode: Text.HorizontalFit
-            minimumPointSize: NodoSystem.textFontSize / 2
             Binding on font.family {
                 when: root.fontFamily !== ""
                 value: root.fontFamily

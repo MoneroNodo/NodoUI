@@ -60,9 +60,6 @@ Item {
             rightPadding: textRightPadding
             verticalAlignment: Text.AlignVCenter
             font.pixelSize: itemFontSize
-            fontSizeMode: Text.HorizontalFit
-            minimumPointSize: NodoSystem.textFontSize / 2
-            color: nodoControl.appTheme ? NodoSystem.dataFieldTextColorNightModeOn  : NodoSystem.dataFieldTextColorNightModeOff
         }
     }
 
