@@ -36,6 +36,8 @@ Button {
         leftPadding: root.textLeftPadding
         rightPadding: root.textRightPadding
         color: root.buttonTextColor
+        fontSizeMode: Text.HorizontalFit
+        font.pointSize: NodoSystem.textFontSize / 2
     }
 
     background: NodoCanvas {
