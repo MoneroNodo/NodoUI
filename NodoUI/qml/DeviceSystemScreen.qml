@@ -11,32 +11,6 @@ Rectangle {
     color: "black"
 
     property bool shouldReboot: false
-    property int labelSize: 0
-
-    Component.onCompleted: {
-        onCalculateMaximumTextLabelLength()
-    }
-
-Item {
-        function onCalculateMaximumTextLabelLength() {
-        if(deviceLockPinSettingsButton.labelRectRoundSize > labelSize)
-            labelSize = deviceLockPinSettingsButton.labelRectRoundSize
-
-        if(deviceSSHButton.labelRectRoundSize > labelSize)
-            labelSize = deviceSSHButton.labelRectRoundSize + 1
-
-        if(deviceLogsButton.labelRectRoundSize > labelSize)
-            labelSize = deviceLogsButton.labelRectRoundSize + 1
-
-        if(systemResetButton.labelRectRoundSize > labelSize)
-            labelSize = systemResetButton.labelRectRoundSize + 1
-
-        if(systemShutdownButton.labelRectRoundSize > labelSize)
-            labelSize = systemShutdownButton.labelRectRoundSize + 1
-
-        if(systemRecoveryButton.labelRectRoundSize > labelSize)
-            labelSize = systemRecoveryButton.labelRectRoundSize + 1
-        }
         
     Rectangle {
         id: deviceSystemScreen
@@ -52,7 +26,7 @@ Item {
             anchors.top: deviceSystemScreen.top
             text: qsTr("PIN SETTINGS")
             height: NodoSystem.nodoItemHeight
-            width: labelSize //NodoSystem.buttonWidth
+            width: NodoSystem.buttonWidth
             font.pixelSize: NodoSystem.buttonTextFontSize
             onClicked: { pageLoader.source = "DeviceLockPinScreen.qml" }
         }
@@ -77,7 +51,7 @@ Item {
             anchors.top: deviceLockPinSettingsButton.bottom
             anchors.topMargin: deviceSystemScreen.buttonTopMargin
             text: qsTr("ADMIN & SSH")
-            width: labelSize //NodoSystem.buttonWidth
+            width: NodoSystem.buttonWidth
             height: NodoSystem.nodoItemHeight
             font.pixelSize: NodoSystem.buttonTextFontSize
             onClicked: { pageLoader.source = "DeviceSSHScreen.qml" }
@@ -94,7 +68,7 @@ Item {
             verticalAlignment: Text.AlignVCenter
             font.pixelSize: NodoSystem.descriptionTextFontSize
             color: nodoControl.appTheme ? NodoSystem.descriptionTextFontColorNightModeOn : NodoSystem.descriptionTextFontColorNightModeOff
-            text: qsTr("Change Admin Password and toggle SSH for remote access")
+            text: qsTr("Change Admin Password and toggle SSH")
         }
 
         NodoButton {
@@ -104,7 +78,7 @@ Item {
             anchors.topMargin: deviceSystemScreen.buttonTopMargin
             text: qsTr("LOGS")
             height: NodoSystem.nodoItemHeight
-            width: labelSize //NodoSystem.buttonWidth
+            width: NodoSystem.buttonWidth
             font.pixelSize: NodoSystem.buttonTextFontSize
             onClicked: { pageLoader.source = "DeviceLogsScreen.qml" }
         }
@@ -129,7 +103,7 @@ Item {
             anchors.topMargin: deviceSystemScreen.buttonTopMargin + 30
             text: qsTr("RESTART")
             height: NodoSystem.nodoItemHeight
-            width: labelSize //NodoSystem.buttonWidth
+            width: NodoSystem.buttonWidth
             font.pixelSize: NodoSystem.buttonTextFontSize
             onClicked: {
                 deviceSystemPopup.commandID = 0;
@@ -159,7 +133,7 @@ Item {
             anchors.topMargin: deviceSystemScreen.buttonTopMargin
             text: qsTr("SHUTDOWN")
             height: NodoSystem.nodoItemHeight
-            width: labelSize //NodoSystem.buttonWidth
+            width: NodoSystem.buttonWidth
             font.pixelSize: NodoSystem.buttonTextFontSize
             onClicked: {
                 deviceSystemPopup.commandID = 1;
@@ -189,7 +163,7 @@ Item {
             anchors.topMargin: deviceSystemScreen.buttonTopMargin + 30
             text: qsTr("RECOVERY")
             height: NodoSystem.nodoItemHeight
-            width: labelSize //NodoSystem.buttonWidth
+            width: NodoSystem.buttonWidth
             font.pixelSize: NodoSystem.buttonTextFontSize
             backgroundColor:  NodoSystem.highlightedColorNightModeOn
             onClicked: {
