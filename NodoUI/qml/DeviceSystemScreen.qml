@@ -11,6 +11,7 @@ Rectangle {
     color: "black"
 
     property bool shouldReboot: false
+    property int labelSize: 0
         
     Rectangle {
         id: deviceSystemScreen
@@ -404,5 +405,4 @@ Rectangle {
             close()
         }
     }
-}
 }
