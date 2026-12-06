@@ -11,7 +11,7 @@ Item {
     anchors.fill: parent
     property alias themeMode: deviceDisplayNightModeSwitch
     themeMode.checked: nodoControl.appTheme
-    property int labelSize: 300
+    property int labelSize: 400
     property int dropdownLength: width - labelSize - NodoSystem.subMenuLeftMargin
 
     Component.onCompleted: {
@@ -101,7 +101,7 @@ Item {
             height: deviceDisplayFlipOrientationSwitchRect.height
             anchors.left: deviceDisplayFlipOrientationSwitchRect.left
             anchors.top: deviceDisplayFlipOrientationSwitchRect.top
-            width: labelSize - 20
+            width: labelSize
             text: qsTr("Flip Display")
         }
 
@@ -171,7 +171,7 @@ Item {
             height: deviceDisplaySyncDotSwitchRect.height
             anchors.left: deviceDisplaySyncDotSwitchRect.left
             anchors.top: deviceDisplaySyncDotSwitchRect.top
-            width: labelSize - 20
+            width: labelSize
             text: qsTr("Sync Dot")
         }
 
@@ -266,7 +266,7 @@ Item {
             anchors.top: screenSaverStartAfterRect.top
             height: NodoSystem.nodoItemHeight
             width: itemSize + deviceDisplayNightModeSwitch.width
-            itemSize: labelSize - 20
+            itemSize: labelSize + 10
             itemText: qsTr("Start after")
             textFlag: Qt.ImhDigitsOnly
             validator: IntValidator { bottom: 1; top: 60; }
@@ -319,7 +319,7 @@ Item {
             anchors.left: deviceDisplayLanguageLabel.right
             anchors.leftMargin: NodoSystem.padding
             anchors.top: deviceDisplayLanguageLabel.top
-            width: dropdownLength - 650
+            width: screenSaverComboBox.width
             height: languageRect.height
             currentIndex: translator.getLanguageIndex()
             model: translator.languages
@@ -342,7 +342,7 @@ Item {
             height: keyboardLayoutRect.height
             anchors.top: keyboardLayoutRect.top
             anchors.left: keyboardLayoutRect.left
-            width: labelSize
+            width: labelSize + 65
             text: qsTr("Keyboard")
         }
 
@@ -377,7 +377,7 @@ Item {
             anchors.left: deviceDisplay24hTimeSwitchRect.left
             anchors.top: deviceDisplay24hTimeSwitchRect.top
             width: labelSize
-            text: qsTr("24h Time")
+            text: qsTr("24-Hour Time")
         }
 
         NodoSwitch {
@@ -406,7 +406,7 @@ Item {
             anchors.top: timezoneRect.top
             anchors.left: timezoneRect.left
             anchors.rightMargin: NodoSystem.padding
-            width: labelSize - 20
+            width: labelSize - 80
             text: qsTr("Time Zone")
         }
 
@@ -416,7 +416,7 @@ Item {
             anchors.left: deviceDisplayTimezoneLabel.right
             anchors.leftMargin: NodoSystem.padding
             anchors.top: deviceDisplayTimezoneLabel.top
-            width: dropdownLength - deviceDisplay24hTimeSwitchRect.width - 5//dropdownLength
+            width: dropdownLength - deviceDisplay24hTimeSwitchRect.width + 60
             height: timezoneRect.height
             currentIndex: nodoControl.getTimeZoneIndex()
             model: nodoTimezones.timezoneNames
@@ -470,9 +470,8 @@ Item {
             anchors.top: currencyRect.top
             anchors.left: currencyRect.left
             anchors.rightMargin: NodoSystem.padding
-            width: labelSize - 20
+            width: labelSize - 80
             text: qsTr("Currency")
-
         }
 
         NodoComboBox
@@ -481,7 +480,7 @@ Item {
             anchors.left: deviceDisplayCurrencyLabel.right
             anchors.leftMargin: NodoSystem.padding
             anchors.top: deviceDisplayCurrencyLabel.top
-            width: dropdownLength - deviceDisplayPricetickerSwitchRect.width - 5
+            width: deviceDisplayTimezoneComboBox.width//dropdownLength - deviceDisplayPricetickerSwitchRect.width - 5
             height: currencyRect.height
             model: currencyListModel
             currentIndex: priceTicker.getCurrentCurrencyIndex()
@@ -543,7 +542,7 @@ Item {
             anchors.leftMargin: 25
             anchors.topMargin: NodoSystem.nodoTopMargin
             height: NodoSystem.nodoItemHeight
-            width: 380
+            width: NodoSystem.buttonWidth
             text: qsTr("MANAGE")
             font.pixelSize: NodoSystem.buttonTextFontSize
             isActive: nodoControl.isFeedsEnabled()

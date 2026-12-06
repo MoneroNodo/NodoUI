@@ -41,55 +41,13 @@ Item {
         deviceUpdatesMoneroDaemonDescText.text = nodoControl.getSoftwareVersion("monero")//nodoSystemStatus.getStringValueFromKey("version")
     }
 
-    Rectangle {
-        id: deviceUpdateAllRect
-        anchors.top: deviceUpdatesScreen.top
-        anchors.left: deviceUpdatesScreen.left
-        height: NodoSystem.nodoItemHeight
-
-        NodoButton {
-            id: deviceUpdateAllButton
-            anchors.top: deviceUpdateAllRect.top
-            anchors.left: deviceUpdateAllRect.left
-            height: NodoSystem.nodoItemHeight
-            width: 380 //labelSize
-            font.pixelSize: NodoSystem.buttonTextFontSize
-            text: qsTr("UPDATE ALL")
-            onClicked: {
-                deviceUpdateAllButton.isActive = false
-                nodoControl.updateDevice()
-            }
-
-            Connections {
-                target: nodoConfig
-                function onLockGone() {
-                    deviceUpdateAllButton.isActive = true
-                }
-            }
-        }
-
-        Text {
-            id: deviceUpdateAllText
-            height: NodoSystem.nodoItemHeight
-            width: parent.width - deviceUpdateAllButton.width
-            anchors.left: deviceUpdateAllButton.right
-            anchors.leftMargin: 25
-            anchors.top: deviceUpdateAllButton.top
-            verticalAlignment: Text.AlignVCenter
-            font.pixelSize: NodoSystem.descriptionTextFontSize
-            color: nodoControl.appTheme ? NodoSystem.descriptionTextFontColorNightModeOn : NodoSystem.descriptionTextFontColorNightModeOff
-            text: qsTr("Force Updates, if found, this button will stay greyed out during the update process.")
-        }
-    }
-
     Text {
         id: deviceUpdateAutomaticTitle
         height: 30
         width: parent.width
-        anchors.top: deviceUpdateAllRect.bottom
+        anchors.top: deviceUpdatesScreen.top
         anchors.left: deviceUpdatesScreen.left
-        anchors.leftMargin: NodoSystem.cardLeftMargin
-        anchors.topMargin: NodoSystem.nodoTopMargin*3
+        anchors.leftMargin: NodoSystem.cardLeftMargin  
         verticalAlignment: Text.AlignVCenter
         font.pixelSize: NodoSystem.descriptionTitleFontSize
         color: nodoControl.appTheme ? NodoSystem.descriptionTextFontColorNightModeOn : NodoSystem.descriptionTextFontColorNightModeOff
@@ -303,6 +261,48 @@ Item {
             font.pixelSize: NodoSystem.descriptionTextFontSize
             color: nodoControl.appTheme ? NodoSystem.descriptionTextFontColorNightModeOn : NodoSystem.descriptionTextFontColorNightModeOff
             text: qsTr("Updates will still run for Monero, LWS and MoneroPay.")
+        }
+    }
+
+    Rectangle {
+        id: deviceUpdateAllRect
+        anchors.top: deviceUpdatesDebianSwitchRect.bottom
+        anchors.left: deviceUpdatesScreen.left
+        anchors.topMargin: NodoSystem.nodoTopMargin*3
+        height: NodoSystem.nodoItemHeight
+
+        NodoButton {
+            id: deviceUpdateAllButton
+            anchors.top: deviceUpdateAllRect.top
+            anchors.left: deviceUpdateAllRect.left
+            height: NodoSystem.nodoItemHeight
+            width: NodoSystem.buttonWidth
+            font.pixelSize: NodoSystem.buttonTextFontSize
+            text: qsTr("UPDATE ALL")
+            onClicked: {
+                deviceUpdateAllButton.isActive = false
+                nodoControl.updateDevice()
+            }
+
+            Connections {
+                target: nodoConfig
+                function onLockGone() {
+                    deviceUpdateAllButton.isActive = true
+                }
+            }
+        }
+
+        Text {
+            id: deviceUpdateAllText
+            height: NodoSystem.nodoItemHeight
+            width: parent.width - deviceUpdateAllButton.width
+            anchors.left: deviceUpdateAllButton.right
+            anchors.leftMargin: 25
+            anchors.top: deviceUpdateAllButton.top
+            verticalAlignment: Text.AlignVCenter
+            font.pixelSize: NodoSystem.descriptionTextFontSize
+            color: nodoControl.appTheme ? NodoSystem.descriptionTextFontColorNightModeOn : NodoSystem.descriptionTextFontColorNightModeOff
+            text: qsTr("Force Updates, if found, this button will stay greyed out during the update process.")
         }
     }
 }

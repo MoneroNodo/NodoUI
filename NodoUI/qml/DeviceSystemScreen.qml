@@ -43,7 +43,7 @@ Rectangle {
             verticalAlignment: Text.AlignVCenter
             font.pixelSize: NodoSystem.descriptionTextFontSize
             color: nodoControl.appTheme ? NodoSystem.descriptionTextFontColorNightModeOn : NodoSystem.descriptionTextFontColorNightModeOff
-            text: qsTr("Change PIN and toggle device lock using PIN")
+            text: qsTr("Change PIN and toggle device lock PIN")
         }
 
         NodoButton {
@@ -94,7 +94,7 @@ Rectangle {
             verticalAlignment: Text.AlignVCenter
             font.pixelSize: NodoSystem.descriptionTextFontSize
             color: nodoControl.appTheme ? NodoSystem.descriptionTextFontColorNightModeOn : NodoSystem.descriptionTextFontColorNightModeOff
-            text: qsTr("View Logs for Monero Daemon, NodoUI, LWS and Kernel")
+            text: qsTr("View Logs for Monero, NodoUI, LWS and Kernel")
         } 
 
         NodoButton {

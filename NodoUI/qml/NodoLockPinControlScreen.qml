@@ -9,8 +9,7 @@ import NodoCanvas 1.0
 Item {
     id: lockPinScreen
     property int labelSize: 0
-    property int inputFieldWidth: 700
-    property int buttonWidth: 380
+    property int inputFieldWidth: 950
     property bool pinFieldReadOnly: false
     property bool isLockPinEnabled: false
 
@@ -33,14 +32,11 @@ Item {
     }
 
     function onCalculateMaximumTextLabelLength() {
-        //if(lockPinControlLockAfterField.labelRectRoundSize > labelSize)
-        //    labelSize = lockPinControlLockAfterField.labelRectRoundSize
+        if(lockPinSwitchText.labelRectRoundSize > labelSize)
+            labelSize = lockPinSwitchText.labelRectRoundSize + 1
 
-        if(lockPinControlNewPinField.labelRectRoundSize > labelSize)
-            labelSize = lockPinControlNewPinField.labelRectRoundSize
-
-        if(lockPinControlReEnterNewPinField.labelRectRoundSize > labelSize)
-            labelSize = lockPinControlReEnterNewPinField.labelRectRoundSize
+        if(lockPinControlLockAfterField.labelRectRoundSize > labelSize)
+            labelSize = lockPinControlLockAfterField.labelRectRoundSize + 1
     }
 
     function setButtonStatus(){
@@ -66,7 +62,7 @@ Item {
             height: lockPinSwitchRect.height
             anchors.left: lockPinSwitchRect.left
             anchors.top: lockPinSwitchRect.top
-            width: buttonWidth
+            width: labelSize
             text: qsTr("Lock with PIN")
         }
 
@@ -107,9 +103,9 @@ Item {
             id: lockPinControlLockAfterField
             anchors.left: lockPinControlRect.left
             anchors.top: lockPinControlRect.top
-            width: buttonWidth + lockPinSwitch.width
+            width: labelSize + lockPinSwitch.width
             height: NodoSystem.nodoItemHeight
-            itemSize: buttonWidth
+            itemSize: labelSize
             itemText: qsTr("Lock after")
             textFlag: Qt.ImhDigitsOnly
             validator: RegularExpressionValidator {
@@ -169,7 +165,7 @@ Item {
             anchors.topMargin: NodoSystem.cardTopMargin//anchors.topMargin: 30
             width: inputFieldWidth
             height: NodoSystem.nodoItemHeight
-            itemSize: buttonWidth
+            itemSize: lockPinControlNewPinField.paintedWidth + 1
             valueFontSize: NodoSystem.monospaceInfoFontSize
             fontFamily: NodoSystem.fontJetBrainsMono.name
             itemText: qsTr("New Lock PIN")
@@ -192,7 +188,7 @@ Item {
             anchors.topMargin: NodoSystem.nodoTopMargin
             width: inputFieldWidth
             height: NodoSystem.nodoItemHeight
-            itemSize: buttonWidth
+            itemSize: lockPinControlReEnterNewPinField.paintedWidth + 1
             valueFontSize: NodoSystem.monospaceInfoFontSize
             fontFamily: NodoSystem.fontJetBrainsMono.name
             itemText: qsTr("Re-enter New PIN")
@@ -215,7 +211,7 @@ Item {
             anchors.topMargin: NodoSystem.nodoTopMargin
             text: qsTr("APPLY")
             height: NodoSystem.nodoItemHeight
-            width: 380
+            width: NodoSystem.buttonWidth
             font.pixelSize: NodoSystem.buttonTextFontSize
             isActive: false
             onClicked: {

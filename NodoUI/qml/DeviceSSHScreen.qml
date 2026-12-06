@@ -10,7 +10,6 @@ Item {
     anchors.fill: parent
     property int labelSize: 0
     property int inputFieldWidth: 1200
-    property int buttonWidth: 380
     property bool inputFieldReadOnly: false
     property bool isPasswordValid: false
     // property string oldPassword
@@ -281,7 +280,7 @@ Item {
         anchors.topMargin: NodoSystem.nodoTopMargin
         text: systemMessages.messages[NodoMessages.Message.Apply]
         height: NodoSystem.nodoItemHeight
-        width: 380
+        width: NodoSystem.buttonWidth
         font.pixelSize: NodoSystem.buttonTextFontSize
         isActive: /*(deviceSSHOldPasswordField.valueText !== "") &&*/ (deviceSSHScreen.isPasswordValid) && (deviceSSHPasswordField.valueText.length >= 8) && (deviceSSHReenterPasswordField.valueText === deviceSSHPasswordField.valueText) ? true : false
         onClicked: {
