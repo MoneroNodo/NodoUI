@@ -51,7 +51,7 @@ Item {
 
         Text {
             id: valueLabel
-            width: valueCanvas.width
+            width: parent.width
             height: root.height
             text: valueText
             leftPadding: textLeftPadding

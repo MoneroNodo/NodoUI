@@ -33,6 +33,7 @@ TabButton {
 
     contentItem: Text {
         id: buttonText
+        width: parent.width
         text: control.text
         font: control.font
         color: enabled ? (control.checked ? (nodoControl.appTheme ? "#EF0000" : NodoSystem.highlightedColorNightModeOff) :

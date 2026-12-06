@@ -83,6 +83,7 @@ Item {
             anchors.right: passwordButton.visible ? passwordButton.left : valueCanvas.right
             y:0
             height: root.height
+            width: parent.width
             text: valueText
             rightPadding: textRightPadding
             verticalAlignment: Text.AlignVCenter
