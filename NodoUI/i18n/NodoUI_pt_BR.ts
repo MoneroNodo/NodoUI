@@ -39,7 +39,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="526"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="525"/>
         <source>News</source>
         <translation>Notícias</translation>
     </message>
@@ -106,8 +106,12 @@
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="380"/>
+        <source>24-Hour Time</source>
+        <translation>Formato de 24 horas</translation>
+    </message>
+    <message>
         <source>24h Time</source>
-        <translation>24 horas</translation>
+        <translation type="vanished">24 horas</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
@@ -120,7 +124,7 @@
         <translation>Moeda</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="547"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="546"/>
         <source>MANAGE</source>
         <translation>GERENCIAR</translation>
     </message>
@@ -202,32 +206,32 @@
 <context>
     <name>DeviceSSHScreen</name>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="119"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="118"/>
         <source>SSH</source>
         <translation>SSH</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="152"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="151"/>
         <source>Username</source>
         <translation>Nome de usuário</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="169"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="168"/>
         <source>CHANGE ADMIN PASSWORD</source>
         <translation>ALTERAR SENHA DE ADMINISTRADOR</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="293"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="292"/>
         <source>Confirm with PIN to change the password</source>
         <translation>Confirme com o PIN para alterar a senha</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="227"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="226"/>
         <source>New Password</source>
         <translation>Nova senha</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="266"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="265"/>
         <source>Re-enter New Password</source>
         <translation>Digite novamente a nova senha</translation>
     </message>
@@ -235,99 +239,123 @@
 <context>
     <name>DeviceSystemScreen</name>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="47"/>
         <source>Change PIN and toggle device lock using PIN</source>
-        <translation>Alterar o PIN e ativar/desativar o bloqueio do dispositivo usando o PIN</translation>
+        <translation type="vanished">Alterar o PIN e ativar/desativar o bloqueio do dispositivo usando o PIN</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="73"/>
         <source>Change Admin Password and toggle SSH for remote access</source>
-        <translation>Alterar a senha de administrador e ativar/desativar o SSH para acesso remoto</translation>
+        <translation type="vanished">Alterar a senha de administrador e ativar/desativar o SSH para acesso remoto</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="158"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
         <translation>Desligamento seguro</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="29"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="28"/>
         <source>PIN SETTINGS</source>
         <translation>CONFIGURAÇÕES DO PIN</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="55"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="46"/>
+        <source>Change PIN and toggle device lock PIN</source>
+        <translation>Alterar o PIN e ativar/desativar o PIN de bloqueio do dispositivo</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
         <source>ADMIN &amp; SSH</source>
         <translation>ADMIN E SSH</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="81"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="72"/>
+        <source>Change Admin Password and toggle SSH</source>
+        <translation>Alterar a senha de administrador e ativar/desativar o SSH</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
         <translation>REGISTROS</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="98"/>
         <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
-        <translation>Visualizar logs do Monero Daemon, do NodoUI, do LWS e do Kernel</translation>
+        <translation type="vanished">Visualizar logs do Monero Daemon, do NodoUI, do LWS e do Kernel</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="106"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
+        <source>View Logs for Monero, NodoUI, LWS and Kernel</source>
+        <translation>Visualizar logs do Monero, NodoUI, LWS e Kernel</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="105"/>
         <source>RESTART</source>
         <translation>REINÍCIO</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="128"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="127"/>
         <source>Safe Restart</source>
         <translation>Reinício Seguro</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="136"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="135"/>
         <source>SHUTDOWN</source>
         <translation>DESLIGAMENTO</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="166"/>
-        <location filename="../qml/DeviceSystemScreen.qml" line="231"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="165"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="230"/>
         <source>RECOVERY</source>
         <translation>RECUPERAÇÃO</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="188"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="187"/>
         <source>Access recovery options</source>
         <translation>Acessar as opções de recuperação</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="256"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="255"/>
         <source>Attempt to recover filesystem</source>
         <translation>Tentativa de recuperação do sistema de arquivos</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="268"/>
-        <source>Attempts to fix filesystem errors without deleting data.</source>
-        <translation>Tenta corrigir erros no sistema de arquivos sem excluir dados.</translation>
+        <location filename="../qml/DeviceSystemScreen.qml" line="267"/>
+        <source>Fix filesystem errors without deleting data.</source>
+        <translation>Corrija erros no sistema de arquivos sem excluir dados.</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="294"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="305"/>
+        <source>Will delete all LWS data.</source>
+        <translation>Excluirá todos os dados do LWS.</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="343"/>
+        <source>Reset all settings to Factory defaults.</source>
+        <translation>Redefina todas as configurações para os padrões de fábrica.</translation>
+    </message>
+    <message>
+        <source>Attempts to fix filesystem errors without deleting data.</source>
+        <translation type="vanished">Tenta corrigir erros no sistema de arquivos sem excluir dados.</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
         <translation>Excluir e sincronizar novamente a blockchain</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="306"/>
         <source>Also deletes all LWS data.</source>
-        <translation>Também exclui todos os dados do LWS.</translation>
+        <translation type="vanished">Também exclui todos os dados do LWS.</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="332"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
         <source>Factory Reset</source>
         <translation>Redefinição de fábrica</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="344"/>
         <source>Reset all settings back to Factory defaults.</source>
-        <translation>Redefina todas as configurações para os padrões de fábrica.</translation>
+        <translation type="vanished">Redefina todas as configurações para os padrões de fábrica.</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="354"/>
-        <location filename="../qml/DeviceSystemScreen.qml" line="360"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="353"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="359"/>
         <source>START</source>
         <translation>INÍCIO</translation>
     </message>
@@ -335,47 +363,47 @@
 <context>
     <name>DeviceUpdatesScreen</name>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="57"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="281"/>
         <source>UPDATE ALL</source>
         <translation>ATUALIZAR TUDO</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="81"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
         <source>Force Updates, if found, this button will stay greyed out during the update process.</source>
         <translation>Forçar atualizações; caso sejam encontradas, este botão permanecerá desativado durante o processo de atualização.</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="96"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="54"/>
         <source>AUTOMATIC UPDATES</source>
         <translation>ATUALIZAÇÕES AUTOMÁTICAS</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="70"/>
         <source>Nodo</source>
         <translation>Nodo</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
         <source>Monero Daemon</source>
         <translation>Daemon do Monero</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
         <source>Monero LWS</source>
         <translation>Monero LWS</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
         <source>MoneroPay</source>
         <translation>MoneroPay</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="280"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
         <source>Linux System</source>
         <translation>Sistema Linux</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="263"/>
         <source>Updates will still run for Monero, LWS and MoneroPay.</source>
         <translation>As atualizações continuarão sendo executadas para o Monero, o LWS e o MoneroPay.</translation>
     </message>
@@ -729,8 +757,12 @@
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="183"/>
+        <source>RESET</source>
+        <translation>REINICIAR</translation>
+    </message>
+    <message>
         <source>Reset</source>
-        <translation>Redefinir</translation>
+        <translation type="vanished">Redefinir</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
@@ -754,14 +786,22 @@
         <translation>kB/s</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
         <source>Outgoing Peers</source>
-        <translation>Parceiros de saída</translation>
+        <translation type="vanished">Parceiros de saída</translation>
+    </message>
+    <message>
+        <source>Incoming Peers</source>
+        <translation type="vanished">Parceiros que estão chegando</translation>
+    </message>
+    <message>
+        <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
+        <source>Seeds</source>
+        <translation>Sementes</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="179"/>
-        <source>Incoming Peers</source>
-        <translation>Parceiros que estão chegando</translation>
+        <source>Peers</source>
+        <translation>Colegas</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="210"/>
@@ -788,42 +828,42 @@
 <context>
     <name>NodeBanlistScreen</name>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="42"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="41"/>
         <source>NODE IP BANLIST</source>
         <translation>LISTA DE BLOQUEIO DE IPs DE NÓS</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="72"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="71"/>
         <source>Boog900</source>
         <translation>Boog900</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="103"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="102"/>
         <source>gui.xmr.pm</source>
         <translation>gui.xmr.pm</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="134"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="133"/>
         <source>DNS Banlist</source>
         <translation>Lista de bloqueios de DNS</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="146"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="145"/>
         <source>APPLY</source>
         <translation>INSCRIÇÃO</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="165"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="164"/>
         <source>CLEAR</source>
         <translation>APAGAR</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="185"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="184"/>
         <source>Monero Daemon will restart to apply changes.</source>
         <translation>O Daemon do Monero será reiniciado para aplicar as alterações.</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="200"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="199"/>
         <source>The Monero Research Lab (MRL) has decided to recommend that all Monero node operators enable a ban list of suspected spy node IP addresses. The spy nodes can reduce the privacy of Monero users.
 
 Blocking the IP addresses by default is technically possible, but it would set a precedent of blocking IP addresses by a decision making process that is not decentralized. MRL has decided to ask node operators to block these IP addresses voluntarily instead of by default. We recommend enabling all banlists until a more permanent solution can be found.
@@ -869,7 +909,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <translation>Transmitir e receber transações por meio do I2P.</translation>
     </message>
     <message>
-        <location filename="../qml/NodeI2PScreen.qml" line="154"/>
+        <location filename="../qml/NodeI2PScreen.qml" line="155"/>
         <source>I2P b32 Address</source>
         <translation>Endereço I2P b32</translation>
     </message>
@@ -915,9 +955,13 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <translation>Nó privado</translation>
     </message>
     <message>
-        <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password to use this node.</source>
-        <translation>Exigir que as carteiras insiram um nome de usuário e uma senha para usar este nó.</translation>
+        <translation type="vanished">Exigir que as carteiras insiram um nome de usuário e uma senha para usar este nó.</translation>
+    </message>
+    <message>
+        <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
+        <source>Require wallets to enter a username and password.</source>
+        <translation>Exigir que os usuários insiram um nome de usuário e uma senha para acessar as carteiras.</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="146"/>
@@ -954,11 +998,15 @@ https://github.com/monero-project/meta/issues/1124</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
-        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
-        <translation>Sincronização da blockchain via Tor, incluindo atualizações, cotações em tempo real e notícias.</translation>
+        <source>Route all data including blockchain sync through Tor.</source>
+        <translation>Encaminhe todos os dados, incluindo a sincronização da blockchain, pelo Tor.</translation>
     </message>
     <message>
-        <location filename="../qml/NodeTorScreen.qml" line="203"/>
+        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
+        <translation type="vanished">Sincronização da blockchain via Tor, incluindo atualizações, cotações em tempo real e notícias.</translation>
+    </message>
+    <message>
+        <location filename="../qml/NodeTorScreen.qml" line="204"/>
         <source>Onion Address</source>
         <translation>Endereço Onion</translation>
     </message>
@@ -1528,7 +1576,7 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>O Monero Research Lab (MRL) decidiu recomendar que todos os operadores de nós do Monero ativem uma lista de bloqueio de endereços IP de nós suspeitos de espionagem. Esses nós de espionagem podem comprometer a privacidade dos usuários do Monero.
+        <translation>O Monero Research Lab (MRL) decidiu recomendar que todos os operadores de nós do Monero ativem uma lista de bloqueio de endereços IP de nós suspeitos de espionagem. Esses nós espiões podem comprometer a privacidade dos usuários do Monero.
 
 Bloquear os endereços IP por padrão é tecnicamente possível, mas isso criaria um precedente de bloqueio de endereços IP por meio de um processo de tomada de decisão que não é descentralizado. O MRL decidiu solicitar aos operadores de nós que bloqueiem esses endereços IP voluntariamente, em vez de por padrão. Recomendamos ativar todas as listas de bloqueio até que uma solução mais permanente possa ser encontrada.
 
@@ -1579,7 +1627,7 @@ Ele pode ser alterado posteriormente em APARELHO &gt; SISTEMA &gt; CONFIGURAÇÕ
         <translation>NÓ</translation>
     </message>
     <message>
-        <location filename="../qml/NodoHomeScreen.qml" line="154"/>
+        <location filename="../qml/NodoHomeScreen.qml" line="153"/>
         <source>MONEROPAY</source>
         <translation>MONEROPAY</translation>
     </message>
@@ -1589,7 +1637,7 @@ Ele pode ser alterado posteriormente em APARELHO &gt; SISTEMA &gt; CONFIGURAÇÕ
         <translation>LWS</translation>
     </message>
     <message>
-        <location filename="../qml/NodoHomeScreen.qml" line="167"/>
+        <location filename="../qml/NodoHomeScreen.qml" line="166"/>
         <source>NEWS</source>
         <translation>NOTÍCIAS</translation>
     </message>
@@ -1597,37 +1645,37 @@ Ele pode ser alterado posteriormente em APARELHO &gt; SISTEMA &gt; CONFIGURAÇÕ
 <context>
     <name>NodoLockPinControlScreen</name>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="70"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="66"/>
         <source>Lock with PIN</source>
         <translation>Bloquear com PIN</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="113"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="109"/>
         <source>Lock after</source>
         <translation>Trancar após</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="142"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="138"/>
         <source>minutes</source>
         <translation>minutos</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="162"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="158"/>
         <source>CHANGE LOCK PIN</source>
         <translation>TROCAR O PIN DA TRAVA</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="175"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="171"/>
         <source>New Lock PIN</source>
         <translation>Novo PIN de bloqueio</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="216"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="212"/>
         <source>APPLY</source>
         <translation>INSCRIÇÃO</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="198"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="194"/>
         <source>Re-enter New PIN</source>
         <translation>Digite novamente o novo PIN</translation>
     </message>
@@ -2042,13 +2090,21 @@ Ele pode ser alterado posteriormente em APARELHO &gt; SISTEMA &gt; CONFIGURAÇÕ
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="505"/>
-        <source>Blockchain</source>
-        <translation>Blockchain</translation>
+        <source>SSD</source>
+        <translation>SSD</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="517"/>
+        <source>eMMC</source>
+        <translation>eMMC</translation>
+    </message>
+    <message>
+        <source>Blockchain</source>
+        <translation type="vanished">Blockchain</translation>
+    </message>
+    <message>
         <source>Storage</source>
-        <translation>Armazenamento</translation>
+        <translation type="vanished">Armazenamento</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>
@@ -2155,7 +2211,7 @@ Ele pode ser alterado posteriormente em APARELHO &gt; SISTEMA &gt; CONFIGURAÇÕ
     <message>
         <location filename="../qml/NodoTimezones.qml" line="13"/>
         <source>(UTC +05:00) Pakistan Standard Time (PKT)</source>
-        <translation>(UTC +05:00) Horário Padrão do Paquistão (PKT)</translation>
+        <translation>(UTC +05:00) Hora Padrão do Paquistão (PKT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="14"/>

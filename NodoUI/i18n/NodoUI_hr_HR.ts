@@ -11,7 +11,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="73"/>
         <source>Night Mode</source>
-        <translation>Noćni način</translation>
+        <translation>Noćni način rada</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="209"/>
@@ -39,7 +39,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="526"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="525"/>
         <source>News</source>
         <translation>Vijesti</translation>
     </message>
@@ -50,7 +50,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="444"/>
         <source>Price Ticker</source>
-        <translation>Cjenovni indeks</translation>
+        <translation>Cjenovni pokazatelj</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -106,8 +106,12 @@
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="380"/>
+        <source>24-Hour Time</source>
+        <translation>24-satno vrijeme</translation>
+    </message>
+    <message>
         <source>24h Time</source>
-        <translation>24h Vrijeme</translation>
+        <translation type="vanished">24h Vrijeme</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
@@ -120,9 +124,9 @@
         <translation>Valuta</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="547"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="546"/>
         <source>MANAGE</source>
-        <translation>Upravljaj</translation>
+        <translation>UPRAVLJAJ</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="357"/>
@@ -202,32 +206,32 @@
 <context>
     <name>DeviceSSHScreen</name>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="119"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="118"/>
         <source>SSH</source>
         <translation>SSH</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="152"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="151"/>
         <source>Username</source>
         <translation>Korisničko ime</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="169"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="168"/>
         <source>CHANGE ADMIN PASSWORD</source>
-        <translation>PROMIJENI LOZINKU UPRAVNIKA</translation>
+        <translation>Promijeni administratorsku lozinku</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="293"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="292"/>
         <source>Confirm with PIN to change the password</source>
         <translation>Potvrdite PIN-om za promjenu lozinke</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="227"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="226"/>
         <source>New Password</source>
         <translation>Nova lozinka</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="266"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="265"/>
         <source>Re-enter New Password</source>
         <translation>Ponovno unesite novu lozinku</translation>
     </message>
@@ -235,99 +239,123 @@
 <context>
     <name>DeviceSystemScreen</name>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="47"/>
         <source>Change PIN and toggle device lock using PIN</source>
-        <translation>Promijeni PIN i prekini zaključavanje uređaja pomoću PIN-a</translation>
+        <translation type="vanished">Promijeni PIN i prekini zaključavanje uređaja pomoću PIN-a</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="73"/>
         <source>Change Admin Password and toggle SSH for remote access</source>
-        <translation>Promijenite administratorsku lozinku i omogućite SSH za daljinski pristup</translation>
+        <translation type="vanished">Promijenite administratorsku lozinku i omogućite SSH za daljinski pristup</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="158"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
         <translation>Sigurno gašenje</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="29"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="28"/>
         <source>PIN SETTINGS</source>
         <translation>PIN postavke</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="55"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="46"/>
+        <source>Change PIN and toggle device lock PIN</source>
+        <translation>Promijeni PIN i prebacuj PIN za zaključavanje uređaja</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
         <source>ADMIN &amp; SSH</source>
         <translation>Administracija i SSH</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="81"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="72"/>
+        <source>Change Admin Password and toggle SSH</source>
+        <translation>Promijeni administratorsku lozinku i omogući SSH</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
         <translation>Zapisnici</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="98"/>
         <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
-        <translation>Pregledajte dnevnike za Monero Daemon, NodoUI, LWS i Kernel</translation>
+        <translation type="vanished">Pregledajte dnevnike za Monero Daemon, NodoUI, LWS i Kernel</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="106"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
+        <source>View Logs for Monero, NodoUI, LWS and Kernel</source>
+        <translation>Pregledajte dnevnike za Monero, NodoUI, LWS i Kernel</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="105"/>
         <source>RESTART</source>
         <translation>Ponovno pokretanje</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="128"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="127"/>
         <source>Safe Restart</source>
         <translation>Siguran ponovni pokret</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="136"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="135"/>
         <source>SHUTDOWN</source>
-        <translation>Prestanak rada</translation>
+        <translation>Prijemni ispit</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="166"/>
-        <location filename="../qml/DeviceSystemScreen.qml" line="231"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="165"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="230"/>
         <source>RECOVERY</source>
         <translation>OPORAVAK</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="188"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="187"/>
         <source>Access recovery options</source>
         <translation>Pristup opcijama oporavka</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="256"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="255"/>
         <source>Attempt to recover filesystem</source>
         <translation>Pokušaj oporavka datotečnog sustava</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="268"/>
-        <source>Attempts to fix filesystem errors without deleting data.</source>
-        <translation>Pokušaji popravka pogrešaka datotečnog sustava bez brisanja podataka.</translation>
+        <location filename="../qml/DeviceSystemScreen.qml" line="267"/>
+        <source>Fix filesystem errors without deleting data.</source>
+        <translation>Popravite pogreške datotečnog sustava bez brisanja podataka.</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="294"/>
-        <source>Delete and resync blockchain</source>
-        <translation>Izbriši i ponovno sinkroniziraj blockchain</translation>
+        <location filename="../qml/DeviceSystemScreen.qml" line="305"/>
+        <source>Will delete all LWS data.</source>
+        <translation>Izbrisat ću sve LWS podatke.</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="306"/>
-        <source>Also deletes all LWS data.</source>
-        <translation>Također briše sve LWS podatke.</translation>
-    </message>
-    <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="332"/>
-        <source>Factory Reset</source>
-        <translation>Vraćanje na tvornačka postavke</translation>
-    </message>
-    <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="344"/>
-        <source>Reset all settings back to Factory defaults.</source>
+        <location filename="../qml/DeviceSystemScreen.qml" line="343"/>
+        <source>Reset all settings to Factory defaults.</source>
         <translation>Resetirajte sva postavke na tvorničke zadane vrijednosti.</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="354"/>
-        <location filename="../qml/DeviceSystemScreen.qml" line="360"/>
+        <source>Attempts to fix filesystem errors without deleting data.</source>
+        <translation type="vanished">Pokušaji popravka pogrešaka datotečnog sustava bez brisanja podataka.</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
+        <source>Delete and resync blockchain</source>
+        <translation>Izbrisi i ponovno sinkroniziraj blockchain</translation>
+    </message>
+    <message>
+        <source>Also deletes all LWS data.</source>
+        <translation type="vanished">Također briše sve LWS podatke.</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
+        <source>Factory Reset</source>
+        <translation>Vraćanje na tvorničke postavke</translation>
+    </message>
+    <message>
+        <source>Reset all settings back to Factory defaults.</source>
+        <translation type="vanished">Resetirajte sva postavke na tvorničke zadane vrijednosti.</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="353"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="359"/>
         <source>START</source>
         <translation>Počni</translation>
     </message>
@@ -335,47 +363,47 @@
 <context>
     <name>DeviceUpdatesScreen</name>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="57"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="281"/>
         <source>UPDATE ALL</source>
         <translation>AŽURIRAJ SVE</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="81"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
         <source>Force Updates, if found, this button will stay greyed out during the update process.</source>
         <translation>Prisilna ažuriranja, ako se pronađu, ovo će gumb ostati siv tijekom postupka ažuriranja.</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="96"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="54"/>
         <source>AUTOMATIC UPDATES</source>
         <translation>AUTOMATSKA AŽURIRANJA</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="70"/>
         <source>Nodo</source>
         <translation>Čvor</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
         <source>Monero Daemon</source>
-        <translation>Monero Daemon</translation>
+        <translation>Monero demon</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
         <source>Monero LWS</source>
         <translation>Monero LWS</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
         <source>MoneroPay</source>
         <translation>MoneroPay</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="280"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
         <source>Linux System</source>
         <translation>Linux sustav</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="263"/>
         <source>Updates will still run for Monero, LWS and MoneroPay.</source>
         <translation>Ažuriranja će i dalje raditi za Monero, LWS i MoneroPay.</translation>
     </message>
@@ -408,7 +436,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="66"/>
         <source>Rescan Height</source>
-        <translation>Ponovno skeniranje visine</translation>
+        <translation>Ponovno skeniraj visinu</translation>
     </message>
 </context>
 <context>
@@ -493,7 +521,7 @@
     <message>
         <location filename="../qml/MoneroLWSMainScreen.qml" line="72"/>
         <source>ADD WALLET</source>
-        <translation>DODAJ NOVČANIK</translation>
+        <translation>Dodaj novčanik</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSMainScreen.qml" line="92"/>
@@ -729,8 +757,12 @@
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="183"/>
+        <source>RESET</source>
+        <translation>PONOVNO POKRENI</translation>
+    </message>
+    <message>
         <source>Reset</source>
-        <translation>Ponovno pokretanje</translation>
+        <translation type="vanished">Ponovno pokretanje</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
@@ -754,14 +786,22 @@
         <translation>kB/s</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
         <source>Outgoing Peers</source>
-        <translation>Odlazeći lordovi</translation>
+        <translation type="vanished">Odlazeći lordovi</translation>
+    </message>
+    <message>
+        <source>Incoming Peers</source>
+        <translation type="vanished">Novopridošli lordovi</translation>
+    </message>
+    <message>
+        <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
+        <source>Seeds</source>
+        <translation>Sjemenke</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="179"/>
-        <source>Incoming Peers</source>
-        <translation>Novopridošli lordovi</translation>
+        <source>Peers</source>
+        <translation>Vršnjaci</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="210"/>
@@ -788,42 +828,42 @@
 <context>
     <name>NodeBanlistScreen</name>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="42"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="41"/>
         <source>NODE IP BANLIST</source>
         <translation>NODE IP BANLIST</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="72"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="71"/>
         <source>Boog900</source>
         <translation>Boog900</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="103"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="102"/>
         <source>gui.xmr.pm</source>
         <translation>gui.xmr.pm</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="134"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="133"/>
         <source>DNS Banlist</source>
-        <translation>DNS-ban-lista</translation>
+        <translation>DNS zabravna lista</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="146"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="145"/>
         <source>APPLY</source>
         <translation>Prijavi se</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="165"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="164"/>
         <source>CLEAR</source>
         <translation>Čisto</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="185"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="184"/>
         <source>Monero Daemon will restart to apply changes.</source>
         <translation>Monero Daemon će se ponovno pokrenuti kako bi primijenio promjene.</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="200"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="199"/>
         <source>The Monero Research Lab (MRL) has decided to recommend that all Monero node operators enable a ban list of suspected spy node IP addresses. The spy nodes can reduce the privacy of Monero users.
 
 Blocking the IP addresses by default is technically possible, but it would set a precedent of blocking IP addresses by a decision making process that is not decentralized. MRL has decided to ask node operators to block these IP addresses voluntarily instead of by default. We recommend enabling all banlists until a more permanent solution can be found.
@@ -834,7 +874,7 @@ https://github.com/monero-project/meta/issues/1124</source>
 
 Blokiranje IP adresa prema zadanim postavkama tehnički je moguće, ali bi to postavilo presedan blokiranja IP adresa putem procesa donošenja odluka koji nije decentraliziran. MRL je odlučio zatražiti od operatera čvorova da ove IP adrese blokiraju dobrovoljno, a ne prema zadanim postavkama. Preporučujemo omogućavanje svih ban-lista dok se ne pronađe trajnije rješenje.
 
-Više informacija o ovom pitanju i često postavljanih pitanja (FAQ) možete pronaći na službenom Monero repozitoriju:
+Više informacija o ovom pitanju i često postavljanih pitanja (FAQ) možete pronaći na službenom repozitoriju Moneroa:
 https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
@@ -866,10 +906,10 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeI2PScreen.qml" line="140"/>
         <source>Broadcast and receive transactions through I2P.</source>
-        <translation>Prijenos i primanje transakcija putem I2P.</translation>
+        <translation>Pošaljite i primite transakcije putem I2P-a.</translation>
     </message>
     <message>
-        <location filename="../qml/NodeI2PScreen.qml" line="154"/>
+        <location filename="../qml/NodeI2PScreen.qml" line="155"/>
         <source>I2P b32 Address</source>
         <translation>I2P b32 adresa</translation>
     </message>
@@ -904,7 +944,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeMainScreen.qml" line="80"/>
         <source>BANLIST</source>
-        <translation>Popis zabranjenih karata</translation>
+        <translation>BAN-LISTA</translation>
     </message>
 </context>
 <context>
@@ -915,9 +955,13 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <translation>Privatni čvor</translation>
     </message>
     <message>
-        <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password to use this node.</source>
-        <translation>Zahtijevajte da korisnici unesu korisničko ime i lozinku kako bi koristili ovaj čvor.</translation>
+        <translation type="vanished">Zahtijevajte da korisnici unesu korisničko ime i lozinku kako bi koristili ovaj čvor.</translation>
+    </message>
+    <message>
+        <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
+        <source>Require wallets to enter a username and password.</source>
+        <translation>Zahtijevajte da novčanici unesu korisničko ime i lozinku.</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="146"/>
@@ -945,20 +989,24 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="139"/>
         <source>Broadcast and receive transactions through Tor.</source>
-        <translation>Slanje i primanje transakcija putem Tora.</translation>
+        <translation>Pošaljite i primite transakcije putem Tora.</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="156"/>
         <source>Route All Through Tor</source>
-        <translation>Put kroz Tor</translation>
+        <translation>Sva putanja kroz Tor</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
-        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
-        <translation>Sinhronizacija blockchaina putem Tora, uključuje ažuriranja, prikaz cijena i vijesti.</translation>
+        <source>Route all data including blockchain sync through Tor.</source>
+        <translation>Usmjerite sve podatke, uključujući sinkronizaciju blockchaina, kroz Tor.</translation>
     </message>
     <message>
-        <location filename="../qml/NodeTorScreen.qml" line="203"/>
+        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
+        <translation type="vanished">Sinhronizacija blockchaina putem Tora, uključuje ažuriranja, prikaz cijena i vijesti.</translation>
+    </message>
+    <message>
+        <location filename="../qml/NodeTorScreen.qml" line="204"/>
         <source>Onion Address</source>
         <translation>Adresa luka</translation>
     </message>
@@ -1373,7 +1421,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="89"/>
         <source>Malaysian Ringgit</source>
-        <translation>Malezijska ringit</translation>
+        <translation>Malezijska ringita</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="90"/>
@@ -1438,7 +1486,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="102"/>
         <source>New Taiwan Dollar</source>
-        <translation>Novi tajvanski dolar</translation>
+        <translation>Nova tajvanska dolara</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="103"/>
@@ -1463,7 +1511,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="107"/>
         <source>Silver Ounce</source>
-        <translation>Unca srebra</translation>
+        <translation>Srebrna unca</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="108"/>
@@ -1490,7 +1538,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
         <translation>Molimo postavite svoju administratorsku lozinku. Administratorska lozinka mora imati najmanje 8 znakova i morati sadržavati velika i mala slova, broj i poseban znak.
 
-Administratorska lozinka služi za daljinsko povezivanje na Nodo putem SSH-a. Može se promijeniti kasnije na putanji UREĐAJ &gt; SISTEM &gt; ADMIN I SSH.</translation>
+Administratorska lozinka koristi se za daljinsko povezivanje na Nodo putem SSH-a. Može se promijeniti kasnije na DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
@@ -1528,11 +1576,11 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>Monero Research Lab (MRL) je odlučio preporučiti svim operaterima Monero čvorova da omoguće zabranu IP adresa sumnjivih špijunskih čvorova. Špijunski čvorovi mogu smanjiti privatnost korisnika Monera.
+        <translation>Monero Research Lab (MRL) je odlučio preporučiti svim operaterima Monero čvorova da omoguće listu zabrane IP adresa sumnjivih špijunskih čvorova. Špijunski čvorovi mogu smanjiti privatnost korisnika Moneroa.
 
 Blokiranje IP adresa prema zadanim postavkama tehnički je moguće, ali bi to postavilo presedan blokiranja IP adresa putem procesa donošenja odluka koji nije decentraliziran. MRL je odlučio zatražiti od operatera čvorova da ove IP adrese blokiraju dobrovoljno, a ne prema zadanim postavkama. Preporučujemo omogućavanje svih ban-lista dok se ne pronađe trajnije rješenje.
 
-Više informacija o ovom pitanju i često postavljanih pitanja (FAQ) možete pronaći na službenom repozitoriju Monera:
+Više informacija o ovom pitanju i često postavljanih pitanja (FAQ) možete pronaći na službenom Monero repozitoriju:
 https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
@@ -1579,7 +1627,7 @@ Može se promijeniti kasnije na UREĐAJ &gt; SISTEM &gt; POSTAVKE PIN-a.</transl
         <translation>Čvor</translation>
     </message>
     <message>
-        <location filename="../qml/NodoHomeScreen.qml" line="154"/>
+        <location filename="../qml/NodoHomeScreen.qml" line="153"/>
         <source>MONEROPAY</source>
         <translation>MONEROPAY</translation>
     </message>
@@ -1589,7 +1637,7 @@ Može se promijeniti kasnije na UREĐAJ &gt; SISTEM &gt; POSTAVKE PIN-a.</transl
         <translation>LWS</translation>
     </message>
     <message>
-        <location filename="../qml/NodoHomeScreen.qml" line="167"/>
+        <location filename="../qml/NodoHomeScreen.qml" line="166"/>
         <source>NEWS</source>
         <translation>VIJESTI</translation>
     </message>
@@ -1597,37 +1645,37 @@ Može se promijeniti kasnije na UREĐAJ &gt; SISTEM &gt; POSTAVKE PIN-a.</transl
 <context>
     <name>NodoLockPinControlScreen</name>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="70"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="66"/>
         <source>Lock with PIN</source>
         <translation>Zaključaj PIN-om</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="113"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="109"/>
         <source>Lock after</source>
         <translation>Zaključaj nakon</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="142"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="138"/>
         <source>minutes</source>
         <translation>minute</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="162"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="158"/>
         <source>CHANGE LOCK PIN</source>
-        <translation>PROMIJENI PIN ZA LOKOT</translation>
+        <translation>Promijeni pin brave</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="175"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="171"/>
         <source>New Lock PIN</source>
         <translation>Nova PIN-šifra za bravu</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="216"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="212"/>
         <source>APPLY</source>
         <translation>Prijavi se</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="198"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="194"/>
         <source>Re-enter New PIN</source>
         <translation>Ponovno unesite novi PIN</translation>
     </message>
@@ -1672,7 +1720,7 @@ Može se promijeniti kasnije na UREĐAJ &gt; SISTEM &gt; POSTAVKE PIN-a.</transl
         <location filename="../qml/NodoMessages.qml" line="55"/>
         <location filename="../qml/NodoMessages.qml" line="60"/>
         <source>CONNECTING</source>
-        <translation>POVEZIVANJE</translation>
+        <translation>Povezivanje</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="56"/>
@@ -1687,7 +1735,7 @@ Može se promijeniti kasnije na UREĐAJ &gt; SISTEM &gt; POSTAVKE PIN-a.</transl
     <message>
         <location filename="../qml/NodoMessages.qml" line="58"/>
         <source>FORGET</source>
-        <translation>ZABORAVI</translation>
+        <translation>Zaboravi</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="61"/>
@@ -1697,7 +1745,7 @@ Može se promijeniti kasnije na UREĐAJ &gt; SISTEM &gt; POSTAVKE PIN-a.</transl
     <message>
         <location filename="../qml/NodoMessages.qml" line="62"/>
         <source>DISCONNECTING</source>
-        <translation>ODSPOJ</translation>
+        <translation>ODSPOJIVANJE</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="63"/>
@@ -1819,7 +1867,7 @@ Može se promijeniti kasnije na UREĐAJ &gt; SISTEM &gt; POSTAVKE PIN-a.</transl
     <message>
         <location filename="../qml/NodoMessages.qml" line="89"/>
         <source>Input field can't be empty!</source>
-        <translation>Polje za unos ne smije biti prazno!</translation>
+        <translation>Polje za unos ne može biti prazno!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="90"/>
@@ -1956,7 +2004,7 @@ Može se promijeniti kasnije na UREĐAJ &gt; SISTEM &gt; POSTAVKE PIN-a.</transl
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="235"/>
         <source>Synchronized</source>
-        <translation>sinkronizirano</translation>
+        <translation>Sinhronizirano</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="235"/>
@@ -2042,13 +2090,21 @@ Može se promijeniti kasnije na UREĐAJ &gt; SISTEM &gt; POSTAVKE PIN-a.</transl
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="505"/>
-        <source>Blockchain</source>
-        <translation>Blokčein</translation>
+        <source>SSD</source>
+        <translation>SSD</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="517"/>
+        <source>eMMC</source>
+        <translation>eMMC</translation>
+    </message>
+    <message>
+        <source>Blockchain</source>
+        <translation type="vanished">Blokčein</translation>
+    </message>
+    <message>
         <source>Storage</source>
-        <translation>Skladištenje</translation>
+        <translation type="vanished">Skladištenje</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>
@@ -2120,7 +2176,7 @@ Može se promijeniti kasnije na UREĐAJ &gt; SISTEM &gt; POSTAVKE PIN-a.</transl
     <message>
         <location filename="../qml/NodoTimezones.qml" line="6"/>
         <source>(UTC +00:00) Greenwich Mean Time (GMT)</source>
-        <translation>(UTC +00:00) Greenwičevo prosječno vrijeme (GMT)</translation>
+        <translation>(UTC +00:00) Greenwički prosječni vrijeme (GMT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="7"/>
@@ -2145,7 +2201,7 @@ Može se promijeniti kasnije na UREĐAJ &gt; SISTEM &gt; POSTAVKE PIN-a.</transl
     <message>
         <location filename="../qml/NodoTimezones.qml" line="11"/>
         <source>(UTC +04:00) Gulf Standard Time (GST)</source>
-        <translation>(UTC +04:00) standardno vrijeme Zaljeva (GST)</translation>
+        <translation>(UTC +04:00) Vremenska zona Zaljevskog standardnog vremena (GST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="12"/>
@@ -2155,7 +2211,7 @@ Može se promijeniti kasnije na UREĐAJ &gt; SISTEM &gt; POSTAVKE PIN-a.</transl
     <message>
         <location filename="../qml/NodoTimezones.qml" line="13"/>
         <source>(UTC +05:00) Pakistan Standard Time (PKT)</source>
-        <translation>(UTC +05:00) pakistansko standardno vrijeme (PKT)</translation>
+        <translation>(UTC +05:00) Pakistan standardno vrijeme (PKT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="14"/>
@@ -2185,7 +2241,7 @@ Može se promijeniti kasnije na UREĐAJ &gt; SISTEM &gt; POSTAVKE PIN-a.</transl
     <message>
         <location filename="../qml/NodoTimezones.qml" line="19"/>
         <source>(UTC +08:00) China Standard Time (CST)</source>
-        <translation>(UTC +08:00) Kinesko standardno vrijeme (CST)</translation>
+        <translation>(UTC +08:00) kinesko standardno vrijeme (CST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="20"/>
@@ -2215,7 +2271,7 @@ Može se promijeniti kasnije na UREĐAJ &gt; SISTEM &gt; POSTAVKE PIN-a.</transl
     <message>
         <location filename="../qml/NodoTimezones.qml" line="25"/>
         <source>(UTC +11:00) Solomon Islands Time (SBT)</source>
-        <translation>(UTC +11:00) Vremena Salomonskih Otoka (SBT)</translation>
+        <translation>(UTC +11:00) Vrijeme Salomonskih Otoka (SBT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="26"/>
@@ -2235,7 +2291,7 @@ Može se promijeniti kasnije na UREĐAJ &gt; SISTEM &gt; POSTAVKE PIN-a.</transl
     <message>
         <location filename="../qml/NodoTimezones.qml" line="29"/>
         <source>(UTC +13:00) Tonga Time (TOT)</source>
-        <translation>(UTC +13:00) tonganski čas (TOT)</translation>
+        <translation>(UTC +13:00) tongansko vrijeme (TOT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="30"/>
@@ -2280,7 +2336,7 @@ Može se promijeniti kasnije na UREĐAJ &gt; SISTEM &gt; POSTAVKE PIN-a.</transl
     <message>
         <location filename="../qml/NodoTimezones.qml" line="38"/>
         <source>(UTC -06:00) Central Standard Time (CST)</source>
-        <translation>(UTC -06:00) Središnje standardno vrijeme (CST)</translation>
+        <translation>(UTC -06:00) Srednje standardno vrijeme (CST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="39"/>
@@ -2315,7 +2371,7 @@ Može se promijeniti kasnije na UREĐAJ &gt; SISTEM &gt; POSTAVKE PIN-a.</transl
     <message>
         <location filename="../qml/NodoTimezones.qml" line="45"/>
         <source>(UTC -13:00) Niue Time (NUT)</source>
-        <translation>(UTC -13:00) vrijeme na Niuu (NUT)</translation>
+        <translation>(UTC -13:00) vrijeme na Niueu (NUT)</translation>
     </message>
 </context>
 <context>

@@ -39,7 +39,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="526"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="525"/>
         <source>News</source>
         <translation>Știri</translation>
     </message>
@@ -106,8 +106,12 @@
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="380"/>
+        <source>24-Hour Time</source>
+        <translation>Format de 24 de ore</translation>
+    </message>
+    <message>
         <source>24h Time</source>
-        <translation>24 de ore</translation>
+        <translation type="vanished">24 de ore</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
@@ -120,7 +124,7 @@
         <translation>Monedă</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="547"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="546"/>
         <source>MANAGE</source>
         <translation>GESTIONARE</translation>
     </message>
@@ -202,32 +206,32 @@
 <context>
     <name>DeviceSSHScreen</name>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="119"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="118"/>
         <source>SSH</source>
         <translation>SSH</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="152"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="151"/>
         <source>Username</source>
         <translation>Nume de utilizator</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="169"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="168"/>
         <source>CHANGE ADMIN PASSWORD</source>
         <translation>MODIFICARE PAROLĂ ADMINISTRATOR</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="293"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="292"/>
         <source>Confirm with PIN to change the password</source>
         <translation>Confirmați cu codul PIN pentru a schimba parola</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="227"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="226"/>
         <source>New Password</source>
         <translation>Parolă nouă</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="266"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="265"/>
         <source>Re-enter New Password</source>
         <translation>Introduceți din nou noua parolă</translation>
     </message>
@@ -235,99 +239,123 @@
 <context>
     <name>DeviceSystemScreen</name>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="47"/>
         <source>Change PIN and toggle device lock using PIN</source>
-        <translation>Modifică codul PIN și activează/dezactivează blocarea dispozitivului folosind codul PIN</translation>
+        <translation type="vanished">Modifică codul PIN și activează/dezactivează blocarea dispozitivului folosind codul PIN</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="73"/>
         <source>Change Admin Password and toggle SSH for remote access</source>
-        <translation>Modificați parola de administrator și activați/dezactivați SSH pentru accesul de la distanță</translation>
+        <translation type="vanished">Modificați parola de administrator și activați/dezactivați SSH pentru accesul de la distanță</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="158"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
         <translation>Oprire în condiții de siguranță</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="29"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="28"/>
         <source>PIN SETTINGS</source>
         <translation>SETĂRI PIN</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="55"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="46"/>
+        <source>Change PIN and toggle device lock PIN</source>
+        <translation>Modificarea codului PIN și activarea/dezactivarea codului PIN de blocare a dispozitivului</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
         <source>ADMIN &amp; SSH</source>
         <translation>ADMIN &amp; SSH</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="81"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="72"/>
+        <source>Change Admin Password and toggle SSH</source>
+        <translation>Modificarea parolei de administrator și activarea/dezactivarea SSH</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
         <translation>JURNALE</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="98"/>
         <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
-        <translation>Vizualizare jurnale pentru Monero Daemon, NodoUI, LWS și Kernel</translation>
+        <translation type="vanished">Vizualizare jurnale pentru Monero Daemon, NodoUI, LWS și Kernel</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="106"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
+        <source>View Logs for Monero, NodoUI, LWS and Kernel</source>
+        <translation>Vizualizează jurnalele pentru Monero, NodoUI, LWS și Kernel</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="105"/>
         <source>RESTART</source>
         <translation>REPORNIRE</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="128"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="127"/>
         <source>Safe Restart</source>
         <translation>Repornire în condiții de siguranță</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="136"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="135"/>
         <source>SHUTDOWN</source>
         <translation>OPRIRE</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="166"/>
-        <location filename="../qml/DeviceSystemScreen.qml" line="231"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="165"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="230"/>
         <source>RECOVERY</source>
         <translation>RECUPERARE</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="188"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="187"/>
         <source>Access recovery options</source>
         <translation>Opțiuni de recuperare a accesului</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="256"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="255"/>
         <source>Attempt to recover filesystem</source>
         <translation>Încercare de recuperare a sistemului de fișiere</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="268"/>
-        <source>Attempts to fix filesystem errors without deleting data.</source>
-        <translation>Încearcă să remedieze erorile sistemului de fișiere fără a șterge datele.</translation>
+        <location filename="../qml/DeviceSystemScreen.qml" line="267"/>
+        <source>Fix filesystem errors without deleting data.</source>
+        <translation>Remediați erorile sistemului de fișiere fără a șterge datele.</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="294"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="305"/>
+        <source>Will delete all LWS data.</source>
+        <translation>Se vor șterge toate datele LWS.</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="343"/>
+        <source>Reset all settings to Factory defaults.</source>
+        <translation>Resetează toate setările la valorile implicite din fabrică.</translation>
+    </message>
+    <message>
+        <source>Attempts to fix filesystem errors without deleting data.</source>
+        <translation type="vanished">Încearcă să remedieze erorile sistemului de fișiere fără a șterge datele.</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
         <translation>Ștergeți și resincronizați blockchain-ul</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="306"/>
         <source>Also deletes all LWS data.</source>
-        <translation>De asemenea, șterge toate datele LWS.</translation>
+        <translation type="vanished">De asemenea, șterge toate datele LWS.</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="332"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
         <source>Factory Reset</source>
         <translation>Resetare la setările din fabrică</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="344"/>
         <source>Reset all settings back to Factory defaults.</source>
-        <translation>Resetați toate setările la valorile implicite din fabrică.</translation>
+        <translation type="vanished">Resetați toate setările la valorile implicite din fabrică.</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="354"/>
-        <location filename="../qml/DeviceSystemScreen.qml" line="360"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="353"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="359"/>
         <source>START</source>
         <translation>ÎNCEPUT</translation>
     </message>
@@ -335,47 +363,47 @@
 <context>
     <name>DeviceUpdatesScreen</name>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="57"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="281"/>
         <source>UPDATE ALL</source>
         <translation>ACTUALIZEAZĂ TOT</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="81"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
         <source>Force Updates, if found, this button will stay greyed out during the update process.</source>
         <translation>Forțează actualizările; dacă se găsesc actualizări, acest buton va rămâne dezactivat pe durata procesului de actualizare.</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="96"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="54"/>
         <source>AUTOMATIC UPDATES</source>
         <translation>ACTUALIZĂRI AUTOMATE</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="70"/>
         <source>Nodo</source>
         <translation>Nodo</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
         <source>Monero Daemon</source>
         <translation>Daemonul Monero</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
         <source>Monero LWS</source>
         <translation>Monero LWS</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
         <source>MoneroPay</source>
         <translation>MoneroPay</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="280"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
         <source>Linux System</source>
         <translation>Sistemul Linux</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="263"/>
         <source>Updates will still run for Monero, LWS and MoneroPay.</source>
         <translation>Actualizările vor continua să fie disponibile pentru Monero, LWS și MoneroPay.</translation>
     </message>
@@ -493,7 +521,7 @@
     <message>
         <location filename="../qml/MoneroLWSMainScreen.qml" line="72"/>
         <source>ADD WALLET</source>
-        <translation>ADAUGĂ PORTOFEL</translation>
+        <translation>ADAUGĂ PORTFEL</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSMainScreen.qml" line="92"/>
@@ -729,8 +757,12 @@
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="183"/>
+        <source>RESET</source>
+        <translation>RESETARE</translation>
+    </message>
+    <message>
         <source>Reset</source>
-        <translation>Resetare</translation>
+        <translation type="vanished">Resetare</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
@@ -754,14 +786,22 @@
         <translation>kB/s</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
         <source>Outgoing Peers</source>
-        <translation>Colegi care își încheie mandatul</translation>
+        <translation type="vanished">Colegi care își încheie mandatul</translation>
+    </message>
+    <message>
+        <source>Incoming Peers</source>
+        <translation type="vanished">Colegi nou-veniți</translation>
+    </message>
+    <message>
+        <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
+        <source>Seeds</source>
+        <translation>Semințe</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="179"/>
-        <source>Incoming Peers</source>
-        <translation>Colegi nou-veniți</translation>
+        <source>Peers</source>
+        <translation>Colegi</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="210"/>
@@ -788,49 +828,49 @@
 <context>
     <name>NodeBanlistScreen</name>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="42"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="41"/>
         <source>NODE IP BANLIST</source>
         <translation>LISTA DE BLOCARE A ADRESELOR IP ALE NODURILOR</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="72"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="71"/>
         <source>Boog900</source>
         <translation>Boog900</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="103"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="102"/>
         <source>gui.xmr.pm</source>
         <translation>gui.xmr.pm</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="134"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="133"/>
         <source>DNS Banlist</source>
         <translation>Lista de blocare DNS</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="146"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="145"/>
         <source>APPLY</source>
         <translation>ÎNSCRIE-TE</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="165"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="164"/>
         <source>CLEAR</source>
         <translation>ȘTERGE</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="185"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="184"/>
         <source>Monero Daemon will restart to apply changes.</source>
         <translation>Daemonul Monero se va reporni pentru a aplica modificările.</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="200"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="199"/>
         <source>The Monero Research Lab (MRL) has decided to recommend that all Monero node operators enable a ban list of suspected spy node IP addresses. The spy nodes can reduce the privacy of Monero users.
 
 Blocking the IP addresses by default is technically possible, but it would set a precedent of blocking IP addresses by a decision making process that is not decentralized. MRL has decided to ask node operators to block these IP addresses voluntarily instead of by default. We recommend enabling all banlists until a more permanent solution can be found.
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>Monero Research Lab (MRL) a decis să recomande tuturor operatorilor de noduri Monero să activeze o listă de interdicție care include adresele IP ale nodurilor suspectate de spionaj. Nodurile de spionaj pot afecta confidențialitatea utilizatorilor Monero.
+        <translation>Monero Research Lab (MRL) a decis să recomande tuturor operatorilor de noduri Monero să activeze o listă de interdicție care să conțină adresele IP ale nodurilor suspectate de spionaj. Nodurile de spionaj pot afecta confidențialitatea utilizatorilor Monero.
 
 Blocarea adreselor IP în mod implicit este posibilă din punct de vedere tehnic, dar ar crea un precedent de blocare a adreselor IP printr-un proces decizional care nu este descentralizat. MRL a decis să solicite operatorilor de noduri să blocheze aceste adrese IP în mod voluntar, în loc să o facă în mod implicit. Recomandăm activarea tuturor listelor de interdicție până când se va găsi o soluție mai permanentă.
 
@@ -853,7 +893,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>Activați opțiunea „RPC ascuns” cu setarea „NODE &gt; TOR &gt; Redirecționați totul prin Tor”, pentru a asigura anonimatul complet al demonului Monero.</translation>
+        <translation>Activați opțiunea „RPC ascuns” cu setarea „NODE &gt; TOR &gt; Redirecționați totul prin Tor”, pentru a asigura anonimatul complet al daemonului Monero.</translation>
     </message>
 </context>
 <context>
@@ -869,7 +909,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <translation>Transmite și primește tranzacții prin I2P.</translation>
     </message>
     <message>
-        <location filename="../qml/NodeI2PScreen.qml" line="154"/>
+        <location filename="../qml/NodeI2PScreen.qml" line="155"/>
         <source>I2P b32 Address</source>
         <translation>Adresă I2P b32</translation>
     </message>
@@ -915,9 +955,13 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <translation>Nod privat</translation>
     </message>
     <message>
-        <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password to use this node.</source>
-        <translation>Solicită portofelelor să introducă un nume de utilizator și o parolă pentru a utiliza acest nod.</translation>
+        <translation type="vanished">Solicită portofelelor să introducă un nume de utilizator și o parolă pentru a utiliza acest nod.</translation>
+    </message>
+    <message>
+        <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
+        <source>Require wallets to enter a username and password.</source>
+        <translation>Solicită utilizatorilor portofelelor să introducă un nume de utilizator și o parolă.</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="146"/>
@@ -954,11 +998,15 @@ https://github.com/monero-project/meta/issues/1124</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
-        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
-        <translation>Sincronizarea blockchain prin Tor, include actualizări, afișaj prețuri și știri.</translation>
+        <source>Route all data including blockchain sync through Tor.</source>
+        <translation>Redirecționează toate datele, inclusiv sincronizarea blockchain-ului, prin Tor.</translation>
     </message>
     <message>
-        <location filename="../qml/NodeTorScreen.qml" line="203"/>
+        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
+        <translation type="vanished">Sincronizarea blockchain prin Tor, include actualizări, afișaj prețuri și știri.</translation>
+    </message>
+    <message>
+        <location filename="../qml/NodeTorScreen.qml" line="204"/>
         <source>Onion Address</source>
         <translation>Adresă Onion</translation>
     </message>
@@ -1528,7 +1576,7 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>Monero Research Lab (MRL) a decis să recomande tuturor operatorilor de noduri Monero să activeze o listă de interdicție care include adresele IP ale nodurilor suspectate de spionaj. Nodurile de spionaj pot afecta confidențialitatea utilizatorilor Monero.
+        <translation>Monero Research Lab (MRL) a decis să recomande tuturor operatorilor de noduri Monero să activeze o listă de interdicție care să conțină adresele IP ale nodurilor suspectate de spionaj. Nodurile de spionaj pot afecta confidențialitatea utilizatorilor Monero.
 
 Blocarea adreselor IP în mod implicit este posibilă din punct de vedere tehnic, dar ar crea un precedent de blocare a adreselor IP printr-un proces decizional care nu este descentralizat. MRL a decis să solicite operatorilor de noduri să blocheze aceste adrese IP în mod voluntar, în loc să o facă în mod implicit. Recomandăm activarea tuturor listelor de interdicție până când se va găsi o soluție mai permanentă.
 
@@ -1579,7 +1627,7 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
         <translation>NOD</translation>
     </message>
     <message>
-        <location filename="../qml/NodoHomeScreen.qml" line="154"/>
+        <location filename="../qml/NodoHomeScreen.qml" line="153"/>
         <source>MONEROPAY</source>
         <translation>MONEROPAY</translation>
     </message>
@@ -1589,7 +1637,7 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
         <translation>LWS</translation>
     </message>
     <message>
-        <location filename="../qml/NodoHomeScreen.qml" line="167"/>
+        <location filename="../qml/NodoHomeScreen.qml" line="166"/>
         <source>NEWS</source>
         <translation>ȘTIRI</translation>
     </message>
@@ -1597,37 +1645,37 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
 <context>
     <name>NodoLockPinControlScreen</name>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="70"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="66"/>
         <source>Lock with PIN</source>
         <translation>Blocare cu cod PIN</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="113"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="109"/>
         <source>Lock after</source>
         <translation>Blocare după</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="142"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="138"/>
         <source>minutes</source>
         <translation>minute</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="162"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="158"/>
         <source>CHANGE LOCK PIN</source>
         <translation>SCHIMBARE COD DE BLOCARE</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="175"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="171"/>
         <source>New Lock PIN</source>
         <translation>Cod PIN nou pentru încuietoare</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="216"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="212"/>
         <source>APPLY</source>
         <translation>ÎNSCRIE-TE</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="198"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="194"/>
         <source>Re-enter New PIN</source>
         <translation>Introduceți din nou noul cod PIN</translation>
     </message>
@@ -1682,7 +1730,7 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoMessages.qml" line="57"/>
         <source>APPLY PORT</source>
-        <translation>APLICARE PORT</translation>
+        <translation>APLICĂ PORTUL</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="58"/>
@@ -1865,7 +1913,7 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoMessages.qml" line="91"/>
         <source>Blockchain storage not found!</source>
-        <translation>Nu s-a găsit spațiul de stocare pe blockchain!</translation>
+        <translation>Nu s-a găsit spațiul de stocare blockchain!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="92"/>
@@ -2042,13 +2090,21 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="505"/>
-        <source>Blockchain</source>
-        <translation>Blockchain</translation>
+        <source>SSD</source>
+        <translation>SSD</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="517"/>
+        <source>eMMC</source>
+        <translation>eMMC</translation>
+    </message>
+    <message>
+        <source>Blockchain</source>
+        <translation type="vanished">Blockchain</translation>
+    </message>
+    <message>
         <source>Storage</source>
-        <translation>Depozitare</translation>
+        <translation type="vanished">Depozitare</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>
@@ -2210,7 +2266,7 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoTimezones.qml" line="24"/>
         <source>(UTC +10:30) Lord Howe Standard Time (LHST)</source>
-        <translation>(UTC +10:30) Ora standard a insulei Lord Howe (LHST)</translation>
+        <translation>(UTC +10:30) Ora standard a Insulei Lord Howe (LHST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="25"/>

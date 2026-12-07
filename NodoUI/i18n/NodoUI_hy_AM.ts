@@ -39,7 +39,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="526"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="525"/>
         <source>News</source>
         <translation>Լուրեր</translation>
     </message>
@@ -50,7 +50,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="444"/>
         <source>Price Ticker</source>
-        <translation>Գնի նշան</translation>
+        <translation>Գնի նշիչ</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -58,7 +58,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Classic</source>
-        <translation>Անալոգային ժամացույց դասական</translation>
+        <translation>Անալոգային դասական ժամացույց</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -106,8 +106,12 @@
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="380"/>
+        <source>24-Hour Time</source>
+        <translation>24-ժամյա ժամանակ</translation>
+    </message>
+    <message>
         <source>24h Time</source>
-        <translation>24 ժամ</translation>
+        <translation type="vanished">24 ժամ</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
@@ -120,7 +124,7 @@
         <translation>Արժույթ</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="547"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="546"/>
         <source>MANAGE</source>
         <translation>Կառավարել</translation>
     </message>
@@ -202,32 +206,32 @@
 <context>
     <name>DeviceSSHScreen</name>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="119"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="118"/>
         <source>SSH</source>
         <translation>SSH</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="152"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="151"/>
         <source>Username</source>
-        <translation>Օգտանվան</translation>
+        <translation>Օգտանուն</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="169"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="168"/>
         <source>CHANGE ADMIN PASSWORD</source>
         <translation>Փոխել ադմինիստրատորի գաղտնաբառը</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="293"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="292"/>
         <source>Confirm with PIN to change the password</source>
         <translation>Գաղտնաբառը փոխելու համար հաստատեք PIN կոդով։</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="227"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="226"/>
         <source>New Password</source>
         <translation>Նոր գաղտնաբառ</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="266"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="265"/>
         <source>Re-enter New Password</source>
         <translation>Նոր գաղտնաբառը մուտքագրեք կրկին</translation>
     </message>
@@ -235,99 +239,123 @@
 <context>
     <name>DeviceSystemScreen</name>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="47"/>
         <source>Change PIN and toggle device lock using PIN</source>
-        <translation>Փոխեք PIN կոդը և PIN կոդով միացրեք կամ անջատեք սարքի կողպումը։</translation>
+        <translation type="vanished">Փոխեք PIN կոդը և PIN կոդով միացրեք կամ անջատեք սարքի կողպումը։</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="73"/>
         <source>Change Admin Password and toggle SSH for remote access</source>
-        <translation>Փոխեք ադմինիստրատորի գաղտնաբառը և միացրեք SSH հեռահար մուտքի համար</translation>
+        <translation type="vanished">Փոխեք ադմինիստրատորի գաղտնաբառը և միացրեք SSH հեռահար մուտքի համար</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="158"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
         <translation>Անվտանգ անջատում</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="29"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="28"/>
         <source>PIN SETTINGS</source>
         <translation>PIN կարգավորումներ</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="55"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="46"/>
+        <source>Change PIN and toggle device lock PIN</source>
+        <translation>Փոխեք PIN-ը և միացրեք/անջատեք սարքի կողպման PIN-ը</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
         <source>ADMIN &amp; SSH</source>
         <translation>Ադմին և SSH</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="81"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="72"/>
+        <source>Change Admin Password and toggle SSH</source>
+        <translation>Փոխեք ադմինիստրատորի գաղտնաբառը և միացրեք SSH-ը</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
         <translation>Ցուցակներ</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="98"/>
         <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
-        <translation>Դիտել Monero Daemon-ի, NodoUI-ի, LWS-ի և Kernel-ի լոգերը</translation>
+        <translation type="vanished">Դիտել Monero Daemon-ի, NodoUI-ի, LWS-ի և Kernel-ի լոգերը</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="106"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
+        <source>View Logs for Monero, NodoUI, LWS and Kernel</source>
+        <translation>Դիտել Monero-ի, NodoUI-ի, LWS-ի և Kernel-ի լոգերը</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="105"/>
         <source>RESTART</source>
         <translation>Նորից սկսել</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="128"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="127"/>
         <source>Safe Restart</source>
         <translation>Անվտանգ վերագործարկում</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="136"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="135"/>
         <source>SHUTDOWN</source>
         <translation>Փակվել</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="166"/>
-        <location filename="../qml/DeviceSystemScreen.qml" line="231"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="165"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="230"/>
         <source>RECOVERY</source>
         <translation>Վերականգնում</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="188"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="187"/>
         <source>Access recovery options</source>
-        <translation>Մուտք գործեք վերականգման տարբերակներ</translation>
+        <translation>Մուտք գործեք վերականգնման տարբերակներ</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="256"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="255"/>
         <source>Attempt to recover filesystem</source>
         <translation>Փորձեք վերականգնել ֆայլային համակարգը</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="268"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="267"/>
+        <source>Fix filesystem errors without deleting data.</source>
+        <translation>Փոխարինեք ֆայլային համակարգի սխալները առանց տվյալների ջնջման։</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="305"/>
+        <source>Will delete all LWS data.</source>
+        <translation>Կջնջի բոլոր LWS տվյալները։</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="343"/>
+        <source>Reset all settings to Factory defaults.</source>
+        <translation>Վերականգնել բոլոր կարգավորումները գործարանային նախնական արժեքներին։</translation>
+    </message>
+    <message>
         <source>Attempts to fix filesystem errors without deleting data.</source>
-        <translation>Ֆայլային համակարգի սխալների շտկման փորձեր՝ առանց տվյալները ջնջելու։</translation>
+        <translation type="vanished">Ֆայլային համակարգի սխալների շտկման փորձեր՝ առանց տվյալները ջնջելու։</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="294"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
-        <translation>Սրբել և կրկին համաժամեցնել բլոկչեյնը</translation>
+        <translation>Ստորև նշված հրամանները կատարեք՝ բլոկչեյնը ջնջելու և կրկին համաժամեցնելու համար։</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="306"/>
         <source>Also deletes all LWS data.</source>
-        <translation>Նաև ջնջում է բոլոր LWS տվյալները։</translation>
+        <translation type="vanished">Նաև ջնջում է բոլոր LWS տվյալները։</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="332"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
         <source>Factory Reset</source>
         <translation>Գործարանային վերականգնում</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="344"/>
         <source>Reset all settings back to Factory defaults.</source>
-        <translation>Վերականգնել բոլոր կարգավորումները գործարանային նախնական արժեքներին։</translation>
+        <translation type="vanished">Վերականգնել բոլոր կարգավորումները գործարանային նախնական արժեքներին։</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="354"/>
-        <location filename="../qml/DeviceSystemScreen.qml" line="360"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="353"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="359"/>
         <source>START</source>
         <translation>Սկսել</translation>
     </message>
@@ -335,47 +363,47 @@
 <context>
     <name>DeviceUpdatesScreen</name>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="57"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="281"/>
         <source>UPDATE ALL</source>
         <translation>Թարմացնել բոլորը</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="81"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
         <source>Force Updates, if found, this button will stay greyed out during the update process.</source>
         <translation>Ուժային թարմացումներ. եթե դրանք հայտնաբերվեն, այս կոճակը թարմացման ընթացքի ժամանակ կմնա մոխրագույն։</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="96"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="54"/>
         <source>AUTOMATIC UPDATES</source>
         <translation>Ավտոմատ թարմացումներ</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="70"/>
         <source>Nodo</source>
         <translation>Նոդո</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
         <source>Monero Daemon</source>
         <translation>Մոներո դեյմոն</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
         <source>Monero LWS</source>
         <translation>Մոներո LWS</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
         <source>MoneroPay</source>
         <translation>ՄոներոՓեյ</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="280"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
         <source>Linux System</source>
         <translation>Լինուքս համակարգ</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="263"/>
         <source>Updates will still run for Monero, LWS and MoneroPay.</source>
         <translation>Թարմացումները Monero-ի, LWS-ի և MoneroPay-ի համար կշարունակեն գործել։</translation>
     </message>
@@ -485,7 +513,7 @@
     <message>
         <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="83"/>
         <source>DELETE</source>
-        <translation>Սրբել</translation>
+        <translation>Հեռացնել</translation>
     </message>
 </context>
 <context>
@@ -498,7 +526,7 @@
     <message>
         <location filename="../qml/MoneroLWSMainScreen.qml" line="92"/>
         <source>ACTIVE</source>
-        <translation>Ակտիվ</translation>
+        <translation>ակտիվ</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSMainScreen.qml" line="102"/>
@@ -537,12 +565,12 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="78"/>
         <source>Status</source>
-        <translation>Վիճակ</translation>
+        <translation>Վիճակը</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="83"/>
         <source>Received</source>
-        <translation>Ստացված</translation>
+        <translation>Ստացվել է</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="86"/>
@@ -572,7 +600,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="203"/>
         <source>VIEW QR</source>
-        <translation>Դիտել QR կոդը</translation>
+        <translation>Դիտել QR</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="215"/>
@@ -582,7 +610,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="228"/>
         <source>Timestamp</source>
-        <translation>Ժամանակագրական կնիք</translation>
+        <translation>Ժամանակադրոշմ</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="160"/>
@@ -605,12 +633,12 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="105"/>
         <source>Timestamp</source>
-        <translation>Ժամանակագրական կնիք</translation>
+        <translation>Ժամանակադրոշմ</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="116"/>
         <source>AWAITING PAYMENT</source>
-        <translation>Վճարման սպասման մեջ</translation>
+        <translation>Վճարման սպասում</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="127"/>
@@ -729,8 +757,12 @@
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="183"/>
-        <source>Reset</source>
+        <source>RESET</source>
         <translation>Վերականգնել</translation>
+    </message>
+    <message>
+        <source>Reset</source>
+        <translation type="vanished">Վերականգնել</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
@@ -754,14 +786,22 @@
         <translation>կիլոբիթ/վայրկյան</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
         <source>Outgoing Peers</source>
-        <translation>Հեռացող պիրեր</translation>
+        <translation type="vanished">Հեռացող պիրեր</translation>
+    </message>
+    <message>
+        <source>Incoming Peers</source>
+        <translation type="vanished">Ներգնա պիրեր</translation>
+    </message>
+    <message>
+        <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
+        <source>Seeds</source>
+        <translation>Սերմեր</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="179"/>
-        <source>Incoming Peers</source>
-        <translation>Ներգնա պիրեր</translation>
+        <source>Peers</source>
+        <translation>Հավասարներ</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="210"/>
@@ -788,42 +828,42 @@
 <context>
     <name>NodeBanlistScreen</name>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="42"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="41"/>
         <source>NODE IP BANLIST</source>
         <translation>Նոդ IP արգելքի ցուցակ</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="72"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="71"/>
         <source>Boog900</source>
         <translation>Բուգ900</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="103"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="102"/>
         <source>gui.xmr.pm</source>
         <translation>գուի.քսմր.փմ</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="134"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="133"/>
         <source>DNS Banlist</source>
         <translation>DNS արգելքի ցուցակ</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="146"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="145"/>
         <source>APPLY</source>
         <translation>Դիմել</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="165"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="164"/>
         <source>CLEAR</source>
         <translation>Մաքուր</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="185"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="184"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Monero Daemon-ը կվերագործարկվի փոփոխությունները կիրառելու համար։</translation>
+        <translation>Մոներո Դեյմոնը կվերագործարկվի փոփոխությունները կիրառելու համար։</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="200"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="199"/>
         <source>The Monero Research Lab (MRL) has decided to recommend that all Monero node operators enable a ban list of suspected spy node IP addresses. The spy nodes can reduce the privacy of Monero users.
 
 Blocking the IP addresses by default is technically possible, but it would set a precedent of blocking IP addresses by a decision making process that is not decentralized. MRL has decided to ask node operators to block these IP addresses voluntarily instead of by default. We recommend enabling all banlists until a more permanent solution can be found.
@@ -832,9 +872,9 @@ More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
         <translation>Մոներո հետազոտական լաբորատորիան (MRL) որոշել է առաջարկել բոլոր Մոներո հանգույցների օպերատորներին ակտիվացնել կասկածվող լրտեսական հանգույցների IP հասցեների արգելքի ցուցակը։ Լրտեսական հանգույցները կարող են նվազեցնել Մոներո օգտատերերի գաղտնիությունը։
 
-IP հասցեների կանխադրությամբ արգելափակումը տեխնիկապես հնարավոր է, սակայն դա կստեղծի ոչ դեցենտրալացված որոշումների ընդունման գործընթացով IP հասցեների արգելափակման նախադեպ։ MRL-ը որոշել է խնդրել հանգույցների օպերատորներին կամավոր, ոչ թե կանխադրությամբ, արգելափակել այս IP հասցեները։ Մինչև ավելի մշտական լուծում գտնելը մենք խորհուրդ ենք տալիս ակտիվացնել բոլոր արգելքի ցուցակները։
+IP հասցեների կանխադրությամբ արգելափակումը տեխնիկապես հնարավոր է, սակայն դա կստեղծի ոչ դեցենտրալացված որոշումների ընդունման գործընթացով IP հասցեների արգելափակման նախադեպ։ MRL-ը որոշել է խնդրել նոդ օպերատորներին կամավոր, ոչ թե կանխադրությամբ, արգելափակել այս IP հասցեները։ Մինչև ավելի մշտական լուծում գտնելը մենք խորհուրդ ենք տալիս ակտիվացնել բոլոր արգելքի ցուցակները։
 
-Ավելի շատ տեղեկություններ այս խնդրի և հաճախ տրվող հարցերի (FAQ) վերաբերյալ կարելի է գտնել Monero-ի պաշտոնական ռեպոզիտորիայում՝
+Այս խնդրի և հաճախ տրվող հարցերի (FAQ) վերաբերյալ ավելին կարող եք գտնել Monero-ի պաշտոնական ռեպոզիտորիայում՝
 https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
@@ -853,7 +893,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>Ակտիվացրեք թաքնված RPC՝ NODE &gt; TOR &gt; Route All Through Tor ռեժիմով, Monero Daemon-ը ամբողջությամբ անանունացնելու համար։</translation>
+        <translation>Ակտիվացրեք թաքնված RPC՝ NODE &gt; TOR &gt; Route All Through Tor կարգավորմամբ, Monero Daemon-ը ամբողջությամբ անանուն դարձնելու համար։</translation>
     </message>
 </context>
 <context>
@@ -866,10 +906,10 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeI2PScreen.qml" line="140"/>
         <source>Broadcast and receive transactions through I2P.</source>
-        <translation>I2P-ի միջոցով փոխանցումներ կատարել և ստանալ։</translation>
+        <translation>I2P-ի միջոցով փոխանցումներ ուղարկել և ստանալ։</translation>
     </message>
     <message>
-        <location filename="../qml/NodeI2PScreen.qml" line="154"/>
+        <location filename="../qml/NodeI2PScreen.qml" line="155"/>
         <source>I2P b32 Address</source>
         <translation>I2P b32 հասցե</translation>
     </message>
@@ -915,9 +955,13 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <translation>Անհատական հանգույց</translation>
     </message>
     <message>
-        <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password to use this node.</source>
-        <translation>Պահանջել դրամապանակներից մուտքային անուն և գաղտնաբառ մուտքագրել այս հանգույցը օգտագործելու համար։</translation>
+        <translation type="vanished">Պահանջել դրամապանակներից մուտքային անուն և գաղտնաբառ մուտքագրել այս հանգույցը օգտագործելու համար։</translation>
+    </message>
+    <message>
+        <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
+        <source>Require wallets to enter a username and password.</source>
+        <translation>Պահանջեք դրամապանակներից մուտքային անուն և գաղտնաբառ մուտքագրել։</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="146"/>
@@ -945,20 +989,24 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="139"/>
         <source>Broadcast and receive transactions through Tor.</source>
-        <translation>Tor-ի միջոցով փոխանցել և ստանալ գործարքներ։</translation>
+        <translation>Tor-ի միջոցով փոխանցեք և ստացեք գործարքներ։</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="156"/>
         <source>Route All Through Tor</source>
-        <translation>Բոլոր ճանապարհները անցնում են Tor-ով</translation>
+        <translation>Բոլոր ճանապարհները անցնում են Թորի միջով</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
-        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
-        <translation>Թորի միջոցով բլոկչեյնի սինխրոնացում, ներառյալ թարմացումները, գների տոմսակն ու նորությունները։</translation>
+        <source>Route all data including blockchain sync through Tor.</source>
+        <translation>Ուղարկեք բոլոր տվյալները, ներառյալ բլոկչեյնի սինխրոնացումը, Tor-ի միջոցով։</translation>
     </message>
     <message>
-        <location filename="../qml/NodeTorScreen.qml" line="203"/>
+        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
+        <translation type="vanished">Թորի միջոցով բլոկչեյնի սինխրոնացում, ներառյալ թարմացումները, գների տոմսակն ու նորությունները։</translation>
+    </message>
+    <message>
+        <location filename="../qml/NodeTorScreen.qml" line="204"/>
         <source>Onion Address</source>
         <translation>Սոխի հասցե</translation>
     </message>
@@ -1398,7 +1446,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="94"/>
         <source>Pakistani Rupee</source>
-        <translation>Պակիստանյան ռուփի</translation>
+        <translation>Պակիստանյան ռուպիա</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="95"/>
@@ -1408,7 +1456,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="96"/>
         <source>Russian Ruble</source>
-        <translation>Ռուսական ռուբլի</translation>
+        <translation>Ռուսական ռուբլ</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="97"/>
@@ -1423,12 +1471,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="99"/>
         <source>Singapore Dollar</source>
-        <translation>Սինգապուրի դոլար</translation>
+        <translation>Սինգապուրյան դոլար</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="100"/>
         <source>Thai Baht</source>
-        <translation>Թաիլանդական բահթ</translation>
+        <translation>Թաիլանդական բաթ</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="101"/>
@@ -1438,12 +1486,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="102"/>
         <source>New Taiwan Dollar</source>
-        <translation>Նոր Թայվանական դոլար</translation>
+        <translation>Նոր Թայվանի դոլար</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="103"/>
         <source>United States Dollar</source>
-        <translation>ԱՄՆ դոլար</translation>
+        <translation>Միացյալ Նահանգների դոլար</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="104"/>
@@ -1453,7 +1501,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="105"/>
         <source>Venezuelan Bolívar</source>
-        <translation>Վենեսուելական Բոլիվար</translation>
+        <translation>Վենեսուելական բոլիվար</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="106"/>
@@ -1530,9 +1578,9 @@ More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
         <translation>Մոներո հետազոտական լաբորատորիան (MRL) որոշել է առաջարկել բոլոր Մոներո հանգույցների օպերատորներին ակտիվացնել կասկածվող լրտեսական հանգույցների IP հասցեների արգելքի ցուցակը։ Լրտեսական հանգույցները կարող են նվազեցնել Մոներո օգտատերերի գաղտնիությունը։
 
-IP հասցեների կանխադրությամբ արգելափակումը տեխնիկապես հնարավոր է, սակայն դա կստեղծի ոչ դեցենտրալացված որոշումների կայացման նախադեպ՝ IP հասցեների արգելափակման համար։ MRL-ը որոշել է խնդրել նոդերի օպերատորներին կամավորաբար արգելափակել այս IP հասցեները՝ ոչ թե կանխադրությամբ։ Մինչև ավելի մշտական լուծում գտնելը մենք խորհուրդ ենք տալիս ակտիվացնել բոլոր արգելքի ցուցակները։
+IP հասցեների կանխադրությամբ արգելափակումը տեխնիկապես հնարավոր է, սակայն դա կստեղծի ոչ դեցենտրալացված որոշումների կայացման նախադեպ՝ IP հասցեների արգելափակման համար։ MRL-ը որոշել է խնդրել հանգույցների օպերատորներին կամավորաբար արգելափակել այս IP հասցեները, այլ ոչ թե կանխադրությամբ։ Մենք խորհուրդ ենք տալիս ակտիվացնել բոլոր արգելքի ցուցակները մինչև ավելի մշտական լուծում գտնելը։
 
-Ավելի շատ տեղեկություններ այս հարցի և հաճախ տրվող հարցերի (FAQ) վերաբերյալ կարելի է գտնել Monero-ի պաշտոնական ռեպոզիտորիայում՝
+Այս խնդրի վերաբերյալ ավելի շատ տեղեկություններ և ՀՏՀ-եր կարելի է գտնել Monero-ի պաշտոնական ռեպոզիտորիայում՝
 https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
@@ -1543,7 +1591,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>Խնդրում ենք սահմանել ձեր 6-անիշանոց կողպման PIN կոդը։ Կողպման PIN կոդը օգտագործվում է սարքը բացելու համար։
+        <translation>Խնդրում ենք սահմանել ձեր 6 թվանշանանոց կողպման PIN կոդը։ Կողպման PIN կոդը օգտագործվում է սարքը բացելու համար։
 
 Այն կարելի է փոխել ավելի ուշ՝ ՍԱՐՔ &gt; ՀԱՄԱԿԱՐԳ &gt; PIN ԿԱԶՄԱԿԵՐՊՈՒՄՆԵՐ բաժնում։</translation>
     </message>
@@ -1576,10 +1624,10 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="126"/>
         <source>NODE</source>
-        <translation>Ուղի</translation>
+        <translation>Ուղիղ</translation>
     </message>
     <message>
-        <location filename="../qml/NodoHomeScreen.qml" line="154"/>
+        <location filename="../qml/NodoHomeScreen.qml" line="153"/>
         <source>MONEROPAY</source>
         <translation>Մոներոփեյ</translation>
     </message>
@@ -1589,7 +1637,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <translation>LWS</translation>
     </message>
     <message>
-        <location filename="../qml/NodoHomeScreen.qml" line="167"/>
+        <location filename="../qml/NodoHomeScreen.qml" line="166"/>
         <source>NEWS</source>
         <translation>Լուրեր</translation>
     </message>
@@ -1597,39 +1645,39 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
 <context>
     <name>NodoLockPinControlScreen</name>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="70"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="66"/>
         <source>Lock with PIN</source>
-        <translation>Փակել PIN-ով</translation>
+        <translation>Փակել PIN կոդով</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="113"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="109"/>
         <source>Lock after</source>
         <translation>Փակել հետո</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="142"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="138"/>
         <source>minutes</source>
         <translation>րոպեներ</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="162"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="158"/>
         <source>CHANGE LOCK PIN</source>
-        <translation>Փոխել կողպման փինը</translation>
+        <translation>Փոխել կողպեքի պինը</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="175"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="171"/>
         <source>New Lock PIN</source>
         <translation>Նոր կողպման PIN կոդ</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="216"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="212"/>
         <source>APPLY</source>
         <translation>Դիմել</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="198"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="194"/>
         <source>Re-enter New PIN</source>
-        <translation>Նոր PIN կոդը մուտքագրեք կրկին</translation>
+        <translation>Նոր PIN մուտքագրեք կրկին</translation>
     </message>
 </context>
 <context>
@@ -1672,7 +1720,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/NodoMessages.qml" line="55"/>
         <location filename="../qml/NodoMessages.qml" line="60"/>
         <source>CONNECTING</source>
-        <translation>Կապ հաստատել</translation>
+        <translation>Հաղորդակցվել</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="56"/>
@@ -1682,12 +1730,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="57"/>
         <source>APPLY PORT</source>
-        <translation>Կիրառման պորտ</translation>
+        <translation>Պորտի կիրառում</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="58"/>
         <source>FORGET</source>
-        <translation>Մոռացեք</translation>
+        <translation>Մոռացիր</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="61"/>
@@ -1789,7 +1837,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/NodoMessages.qml" line="81"/>
         <location filename="../qml/NodoMessages.qml" line="120"/>
         <source>Ethernet cable disconnected!</source>
-        <translation>Էթերնեթ մալուխը անջատված է։</translation>
+        <translation>Էթերնեթ մալուխը անջատվել է։</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="84"/>
@@ -2042,13 +2090,21 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="505"/>
-        <source>Blockchain</source>
-        <translation>Բլոկչեյն</translation>
+        <source>SSD</source>
+        <translation>SSD</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="517"/>
+        <source>eMMC</source>
+        <translation>էՄՄՍի</translation>
+    </message>
+    <message>
+        <source>Blockchain</source>
+        <translation type="vanished">Բլոկչեյն</translation>
+    </message>
+    <message>
         <source>Storage</source>
-        <translation>Պահեստավորում</translation>
+        <translation type="vanished">Պահեստավորում</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>
@@ -2063,7 +2119,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="102"/>
         <source>DISCONNECTED</source>
-        <translation>Կապը խզված է</translation>
+        <translation>Կապը կտրված է</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="107"/>
@@ -2078,7 +2134,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="117"/>
         <source>NOT SYNCHRONIZING</source>
-        <translation>ՉԸՆԴՀԱՆՈՒՑՎՈՒՄ</translation>
+        <translation>ՉԸՆԴՀԱՆՈՒՄ</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="121"/>
@@ -2093,7 +2149,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="481"/>
         <source>Temperature</source>
-        <translation>Չափում</translation>
+        <translation>Չափ</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="493"/>

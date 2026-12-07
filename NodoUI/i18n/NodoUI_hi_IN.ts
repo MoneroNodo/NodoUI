@@ -29,7 +29,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="105"/>
         <source>Flip Display</source>
-        <translation>फ़्लिप डिस्प्ले</translation>
+        <translation>पलटें प्रदर्शन</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="175"/>
@@ -39,7 +39,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="526"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="525"/>
         <source>News</source>
         <translation>समाचार</translation>
     </message>
@@ -106,8 +106,12 @@
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="380"/>
+        <source>24-Hour Time</source>
+        <translation>24-घंटे का समय</translation>
+    </message>
+    <message>
         <source>24h Time</source>
-        <translation>24 घंटे का समय</translation>
+        <translation type="vanished">24 घंटे का समय</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
@@ -120,7 +124,7 @@
         <translation>मुद्रा</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="547"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="546"/>
         <source>MANAGE</source>
         <translation>प्रबंधित करें</translation>
     </message>
@@ -202,32 +206,32 @@
 <context>
     <name>DeviceSSHScreen</name>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="119"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="118"/>
         <source>SSH</source>
         <translation>SSH</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="152"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="151"/>
         <source>Username</source>
         <translation>उपयोगकर्ता नाम</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="169"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="168"/>
         <source>CHANGE ADMIN PASSWORD</source>
         <translation>प्रशासक पासवर्ड बदलें</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="293"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="292"/>
         <source>Confirm with PIN to change the password</source>
         <translation>पासवर्ड बदलने के लिए पिन से पुष्टि करें</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="227"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="226"/>
         <source>New Password</source>
         <translation>नया पासवर्ड</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="266"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="265"/>
         <source>Re-enter New Password</source>
         <translation>नया पासवर्ड फिर से दर्ज करें</translation>
     </message>
@@ -235,99 +239,123 @@
 <context>
     <name>DeviceSystemScreen</name>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="47"/>
         <source>Change PIN and toggle device lock using PIN</source>
-        <translation>पिन बदलें और पिन का उपयोग करके डिवाइस लॉक टॉगल करें</translation>
+        <translation type="vanished">पिन बदलें और पिन का उपयोग करके डिवाइस लॉक टॉगल करें</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="73"/>
         <source>Change Admin Password and toggle SSH for remote access</source>
-        <translation>प्रशासक पासवर्ड बदलें और दूरस्थ पहुँच के लिए SSH चालू करें।</translation>
+        <translation type="vanished">प्रशासक पासवर्ड बदलें और दूरस्थ पहुँच के लिए SSH चालू करें।</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="158"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
         <translation>सुरक्षित शटडाउन</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="29"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="28"/>
         <source>PIN SETTINGS</source>
         <translation>पिन सेटिंग्स</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="55"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="46"/>
+        <source>Change PIN and toggle device lock PIN</source>
+        <translation>पिन बदलें और डिवाइस लॉक पिन टॉगल करें</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
         <source>ADMIN &amp; SSH</source>
         <translation>प्रशासन एवं एसएसएच</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="81"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="72"/>
+        <source>Change Admin Password and toggle SSH</source>
+        <translation>प्रशासक पासवर्ड बदलें और SSH चालू/बंद करें</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
         <translation>लॉग्स</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="98"/>
         <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
-        <translation>मोनेरो डेमन, नोडोयूआई, एलडब्ल्यूएस और कर्नेल के लॉग देखें</translation>
+        <translation type="vanished">मोनेरो डेमन, नोडोयूआई, एलडब्ल्यूएस और कर्नेल के लॉग देखें</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="106"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
+        <source>View Logs for Monero, NodoUI, LWS and Kernel</source>
+        <translation>मोनेरो, नोडोयूआई, एलडब्ल्यूएस और कर्नेल के लॉग देखें</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="105"/>
         <source>RESTART</source>
         <translation>पुनः आरंभ करें</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="128"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="127"/>
         <source>Safe Restart</source>
         <translation>सुरक्षित पुनरारंभ</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="136"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="135"/>
         <source>SHUTDOWN</source>
         <translation>बंद</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="166"/>
-        <location filename="../qml/DeviceSystemScreen.qml" line="231"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="165"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="230"/>
         <source>RECOVERY</source>
         <translation>रिकवरी</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="188"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="187"/>
         <source>Access recovery options</source>
         <translation>रिकवरी विकल्पों तक पहुँचें</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="256"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="255"/>
         <source>Attempt to recover filesystem</source>
         <translation>फ़ाइल सिस्टम को पुनर्प्राप्त करने का प्रयास करें</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="268"/>
-        <source>Attempts to fix filesystem errors without deleting data.</source>
-        <translation>डेटा को हटाए बिना फ़ाइल सिस्टम त्रुटियों को ठीक करने के प्रयास।</translation>
+        <location filename="../qml/DeviceSystemScreen.qml" line="267"/>
+        <source>Fix filesystem errors without deleting data.</source>
+        <translation>डेटा मिटाए बिना फ़ाइल सिस्टम त्रुटियों को ठीक करें।</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="294"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="305"/>
+        <source>Will delete all LWS data.</source>
+        <translation>सभी LWS डेटा हटा दिया जाएगा।</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="343"/>
+        <source>Reset all settings to Factory defaults.</source>
+        <translation>सभी सेटिंग्स को फ़ैक्टरी डिफ़ॉल्ट पर रीसेट करें।</translation>
+    </message>
+    <message>
+        <source>Attempts to fix filesystem errors without deleting data.</source>
+        <translation type="vanished">डेटा को हटाए बिना फ़ाइल सिस्टम त्रुटियों को ठीक करने के प्रयास।</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
         <translation>ब्लॉकचेन को हटाएँ और पुनः सिंक करें</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="306"/>
         <source>Also deletes all LWS data.</source>
-        <translation>सभी LWS डेटा भी हटा देता है।</translation>
+        <translation type="vanished">सभी LWS डेटा भी हटा देता है।</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="332"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
         <source>Factory Reset</source>
         <translation>फ़ैक्टरी रीसेट</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="344"/>
         <source>Reset all settings back to Factory defaults.</source>
-        <translation>सभी सेटिंग्स को फ़ैक्टरी डिफ़ॉल्ट पर रीसेट करें।</translation>
+        <translation type="vanished">सभी सेटिंग्स को फ़ैक्टरी डिफ़ॉल्ट पर रीसेट करें।</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="354"/>
-        <location filename="../qml/DeviceSystemScreen.qml" line="360"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="353"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="359"/>
         <source>START</source>
         <translation>शुरू करें</translation>
     </message>
@@ -335,47 +363,47 @@
 <context>
     <name>DeviceUpdatesScreen</name>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="57"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="281"/>
         <source>UPDATE ALL</source>
         <translation>सभी को अपडेट करें</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="81"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
         <source>Force Updates, if found, this button will stay greyed out during the update process.</source>
         <translation>बल अपडेट्स, यदि मिलें, तो यह बटन अपडेट प्रक्रिया के दौरान ग्रे रहेगा।</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="96"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="54"/>
         <source>AUTOMATIC UPDATES</source>
         <translation>स्वचालित अपडेट</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="70"/>
         <source>Nodo</source>
         <translation>नोडो</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
         <source>Monero Daemon</source>
         <translation>मोनेरो डेमन</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
         <source>Monero LWS</source>
         <translation>मोनेरो एलडब्ल्यूएस</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
         <source>MoneroPay</source>
         <translation>मोनेरोपे</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="280"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
         <source>Linux System</source>
         <translation>लिनक्स सिस्टम</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="263"/>
         <source>Updates will still run for Monero, LWS and MoneroPay.</source>
         <translation>अपडेट्स अभी भी मोनेरो, एलडब्ल्यूएस और मोनेरोपे के लिए चलेंगे।</translation>
     </message>
@@ -475,7 +503,7 @@
     <message>
         <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="55"/>
         <source>Height</source>
-        <translation>कद</translation>
+        <translation>लंबाई</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="68"/>
@@ -557,7 +585,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="92"/>
         <source>Waiting</source>
-        <translation>इंतजार</translation>
+        <translation>इंतज़ार</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="131"/>
@@ -638,7 +666,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="102"/>
         <source>Timestamp</source>
-        <translation>समय-मुद्रांक</translation>
+        <translation>समय-मुद्रण</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="122"/>
@@ -729,8 +757,12 @@
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="183"/>
-        <source>Reset</source>
+        <source>RESET</source>
         <translation>पुनः आरंभ करें</translation>
+    </message>
+    <message>
+        <source>Reset</source>
+        <translation type="vanished">पुनः आरंभ करें</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
@@ -754,14 +786,22 @@
         <translation>केबी/सेकंड</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
         <source>Outgoing Peers</source>
-        <translation>प्रस्थान करने वाले पीयर</translation>
+        <translation type="vanished">प्रस्थान करने वाले पीयर</translation>
+    </message>
+    <message>
+        <source>Incoming Peers</source>
+        <translation type="vanished">आने वाले पीयर</translation>
+    </message>
+    <message>
+        <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
+        <source>Seeds</source>
+        <translation>बीज</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="179"/>
-        <source>Incoming Peers</source>
-        <translation>आने वाले पीयर</translation>
+        <source>Peers</source>
+        <translation>सहकर्मी</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="210"/>
@@ -788,51 +828,51 @@
 <context>
     <name>NodeBanlistScreen</name>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="42"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="41"/>
         <source>NODE IP BANLIST</source>
         <translation>नोड आईपी बैनलिस्ट</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="72"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="71"/>
         <source>Boog900</source>
         <translation>बूग900</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="103"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="102"/>
         <source>gui.xmr.pm</source>
         <translation>ग्यूआई.एक्सएमआर.पीएम</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="134"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="133"/>
         <source>DNS Banlist</source>
         <translation>डीएनएस प्रतिबंध सूची</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="146"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="145"/>
         <source>APPLY</source>
         <translation>आवेदन करें</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="165"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="164"/>
         <source>CLEAR</source>
         <translation>स्पष्ट</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="185"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="184"/>
         <source>Monero Daemon will restart to apply changes.</source>
         <translation>Monero Daemon परिवर्तनों को लागू करने के लिए पुनः आरंभ होगा।</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="200"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="199"/>
         <source>The Monero Research Lab (MRL) has decided to recommend that all Monero node operators enable a ban list of suspected spy node IP addresses. The spy nodes can reduce the privacy of Monero users.
 
 Blocking the IP addresses by default is technically possible, but it would set a precedent of blocking IP addresses by a decision making process that is not decentralized. MRL has decided to ask node operators to block these IP addresses voluntarily instead of by default. We recommend enabling all banlists until a more permanent solution can be found.
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>मोनेरो रिसर्च लैब (MRL) ने यह सिफारिश करने का निर्णय लिया है कि सभी मोनेरो नोड ऑपरेटर संदिग्ध जासूसी नोड आईपी पतों की एक प्रतिबंध सूची सक्षम करें। जासूसी नोड्स मोनेरो उपयोगकर्ताओं की गोपनीयता को कम कर सकते हैं।
+        <translation>मोनेरो रिसर्च लैब (MRL) ने यह सिफारिश करने का निर्णय लिया है कि सभी मोनेरो नोड ऑपरेटर संदिग्ध जासूसी नोड आईपी पतों की एक प्रतिबंध सूची सक्षम करें। जासूसी नोड मोनेरो उपयोगकर्ताओं की गोपनीयता को कम कर सकते हैं।
 
-डिफ़ॉल्ट रूप से आईपी पतों को ब्लॉक करना तकनीकी रूप से संभव है, लेकिन यह एक ऐसी निर्णय लेने की प्रक्रिया द्वारा आईपी पतों को ब्लॉक करने की एक मिसाल कायम करेगा जो विकेंद्रीकृत नहीं है। MRL ने नोड ऑपरेटरों से डिफ़ॉल्ट रूप से ब्लॉक करने के बजाय स्वेच्छा से इन आईपी पतों को ब्लॉक करने के लिए कहने का फैसला किया है। जब तक कोई अधिक स्थायी समाधान नहीं मिल जाता, तब तक हम सभी बैनलिस्ट को सक्षम करने की अनुशंसा करते हैं।
+आईपी पतों को डिफ़ॉल्ट रूप से ब्लॉक करना तकनीकी रूप से संभव है, लेकिन यह एक ऐसी निर्णय लेने की प्रक्रिया द्वारा आईपी पतों को ब्लॉक करने की एक मिसाल कायम करेगा जो विकेंद्रीकृत नहीं है। MRL ने नोड ऑपरेटरों से इन आईपी पतों को डिफ़ॉल्ट रूप से ब्लॉक करने के बजाय स्वेच्छा से ब्लॉक करने के लिए कहने का फैसला किया है। जब तक कोई अधिक स्थायी समाधान नहीं मिल जाता, तब तक हम सभी बैनलिस्ट को सक्षम करने की अनुशंसा करते हैं।
 
 इस मुद्दे पर अधिक जानकारी और अक्सर पूछे जाने वाले प्रश्न (FAQs) मोनेरो के आधिकारिक रेपो पर पाए जा सकते हैं:
 https://github.com/monero-project/meta/issues/1124</translation>
@@ -869,7 +909,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <translation>I2P के माध्यम से लेनदेन प्रसारित और प्राप्त करें।</translation>
     </message>
     <message>
-        <location filename="../qml/NodeI2PScreen.qml" line="154"/>
+        <location filename="../qml/NodeI2PScreen.qml" line="155"/>
         <source>I2P b32 Address</source>
         <translation>I2P b32 पता</translation>
     </message>
@@ -915,9 +955,13 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <translation>निजी नोड</translation>
     </message>
     <message>
-        <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password to use this node.</source>
-        <translation>इस नोड का उपयोग करने के लिए वॉलेट्स को उपयोगकर्ता नाम और पासवर्ड दर्ज करना अनिवार्य करें।</translation>
+        <translation type="vanished">इस नोड का उपयोग करने के लिए वॉलेट्स को उपयोगकर्ता नाम और पासवर्ड दर्ज करना अनिवार्य करें।</translation>
+    </message>
+    <message>
+        <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
+        <source>Require wallets to enter a username and password.</source>
+        <translation>वॉलेट्स से उपयोगकर्ता नाम और पासवर्ड दर्ज करने की आवश्यकता होती है।</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="146"/>
@@ -954,11 +998,15 @@ https://github.com/monero-project/meta/issues/1124</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
-        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
-        <translation>टोर के माध्यम से ब्लॉकचेन सिंक, जिसमें अपडेट्स, प्राइस टिकर और समाचार शामिल हैं।</translation>
+        <source>Route all data including blockchain sync through Tor.</source>
+        <translation>ब्लॉकचेन सिंक सहित सभी डेटा को टोर के माध्यम से रूट करें।</translation>
     </message>
     <message>
-        <location filename="../qml/NodeTorScreen.qml" line="203"/>
+        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
+        <translation type="vanished">टोर के माध्यम से ब्लॉकचेन सिंक, जिसमें अपडेट्स, प्राइस टिकर और समाचार शामिल हैं।</translation>
+    </message>
+    <message>
+        <location filename="../qml/NodeTorScreen.qml" line="204"/>
         <source>Onion Address</source>
         <translation>प्याज का पता</translation>
     </message>
@@ -1488,7 +1536,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>कृपया अपना एडमिन पासवर्ड सेट करें। एडमिन पासवर्ड कम से कम 8 अक्षरों का होना चाहिए, जिसमें बड़े अक्षर, छोटे अक्षर, एक संख्या और एक विशेष अक्षर शामिल हो।
+        <translation>कृपया अपना एडमिन पासवर्ड सेट करें। एडमिन पासवर्ड कम से कम 8 अक्षरों का होना चाहिए, जिसमें बड़े और छोटे अक्षर, एक संख्या और एक विशेष अक्षर शामिल हो।
 
 एडमिन पासवर्ड का उपयोग SSH के माध्यम से दूरस्थ रूप से Nodo से कनेक्ट करने के लिए किया जाता है। इसे बाद में DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH पर बदला जा सकता है।</translation>
     </message>
@@ -1528,11 +1576,11 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>मोनेरो रिसर्च लैब (MRL) ने यह सिफारिश करने का निर्णय लिया है कि सभी मोनेरो नोड ऑपरेटर संदिग्ध जासूसी नोड IP पतों की एक प्रतिबंध सूची सक्षम करें। जासूसी नोड्स मोनेरो उपयोगकर्ताओं की गोपनीयता को कम कर सकते हैं।
+        <translation>मोनेरो रिसर्च लैब (MRL) ने यह सिफारिश करने का निर्णय लिया है कि सभी मोनेरो नोड ऑपरेटर संदिग्ध जासूसी नोड आईपी पतों की एक प्रतिबंध सूची सक्षम करें। जासूसी नोड्स मोनेरो उपयोगकर्ताओं की गोपनीयता को कम कर सकते हैं।
 
-डिफ़ॉल्ट रूप से आईपी पतों को ब्लॉक करना तकनीकी रूप से संभव है, लेकिन यह एक ऐसी निर्णय लेने की प्रक्रिया द्वारा आईपी पतों को ब्लॉक करने की एक मिसाल कायम करेगा जो विकेंद्रीकृत नहीं है। MRL ने नोड ऑपरेटरों से डिफ़ॉल्ट रूप से ब्लॉक करने के बजाय स्वेच्छा से इन आईपी पतों को ब्लॉक करने के लिए कहने का फैसला किया है। जब तक कोई अधिक स्थायी समाधान नहीं मिल जाता, तब तक हम सभी बैनलिस्ट को सक्षम करने की अनुशंसा करते हैं।
+आईपी पतों को डिफ़ॉल्ट रूप से ब्लॉक करना तकनीकी रूप से संभव है, लेकिन यह एक ऐसी निर्णय लेने की प्रक्रिया द्वारा आईपी पतों को ब्लॉक करने की एक मिसाल कायम करेगा जो विकेंद्रीकृत नहीं है। MRL ने नोड ऑपरेटरों से इन आईपी पतों को डिफ़ॉल्ट रूप से ब्लॉक करने के बजाय स्वेच्छा से ब्लॉक करने के लिए कहने का फैसला किया है। जब तक कोई अधिक स्थायी समाधान नहीं मिल जाता, तब तक हम सभी बैनलिस्ट को सक्षम करने की अनुशंसा करते हैं।
 
-इस मुद्दे पर अधिक जानकारी और अक्सर पूछे जाने वाले प्रश्न (FAQs) मोनेरो के आधिकारिक रेपो पर पाए जा सकते हैं:
+इस मुद्दे और अक्सर पूछे जाने वाले प्रश्नों (FAQs) के बारे में अधिक जानकारी मोनेरो के आधिकारिक रेपो पर मिल सकती है:
 https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
@@ -1571,7 +1619,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="112"/>
         <source>DEVICE</source>
-        <translation>यंत्र</translation>
+        <translation>उपकरण</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="126"/>
@@ -1579,7 +1627,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <translation>नोड</translation>
     </message>
     <message>
-        <location filename="../qml/NodoHomeScreen.qml" line="154"/>
+        <location filename="../qml/NodoHomeScreen.qml" line="153"/>
         <source>MONEROPAY</source>
         <translation>मोनेरोपे</translation>
     </message>
@@ -1589,7 +1637,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <translation>LWS</translation>
     </message>
     <message>
-        <location filename="../qml/NodoHomeScreen.qml" line="167"/>
+        <location filename="../qml/NodoHomeScreen.qml" line="166"/>
         <source>NEWS</source>
         <translation>समाचार</translation>
     </message>
@@ -1597,37 +1645,37 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
 <context>
     <name>NodoLockPinControlScreen</name>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="70"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="66"/>
         <source>Lock with PIN</source>
         <translation>पिन से लॉक करें</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="113"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="109"/>
         <source>Lock after</source>
         <translation>ताला लगाने के बाद</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="142"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="138"/>
         <source>minutes</source>
         <translation>मिनट</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="162"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="158"/>
         <source>CHANGE LOCK PIN</source>
         <translation>लॉक पिन बदलें</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="175"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="171"/>
         <source>New Lock PIN</source>
         <translation>नया लॉक पिन</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="216"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="212"/>
         <source>APPLY</source>
         <translation>आवेदन करें</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="198"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="194"/>
         <source>Re-enter New PIN</source>
         <translation>नया पिन फिर से दर्ज करें</translation>
     </message>
@@ -1697,7 +1745,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="62"/>
         <source>DISCONNECTING</source>
-        <translation>अनप्लग करना</translation>
+        <translation>अनसंयोजित</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="63"/>
@@ -1707,7 +1755,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="64"/>
         <source>Wi-Fi</source>
-        <translation>वाई-फ़ाई</translation>
+        <translation>वाई-फाई</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="65"/>
@@ -1870,7 +1918,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="92"/>
         <source>New blockchain storage found!</source>
-        <translation>नया ब्लॉकचेन स्टोरेज मिला!</translation>
+        <translation>नया ब्लॉकचेन भंडारण मिला!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="113"/>
@@ -1905,7 +1953,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="121"/>
         <source>Something is wrong!</source>
-        <translation>कुछ गड़बड़ है!</translation>
+        <translation>कुछ तो गड़बड़ है!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="124"/>
@@ -1993,7 +2041,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="246"/>
         <source>Height</source>
-        <translation>कद</translation>
+        <translation>लंबाई</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="270"/>
@@ -2018,7 +2066,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="375"/>
         <source>Daemon</source>
-        <translation>डेमन</translation>
+        <translation>दैमोन</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="387"/>
@@ -2042,13 +2090,21 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="505"/>
-        <source>Blockchain</source>
-        <translation>ब्लॉकचेन</translation>
+        <source>SSD</source>
+        <translation>SSD</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="517"/>
+        <source>eMMC</source>
+        <translation>ईएमएमसी</translation>
+    </message>
+    <message>
+        <source>Blockchain</source>
+        <translation type="vanished">ब्लॉकचेन</translation>
+    </message>
+    <message>
         <source>Storage</source>
-        <translation>भंडारण</translation>
+        <translation type="vanished">भंडारण</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>
@@ -2190,7 +2246,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="20"/>
         <source>(UTC +08:45) Australian Central Western Standard Time (ACWST)</source>
-        <translation>(UTC +08:45) ऑस्ट्रेलियाई सेंट्रल वेस्टर्न स्टैंडर्ड टाइम (ACWST)</translation>
+        <translation>(UTC +08:45) ऑस्ट्रेलियाई मध्य पश्चिमी मानक समय (ACWST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="21"/>
@@ -2210,7 +2266,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="24"/>
         <source>(UTC +10:30) Lord Howe Standard Time (LHST)</source>
-        <translation>(UTC +10:30) लॉर्ड हॉव मानक समय (LHST)</translation>
+        <translation>(UTC +10:30) लॉर्ड हाउ मानक समय (LHST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="25"/>
@@ -2280,7 +2336,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="38"/>
         <source>(UTC -06:00) Central Standard Time (CST)</source>
-        <translation>(UTC -06:00) सेंट्रल स्टैंडर्ड टाइम (CST)</translation>
+        <translation>(UTC -06:00) केंद्रीय मानक समय (CST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="39"/>
@@ -2300,7 +2356,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="42"/>
         <source>(UTC -10:00) Hawaii-Aleutian Standard Time (HAST)</source>
-        <translation>(UTC -10:00) हवाई-एलीयूटियन मानक समय (HAST)</translation>
+        <translation>(UTC -10:00) हवाई-एलीउशियन मानक समय (HAST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="43"/>

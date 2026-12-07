@@ -39,7 +39,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="526"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="525"/>
         <source>News</source>
         <translation>ข่าว</translation>
     </message>
@@ -106,8 +106,12 @@
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="380"/>
+        <source>24-Hour Time</source>
+        <translation>ระบบเวลา 24 ชั่วโมง</translation>
+    </message>
+    <message>
         <source>24h Time</source>
-        <translation>เวลา 24 ชั่วโมง</translation>
+        <translation type="vanished">เวลา 24 ชั่วโมง</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
@@ -120,7 +124,7 @@
         <translation>สกุลเงิน</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="547"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="546"/>
         <source>MANAGE</source>
         <translation>จัดการ</translation>
     </message>
@@ -188,7 +192,7 @@
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="68"/>
         <source>DISPLAY</source>
-        <translation>หน้าจอ</translation>
+        <translation>แสดง</translation>
     </message>
 </context>
 <context>
@@ -202,32 +206,32 @@
 <context>
     <name>DeviceSSHScreen</name>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="119"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="118"/>
         <source>SSH</source>
         <translation>SSH</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="152"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="151"/>
         <source>Username</source>
         <translation>ชื่อผู้ใช้</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="169"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="168"/>
         <source>CHANGE ADMIN PASSWORD</source>
         <translation>เปลี่ยนรหัสผ่านผู้ดูแลระบบ</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="293"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="292"/>
         <source>Confirm with PIN to change the password</source>
         <translation>ยืนยันด้วย PIN เพื่อเปลี่ยนรหัสผ่าน</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="227"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="226"/>
         <source>New Password</source>
         <translation>รหัสผ่านใหม่</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSSHScreen.qml" line="266"/>
+        <location filename="../qml/DeviceSSHScreen.qml" line="265"/>
         <source>Re-enter New Password</source>
         <translation>ป้อนรหัสผ่านใหม่อีกครั้ง</translation>
     </message>
@@ -235,99 +239,123 @@
 <context>
     <name>DeviceSystemScreen</name>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="47"/>
         <source>Change PIN and toggle device lock using PIN</source>
-        <translation>เปลี่ยนรหัส PIN และเปิด/ปิดการล็อกอุปกรณ์ด้วยรหัส PIN</translation>
+        <translation type="vanished">เปลี่ยนรหัส PIN และเปิด/ปิดการล็อกอุปกรณ์ด้วยรหัส PIN</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="73"/>
         <source>Change Admin Password and toggle SSH for remote access</source>
-        <translation>เปลี่ยนรหัสผ่านผู้ดูแลระบบ และเปิด/ปิด SSH เพื่อเข้าถึงจากระยะไกล</translation>
+        <translation type="vanished">เปลี่ยนรหัสผ่านผู้ดูแลระบบ และเปิด/ปิด SSH เพื่อเข้าถึงจากระยะไกล</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="158"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
         <translation>ปิดระบบอย่างปลอดภัย</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="29"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="28"/>
         <source>PIN SETTINGS</source>
         <translation>การตั้งค่า PIN</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="55"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="46"/>
+        <source>Change PIN and toggle device lock PIN</source>
+        <translation>เปลี่ยนรหัส PIN และเปิด/ปิดการล็อกอุปกรณ์ด้วยรหัส PIN</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
         <source>ADMIN &amp; SSH</source>
         <translation>ADMIN &amp; SSH</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="81"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="72"/>
+        <source>Change Admin Password and toggle SSH</source>
+        <translation>เปลี่ยนรหัสผ่านผู้ดูแลระบบ และเปิด/ปิด SSH</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
         <translation>บันทึก</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="98"/>
         <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
-        <translation>ดูบันทึกของ Monero Daemon, NodoUI, LWS และ Kernel</translation>
+        <translation type="vanished">ดูบันทึกของ Monero Daemon, NodoUI, LWS และ Kernel</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="106"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
+        <source>View Logs for Monero, NodoUI, LWS and Kernel</source>
+        <translation>ดูบันทึกของ Monero, NodoUI, LWS และ Kernel</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="105"/>
         <source>RESTART</source>
         <translation>เริ่มต้นใหม่</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="128"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="127"/>
         <source>Safe Restart</source>
         <translation>การเริ่มต้นใหม่อย่างปลอดภัย</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="136"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="135"/>
         <source>SHUTDOWN</source>
         <translation>ปิดระบบ</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="166"/>
-        <location filename="../qml/DeviceSystemScreen.qml" line="231"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="165"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="230"/>
         <source>RECOVERY</source>
         <translation>การฟื้นตัว</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="188"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="187"/>
         <source>Access recovery options</source>
         <translation>เข้าถึงตัวเลือกการกู้คืน</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="256"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="255"/>
         <source>Attempt to recover filesystem</source>
         <translation>พยายามกู้คืนระบบไฟล์</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="268"/>
-        <source>Attempts to fix filesystem errors without deleting data.</source>
-        <translation>พยายามแก้ไขข้อผิดพลาดของระบบไฟล์โดยไม่ลบข้อมูล</translation>
+        <location filename="../qml/DeviceSystemScreen.qml" line="267"/>
+        <source>Fix filesystem errors without deleting data.</source>
+        <translation>แก้ไขข้อผิดพลาดของระบบไฟล์โดยไม่ลบข้อมูล</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="294"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="305"/>
+        <source>Will delete all LWS data.</source>
+        <translation>จะลบข้อมูล LWS ทั้งหมด</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="343"/>
+        <source>Reset all settings to Factory defaults.</source>
+        <translation>ตั้งค่าระบบกลับสู่ค่าเริ่มต้นจากโรงงาน</translation>
+    </message>
+    <message>
+        <source>Attempts to fix filesystem errors without deleting data.</source>
+        <translation type="vanished">พยายามแก้ไขข้อผิดพลาดของระบบไฟล์โดยไม่ลบข้อมูล</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
         <translation>ลบและซิงค์ใหม่บล็อกเชน</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="306"/>
         <source>Also deletes all LWS data.</source>
-        <translation>นอกจากนี้ยังลบข้อมูล LWS ทั้งหมดด้วย</translation>
+        <translation type="vanished">นอกจากนี้ยังลบข้อมูล LWS ทั้งหมดด้วย</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="332"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
         <source>Factory Reset</source>
         <translation>ตั้งค่ากลับสู่ค่าเริ่มต้นจากโรงงาน</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="344"/>
         <source>Reset all settings back to Factory defaults.</source>
-        <translation>ตั้งค่าทั้งหมดกลับเป็นค่าเริ่มต้นจากโรงงาน</translation>
+        <translation type="vanished">ตั้งค่าทั้งหมดกลับเป็นค่าเริ่มต้นจากโรงงาน</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceSystemScreen.qml" line="354"/>
-        <location filename="../qml/DeviceSystemScreen.qml" line="360"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="353"/>
+        <location filename="../qml/DeviceSystemScreen.qml" line="359"/>
         <source>START</source>
         <translation>เริ่ม</translation>
     </message>
@@ -335,47 +363,47 @@
 <context>
     <name>DeviceUpdatesScreen</name>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="57"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="281"/>
         <source>UPDATE ALL</source>
         <translation>อัปเดตทั้งหมด</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="81"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
         <source>Force Updates, if found, this button will stay greyed out during the update process.</source>
         <translation>บังคับอัปเดต — หากพบการอัปเดต ปุ่มนี้จะยังคงเป็นสีเทาตลอดกระบวนการอัปเดต</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="96"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="54"/>
         <source>AUTOMATIC UPDATES</source>
         <translation>การอัปเดตอัตโนมัติ</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="70"/>
         <source>Nodo</source>
         <translation>Nodo</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
         <source>Monero Daemon</source>
         <translation>Monero Daemon</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
         <source>Monero LWS</source>
         <translation>Monero LWS</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
         <source>MoneroPay</source>
         <translation>MoneroPay</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="280"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
         <source>Linux System</source>
         <translation>ระบบ Linux</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
+        <location filename="../qml/DeviceUpdatesScreen.qml" line="263"/>
         <source>Updates will still run for Monero, LWS and MoneroPay.</source>
         <translation>การอัปเดตจะยังคงดำเนินการต่อไปสำหรับ Monero, LWS และ MoneroPay</translation>
     </message>
@@ -403,7 +431,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="102"/>
         <source>DEACTIVATE</source>
-        <translation>ปิดการใช้งาน</translation>
+        <translation>ปิดใช้งาน</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="66"/>
@@ -416,7 +444,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="78"/>
         <source>LIGHT WALLET SERVER ADDRESS</source>
-        <translation>ที่อยู่เซิร์ฟเวอร์ของ Light Wallet</translation>
+        <translation>ที่อยู่เซิร์ฟเวอร์ Light Wallet</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="97"/>
@@ -443,7 +471,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="180"/>
         <source>On your Light Wallet, enter a URL as Server Address. If your Light Wallet does not support wallet creation requests, manually add it below.</source>
-        <translation>ใน Light Wallet ของคุณ ให้ป้อน URL เป็นที่อยู่เซิร์ฟเวอร์ หาก Light Wallet ของคุณไม่รองรับคำขอสร้างกระเป๋าเงิน ให้เพิ่มข้อมูลดังกล่าวด้วยตนเองด้านล่างนี้</translation>
+        <translation>ใน Light Wallet ของคุณ ให้ป้อน URL เป็นที่อยู่เซิร์ฟเวอร์ หาก Light Wallet ของคุณไม่รองรับคำขอสร้างกระเป๋าเงิน ให้เพิ่มเข้าไปด้วยตนเองด้านล่างนี้</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="194"/>
@@ -454,12 +482,12 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="224"/>
         <source>Private View Key</source>
-        <translation>กุญแจเข้าชมส่วนตัว</translation>
+        <translation>กุญแจสำหรับชมส่วนตัว</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="265"/>
         <source>Adding wallets is not possible while the Monero Daemon is not synchronized.</source>
-        <translation>ไม่สามารถเพิ่มกระเป๋าเงินได้จนกว่า Monero Daemon จะซิงโครไนซ์เสร็จสิ้น</translation>
+        <translation>ไม่สามารถเพิ่มกระเป๋าเงินได้ในขณะที่ Monero Daemon ยังไม่ได้รับการซิงโครไนซ์</translation>
     </message>
 </context>
 <context>
@@ -729,8 +757,12 @@
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="183"/>
+        <source>RESET</source>
+        <translation>รีเซ็ต</translation>
+    </message>
+    <message>
         <source>Reset</source>
-        <translation>ตั้งใหม่</translation>
+        <translation type="vanished">ตั้งใหม่</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
@@ -754,14 +786,22 @@
         <translation>kB/s</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
         <source>Outgoing Peers</source>
-        <translation>เพื่อนที่กำลังจะจากไป</translation>
+        <translation type="vanished">เพื่อนที่กำลังจะจากไป</translation>
+    </message>
+    <message>
+        <source>Incoming Peers</source>
+        <translation type="vanished">เพื่อนร่วมชั้นใหม่</translation>
+    </message>
+    <message>
+        <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
+        <source>Seeds</source>
+        <translation>เมล็ด</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="179"/>
-        <source>Incoming Peers</source>
-        <translation>เพื่อนร่วมชั้นใหม่</translation>
+        <source>Peers</source>
+        <translation>เพื่อนร่วมรุ่น</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="210"/>
@@ -788,42 +828,42 @@
 <context>
     <name>NodeBanlistScreen</name>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="42"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="41"/>
         <source>NODE IP BANLIST</source>
-        <translation>รายชื่อ IP ที่ถูกบล็อกใน NODE</translation>
+        <translation>รายชื่อ IP ที่ถูกบล็อกของ NODE</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="72"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="71"/>
         <source>Boog900</source>
         <translation>Boog900</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="103"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="102"/>
         <source>gui.xmr.pm</source>
         <translation>gui.xmr.pm</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="134"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="133"/>
         <source>DNS Banlist</source>
         <translation>รายชื่อโดเมนที่ถูกบล็อกใน DNS</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="146"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="145"/>
         <source>APPLY</source>
         <translation>สมัคร</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="165"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="164"/>
         <source>CLEAR</source>
         <translation>ล้าง</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="185"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="184"/>
         <source>Monero Daemon will restart to apply changes.</source>
         <translation>Monero Daemon จะเริ่มต้นใหม่เพื่อนำการเปลี่ยนแปลงไปใช้</translation>
     </message>
     <message>
-        <location filename="../qml/NodeBanlistScreen.qml" line="200"/>
+        <location filename="../qml/NodeBanlistScreen.qml" line="199"/>
         <source>The Monero Research Lab (MRL) has decided to recommend that all Monero node operators enable a ban list of suspected spy node IP addresses. The spy nodes can reduce the privacy of Monero users.
 
 Blocking the IP addresses by default is technically possible, but it would set a precedent of blocking IP addresses by a decision making process that is not decentralized. MRL has decided to ask node operators to block these IP addresses voluntarily instead of by default. We recommend enabling all banlists until a more permanent solution can be found.
@@ -832,7 +872,7 @@ More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
         <translation>Monero Research Lab (MRL) ได้ตัดสินใจแนะนำให้ผู้ดำเนินการโหนด Monero ทุกคนเปิดใช้งานรายชื่อ IP ของโหนดที่สงสัยว่าเป็นโหนดสอดแนม โหนดสอดแนมเหล่านี้อาจทำให้ความเป็นส่วนตัวของผู้ใช้ Monero ลดลง
 
-การบล็อกที่อยู่ IP ตามค่าเริ่มต้นนั้นเป็นไปได้ทางเทคนิค แต่จะสร้างแบบอย่างในการบล็อกที่อยู่ IP ผ่านกระบวนการตัดสินใจที่ไม่กระจายอำนาจ MRL จึงตัดสินใจขอให้ผู้ดำเนินการโหนดบล็อกที่อยู่ IP เหล่านี้โดยสมัครใจแทนที่จะทำตามค่าเริ่มต้น เราแนะนำให้เปิดใช้งานรายชื่อห้ามทั้งหมดจนกว่าจะพบวิธีแก้ปัญหาที่ถาวรกว่า
+การบล็อกที่อยู่ IP ตามค่าเริ่มต้นนั้นเป็นไปได้ทางเทคนิค แต่จะสร้างแบบอย่างในการบล็อกที่อยู่ IP ผ่านกระบวนการตัดสินใจที่ไม่กระจายอำนาจ MRL จึงตัดสินใจขอให้ผู้ดำเนินการโหนดบล็อกที่อยู่ IP เหล่านี้โดยสมัครใจ แทนที่จะทำตามค่าเริ่มต้น เราแนะนำให้เปิดใช้งานรายชื่อห้ามทั้งหมดจนกว่าจะพบวิธีแก้ปัญหาที่ถาวรกว่า
 
 ข้อมูลเพิ่มเติมเกี่ยวกับปัญหานี้และคำถามที่พบบ่อย (FAQ) สามารถหาได้ใน Repo อย่างเป็นทางการของ Monero:
 https://github.com/monero-project/meta/issues/1124</translation>
@@ -866,10 +906,10 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeI2PScreen.qml" line="140"/>
         <source>Broadcast and receive transactions through I2P.</source>
-        <translation>ส่งและรับธุรกรรมผ่าน I2P</translation>
+        <translation>ส่งและรับธุรกรรมผ่าน I2P.</translation>
     </message>
     <message>
-        <location filename="../qml/NodeI2PScreen.qml" line="154"/>
+        <location filename="../qml/NodeI2PScreen.qml" line="155"/>
         <source>I2P b32 Address</source>
         <translation>ที่อยู่ I2P b32</translation>
     </message>
@@ -915,9 +955,13 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <translation>โหนดส่วนตัว</translation>
     </message>
     <message>
-        <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password to use this node.</source>
-        <translation>กำหนดให้ผู้ใช้ต้องป้อนชื่อผู้ใช้และรหัสผ่านเพื่อใช้โหนดนี้</translation>
+        <translation type="vanished">กำหนดให้ผู้ใช้ต้องป้อนชื่อผู้ใช้และรหัสผ่านเพื่อใช้โหนดนี้</translation>
+    </message>
+    <message>
+        <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
+        <source>Require wallets to enter a username and password.</source>
+        <translation>กำหนดให้ผู้ใช้ต้องใส่ชื่อผู้ใช้และรหัสผ่านเมื่อเข้าสู่ระบบ</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="146"/>
@@ -945,7 +989,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="139"/>
         <source>Broadcast and receive transactions through Tor.</source>
-        <translation>ส่งและรับธุรกรรมผ่าน Tor.</translation>
+        <translation>ส่งและรับธุรกรรมผ่าน Tor</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="156"/>
@@ -954,11 +998,15 @@ https://github.com/monero-project/meta/issues/1124</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
-        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
-        <translation>การซิงค์ข้อมูลบล็อกเชนผ่าน Tor ซึ่งรวมถึงการอัปเดต ราคาแบบเรียลไทม์ และข่าวสาร</translation>
+        <source>Route all data including blockchain sync through Tor.</source>
+        <translation>ส่งข้อมูลทั้งหมด รวมถึงการซิงค์บล็อกเชน ผ่าน Tor</translation>
     </message>
     <message>
-        <location filename="../qml/NodeTorScreen.qml" line="203"/>
+        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
+        <translation type="vanished">การซิงค์ข้อมูลบล็อกเชนผ่าน Tor ซึ่งรวมถึงการอัปเดต ราคาแบบเรียลไทม์ และข่าวสาร</translation>
+    </message>
+    <message>
+        <location filename="../qml/NodeTorScreen.qml" line="204"/>
         <source>Onion Address</source>
         <translation>ที่อยู่ Onion</translation>
     </message>
@@ -1238,7 +1286,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="62"/>
         <source>Bitcoin Cash</source>
-        <translation>บิตคอยน์ แคช</translation>
+        <translation>Bitcoin Cash</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="63"/>
@@ -1328,7 +1376,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="80"/>
         <source>Israeli New Shekel</source>
-        <translation>เชเกลใหม่ของอิสราเอล</translation>
+        <translation>เชเคลใหม่ของอิสราเอล</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="81"/>
@@ -1468,7 +1516,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="108"/>
         <source>Gold Ounce</source>
-        <translation>ออนซ์ทองคำ</translation>
+        <translation>ออนซ์ทอง</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="109"/>
@@ -1488,9 +1536,9 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>โปรดตั้งรหัสผ่านผู้ดูแลระบบ รหัสผ่านผู้ดูแลระบบต้องมีอย่างน้อย 8 ตัวอักษร โดยต้องประกอบด้วยตัวอักษรใหญ่และตัวอักษรเล็ก ตัวเลข และตัวอักษรพิเศษ
+        <translation>โปรดตั้งรหัสผ่านผู้ดูแลระบบ รหัสผ่านผู้ดูแลระบบต้องมีความยาวอย่างน้อย 8 ตัวอักษร และต้องประกอบด้วยตัวอักษรใหญ่และตัวอักษรเล็ก ตัวเลข และตัวอักษรพิเศษ
 
-รหัสผ่านผู้ดูแลระบบใช้เพื่อเชื่อมต่อกับ Nodo จากระยะไกลผ่าน SSH สามารถเปลี่ยนได้ในภายหลังที่ DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</translation>
+รหัสผ่านผู้ดูแลระบบใช้เพื่อเชื่อมต่อกับ Nodo จากระยะไกลผ่าน SSH สามารถเปลี่ยนรหัสผ่านได้ในภายหลังที่ DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
@@ -1530,9 +1578,9 @@ More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
         <translation>Monero Research Lab (MRL) ได้ตัดสินใจแนะนำให้ผู้ดำเนินการโหนด Monero ทั้งหมดเปิดใช้งานรายชื่อ IP ของโหนดที่สงสัยว่าเป็นโหนดสอดแนม โหนดสอดแนมเหล่านี้อาจทำให้ความเป็นส่วนตัวของผู้ใช้ Monero ลดลง
 
-การบล็อกที่อยู่ IP ตามค่าเริ่มต้นนั้นเป็นไปได้ทางเทคนิค แต่จะสร้างแบบอย่างในการบล็อกที่อยู่ IP ผ่านกระบวนการตัดสินใจที่ไม่กระจายอำนาจ MRL จึงตัดสินใจขอให้ผู้ดำเนินการโหนดบล็อกที่อยู่ IP เหล่านี้โดยสมัครใจแทนที่จะทำตามค่าเริ่มต้น เราแนะนำให้เปิดใช้งานรายชื่อห้ามทั้งหมดจนกว่าจะพบวิธีแก้ปัญหาที่ถาวรกว่า
+การบล็อกที่อยู่ IP ตามค่าเริ่มต้นนั้นเป็นไปได้ทางเทคนิค แต่จะสร้างแบบอย่างในการบล็อกที่อยู่ IP ผ่านกระบวนการตัดสินใจที่ไม่กระจายอำนาจ MRL จึงตัดสินใจขอให้ผู้ดำเนินการโหนดบล็อกที่อยู่ IP เหล่านี้โดยสมัครใจ แทนที่จะทำตามค่าเริ่มต้น เราแนะนำให้เปิดใช้งานรายชื่อห้ามทั้งหมด จนกว่าจะพบวิธีแก้ปัญหาที่ถาวรกว่า
 
-ข้อมูลเพิ่มเติมเกี่ยวกับเรื่องนี้และคำถามที่พบบ่อย (FAQ) สามารถหาได้บน Repo อย่างเป็นทางการของ Monero:
+ข้อมูลเพิ่มเติมเกี่ยวกับปัญหานี้และคำถามที่พบบ่อย (FAQ) สามารถหาได้ใน Repo อย่างเป็นทางการของ Monero:
 https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
@@ -1545,7 +1593,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <translation>โปรดตั้งรหัส PIN ล็อก 6 หลัก รหัส PIN ล็อกนี้ใช้เพื่อปลดล็อกอุปกรณ์
 
-สามารถเปลี่ยนรหัสได้ในภายหลังที่ DEVICE &gt; SYSTEM &gt; PIN SETTINGS</translation>
+สามารถเปลี่ยนรหัสได้ในภายหลังที่ DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
@@ -1579,7 +1627,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <translation>NODE</translation>
     </message>
     <message>
-        <location filename="../qml/NodoHomeScreen.qml" line="154"/>
+        <location filename="../qml/NodoHomeScreen.qml" line="153"/>
         <source>MONEROPAY</source>
         <translation>MONEROPAY</translation>
     </message>
@@ -1589,7 +1637,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <translation>LWS</translation>
     </message>
     <message>
-        <location filename="../qml/NodoHomeScreen.qml" line="167"/>
+        <location filename="../qml/NodoHomeScreen.qml" line="166"/>
         <source>NEWS</source>
         <translation>ข่าว</translation>
     </message>
@@ -1597,37 +1645,37 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
 <context>
     <name>NodoLockPinControlScreen</name>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="70"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="66"/>
         <source>Lock with PIN</source>
-        <translation>ล็อกด้วยรหัส PIN</translation>
+        <translation>ล็อคด้วยรหัส PIN</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="113"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="109"/>
         <source>Lock after</source>
         <translation>ล็อคหลังจาก</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="142"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="138"/>
         <source>minutes</source>
         <translation>นาที</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="162"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="158"/>
         <source>CHANGE LOCK PIN</source>
         <translation>เปลี่ยนรหัสล็อก</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="175"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="171"/>
         <source>New Lock PIN</source>
         <translation>รหัส PIN ใหม่</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="216"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="212"/>
         <source>APPLY</source>
         <translation>สมัคร</translation>
     </message>
     <message>
-        <location filename="../qml/NodoLockPinControlScreen.qml" line="198"/>
+        <location filename="../qml/NodoLockPinControlScreen.qml" line="194"/>
         <source>Re-enter New PIN</source>
         <translation>ป้อนรหัส PIN ใหม่อีกครั้ง</translation>
     </message>
@@ -1666,7 +1714,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/NodoMessages.qml" line="54"/>
         <location filename="../qml/NodoMessages.qml" line="59"/>
         <source>CONNECT</source>
-        <translation>CONNECT</translation>
+        <translation>เชื่อมต่อ</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="55"/>
@@ -1733,7 +1781,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="69"/>
         <source>Subnet Mask</source>
-        <translation>หน้ากากซับเน็ต</translation>
+        <translation>มาสก์ซับเน็ต</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="70"/>
@@ -1799,7 +1847,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="85"/>
         <source>New PIN is set</source>
-        <translation>รหัส PIN ใหม่ได้ถูกตั้งแล้ว</translation>
+        <translation>ได้ตั้งรหัส PIN ใหม่แล้ว</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="86"/>
@@ -1895,7 +1943,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="117"/>
         <source>Connection to Nodonm service failed!</source>
-        <translation>การเชื่อมต่อกับบริการ Nodonm ไม่สำเร็จ!</translation>
+        <translation>ไม่สามารถเชื่อมต่อกับบริการ Nodonm ได้!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="118"/>
@@ -2042,13 +2090,21 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="505"/>
-        <source>Blockchain</source>
-        <translation>บล็อกเชน</translation>
+        <source>SSD</source>
+        <translation>SSD</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="517"/>
+        <source>eMMC</source>
+        <translation>eMMC</translation>
+    </message>
+    <message>
+        <source>Blockchain</source>
+        <translation type="vanished">บล็อกเชน</translation>
+    </message>
+    <message>
         <source>Storage</source>
-        <translation>พื้นที่จัดเก็บ</translation>
+        <translation type="vanished">พื้นที่จัดเก็บ</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>
@@ -2200,17 +2256,17 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="22"/>
         <source>(UTC +09:30) Australian Central Standard Time (ACST)</source>
-        <translation>(UTC +09:30) เวลาตามมาตรฐานกลางของออสเตรเลีย (ACST)</translation>
+        <translation>(UTC +09:30) เวลาเขตกลางของออสเตรเลีย (ACST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="23"/>
         <source>(UTC +10:00) Australian Eastern Standard Time (AEST)</source>
-        <translation>(UTC +10:00) เวลาตามมาตรฐานทางตะวันออกของออสเตรเลีย (AEST)</translation>
+        <translation>(UTC +10:00) เวลา標準ของออสเตรเลียตะวันออก (AEST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="24"/>
         <source>(UTC +10:30) Lord Howe Standard Time (LHST)</source>
-        <translation>(UTC +10:30) เวลา標準ของเกาะลอร์ดฮาว (LHST)</translation>
+        <translation>(UTC +10:30) เวลาตามมาตรฐานเกาะลอร์ดฮาว (LHST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="25"/>
@@ -2230,7 +2286,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="28"/>
         <source>(UTC +12:45) Chatham Standard Time (CHAST)</source>
-        <translation>(UTC +12:45) เวลาตามมาตรฐานชาทัม (CHAST)</translation>
+        <translation>(UTC +12:45) เวลาตามมาตรฐานเมืองชาทัม (CHAST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="29"/>
@@ -2250,7 +2306,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="32"/>
         <source>(UTC -02:00) Fernando de Noronha Time (FNT)</source>
-        <translation>(UTC -02:00) เวลาเฟร์นันโด เด นอโรญา (FNT)</translation>
+        <translation>(UTC -02:00) เวลาเฟร์นันโด เด นอโรญ่า (FNT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="33"/>
@@ -2260,7 +2316,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="34"/>
         <source>(UTC -03:30) Newfoundland Standard Time (NST)</source>
-        <translation>(UTC -03:30) เวลาตามมาตรฐานนิวฟันด์แลนด์ (NST)</translation>
+        <translation>(UTC -03:30) เวลาท้องถิ่นนิวฟันด์แลนด์ (NST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="35"/>
@@ -2275,7 +2331,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="37"/>
         <source>(UTC -05:00) Eastern Standard Time (EST)</source>
-        <translation>(UTC -05:00) เวลา標準ของภาคตะวันออก (EST)</translation>
+        <translation>(UTC -05:00) เวลาเขตตะวันออก (EST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="38"/>
@@ -2329,7 +2385,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>ระบบจะปิดใน 5 วินาที
+        <translation>ระบบจะปิดตัวใน 5 วินาที
 ปล่อยมือเพื่อยกเลิก</translation>
     </message>
 </context>
