@@ -34,7 +34,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="175"/>
         <source>Sync Dot</source>
-        <translation>싱크 도트</translation>
+        <translation>Sync Dot</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -74,7 +74,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Display Off</source>
-        <translation>화면 꺼짐</translation>
+        <translation>디스플레이 끄기</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -126,7 +126,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="546"/>
         <source>MANAGE</source>
-        <translation>관리</translation>
+        <translation>MANAGE</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="357"/>
@@ -149,7 +149,7 @@
     <message>
         <location filename="../qml/DeviceLogsScreen.qml" line="28"/>
         <source>MONERO</source>
-        <translation>모네로</translation>
+        <translation>MONERO</translation>
     </message>
     <message>
         <location filename="../qml/DeviceLogsScreen.qml" line="40"/>
@@ -172,7 +172,7 @@
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="29"/>
         <source>WI-FI</source>
-        <translation>와이파이</translation>
+        <translation>Wi-Fi</translation>
     </message>
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="39"/>
@@ -182,7 +182,7 @@
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="49"/>
         <source>SYSTEM</source>
-        <translation>시스템</translation>
+        <translation>SYSTEM</translation>
     </message>
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="58"/>
@@ -213,7 +213,7 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="151"/>
         <source>Username</source>
-        <translation>사용자 이름</translation>
+        <translation>Username</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="168"/>
@@ -264,7 +264,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
         <source>ADMIN &amp; SSH</source>
-        <translation>관리자 및 SSH</translation>
+        <translation>ADMIN &amp; SSH</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="72"/>
@@ -274,7 +274,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
-        <translation>로그</translation>
+        <translation>LOGS</translation>
     </message>
     <message>
         <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
@@ -288,17 +288,17 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="105"/>
         <source>RESTART</source>
-        <translation>다시 시작</translation>
+        <translation>RESTART</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="127"/>
         <source>Safe Restart</source>
-        <translation>안전한 재개</translation>
+        <translation>안전한 재시작</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="135"/>
         <source>SHUTDOWN</source>
-        <translation>시스템 종료</translation>
+        <translation>SHUTDOWN</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="165"/>
@@ -375,7 +375,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="54"/>
         <source>AUTOMATIC UPDATES</source>
-        <translation>자동 업데이트</translation>
+        <translation>AUTOMATIC UPDATES</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="70"/>
@@ -385,7 +385,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
         <source>Monero Daemon</source>
-        <translation>모네로 데몬</translation>
+        <translation>Monero Daemon</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
@@ -395,12 +395,12 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
         <source>MoneroPay</source>
-        <translation>모네로페이</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
         <source>Linux System</source>
-        <translation>리눅스 시스템</translation>
+        <translation>Linux 시스템</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="263"/>
@@ -426,7 +426,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="76"/>
         <source>RESCAN</source>
-        <translation>재스캔</translation>
+        <translation>RESCAN</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="102"/>
@@ -471,7 +471,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="180"/>
         <source>On your Light Wallet, enter a URL as Server Address. If your Light Wallet does not support wallet creation requests, manually add it below.</source>
-        <translation>라이트 지갑에서 ‘서버 주소’에 URL을 입력하세요. 사용 중인 라이트 지갑이 지갑 생성 요청을 지원하지 않는 경우, 아래에 수동으로 추가해 주세요.</translation>
+        <translation>Light Wallet에서 ‘서버 주소’에 URL을 입력하세요. Light Wallet이 지갑 생성 요청을 지원하지 않는 경우, 아래에 수동으로 추가해 주세요.</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="194"/>
@@ -487,7 +487,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="265"/>
         <source>Adding wallets is not possible while the Monero Daemon is not synchronized.</source>
-        <translation>모네로 데몬이 동기화되지 않은 상태에서는 지갑을 추가할 수 없습니다.</translation>
+        <translation>Monero Daemon이 동기화되지 않은 상태에서는 지갑을 추가할 수 없습니다.</translation>
     </message>
 </context>
 <context>
@@ -513,7 +513,7 @@
     <message>
         <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="83"/>
         <source>DELETE</source>
-        <translation>DELETE</translation>
+        <translation>삭제</translation>
     </message>
 </context>
 <context>
@@ -549,7 +549,7 @@
     <message>
         <location filename="../qml/MoneroPayMainScreen.qml" line="111"/>
         <source>SETTINGS</source>
-        <translation>설정</translation>
+        <translation>SETTINGS</translation>
     </message>
 </context>
 <context>
@@ -600,7 +600,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="203"/>
         <source>VIEW QR</source>
-        <translation>QR 보기</translation>
+        <translation>QR 코드 보기</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="215"/>
@@ -610,7 +610,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="228"/>
         <source>Timestamp</source>
-        <translation>타임스탬프</translation>
+        <translation>Timestamp</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="160"/>
@@ -633,7 +633,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="105"/>
         <source>Timestamp</source>
-        <translation>타임스탬프</translation>
+        <translation>Timestamp</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="116"/>
@@ -643,7 +643,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="127"/>
         <source>NEW PAYMENT</source>
-        <translation>새로운 결제 방법</translation>
+        <translation>NEW 결제</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="169"/>
@@ -666,7 +666,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="102"/>
         <source>Timestamp</source>
-        <translation>타임스탬프</translation>
+        <translation>Timestamp</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="122"/>
@@ -676,7 +676,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="134"/>
         <source>NEW PAYMENT</source>
-        <translation>새로운 결제 방법</translation>
+        <translation>NEW 결제</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="151"/>
@@ -725,7 +725,7 @@
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="207"/>
         <source>0 Confirmations</source>
-        <translation>0건의 확인</translation>
+        <translation>0건 확인</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="227"/>
@@ -738,7 +738,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="120"/>
         <source>MONEROPAY DEPOSIT ADDRESS</source>
-        <translation>MONEROPAY 입금 주소</translation>
+        <translation>MoneroPay 입금 주소</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="132"/>
@@ -758,7 +758,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="183"/>
         <source>RESET</source>
-        <translation>재설정</translation>
+        <translation>RESET</translation>
     </message>
     <message>
         <source>Reset</source>
@@ -783,7 +783,7 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="19"/>
         <source>kB/s</source>
-        <translation>kB/s</translation>
+        <translation>KB/s</translation>
     </message>
     <message>
         <source>Outgoing Peers</source>
@@ -801,7 +801,7 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="179"/>
         <source>Peers</source>
-        <translation>동료들</translation>
+        <translation>Peers</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="210"/>
@@ -816,7 +816,7 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="406"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>변경 사항을 적용하기 위해 모네로 데몬이 다시 시작됩니다.</translation>
+        <translation>변경 사항을 적용하기 위해 Monero Daemon이 다시 시작됩니다.</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="252"/>
@@ -830,7 +830,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="41"/>
         <source>NODE IP BANLIST</source>
-        <translation>노드 IP 차단 목록</translation>
+        <translation>NODO IP 차단 목록</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="71"/>
@@ -860,7 +860,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="184"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>변경 사항을 적용하기 위해 모네로 데몬이 다시 시작됩니다.</translation>
+        <translation>변경 사항을 적용하기 위해 Monero Daemon이 다시 시작됩니다.</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="199"/>
@@ -870,12 +870,11 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>모네로 리서치 랩(MRL)은 모든 모네로 노드 운영자에게 스파이 노드로 의심되는 IP 주소의 차단 목록을 활성화할 것을 권고하기로 결정했습니다. 스파이 노드는 모네로 사용자의 개인정보 보호 수준을 저하시킬 수 있습니다.
+        <translation>모네로 리서치 랩(MRL)은 모든 모네로 Nodo 운영자에게 스파이 Nodo로 의심되는 IP 주소의 차단 목록을 활성화할 것을 권고하기로 결정했습니다. 스파이 Nodo는 모네로 사용자의 개인정보 보호 수준을 저하시킬 수 있습니다.
 
-기본적으로 해당 IP 주소를 차단하는 것은 기술적으로 가능하지만, 이는 탈중앙화되지 않은 의사결정 과정을 통해 IP 주소를 차단하는 선례를 남기게 됩니다. 이에 MRL은 노드 운영자들에게 기본 설정 대신 자발적으로 해당 IP 주소를 차단해 줄 것을 요청하기로 결정했습니다. 보다 영구적인 해결책이 마련될 때까지 모든 차단 목록을 활성화할 것을 권장합니다.
+기본적으로 해당 IP 주소를 차단하는 것은 기술적으로 가능하지만, 이는 탈중앙화되지 않은 의사결정 과정을 통해 IP 주소를 차단하는 선례를 남기게 됩니다. 이에 MRL은 Nodo 운영자들에게 기본 설정 대신 자발적으로 해당 IP 주소를 차단해 줄 것을 요청하기로 결정했습니다. 보다 영구적인 해결책이 마련될 때까지 모든 차단 목록을 활성화할 것을 권장합니다.
 
-이 문제에 대한 자세한 정보와 자주 묻는 질문(FAQ)은 모네로 공식 저장소에서 확인할 수 있습니다:
-https://github.com/monero-project/meta/issues/1124</translation>
+이 문제에 대한 자세한 정보와 자주 묻는 질문(FAQ)은 모네로 공식 저장소에서 확인할 수 있습니다: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -893,7 +892,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>NODE &gt; TOR &gt; Route All Through Tor 옵션을 사용하여 숨겨진 RPC를 활성화하면, 모네로 데몬을 완전히 익명화할 수 있습니다.</translation>
+        <translation>NODE &gt; TOR &gt; Route All Through Tor 옵션을 사용하여 숨겨진 RPC를 활성화하면, Monero Daemon을 완전히 익명화할 수 있습니다.</translation>
     </message>
 </context>
 <context>
@@ -952,7 +951,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="79"/>
         <source>Private Node</source>
-        <translation>비공개 노드</translation>
+        <translation>비공개 Nodo</translation>
     </message>
     <message>
         <source>Require wallets to enter a username and password to use this node.</source>
@@ -966,7 +965,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="146"/>
         <source>Username</source>
-        <translation>사용자 이름</translation>
+        <translation>Username</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="161"/>
@@ -976,7 +975,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="202"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>변경 사항을 적용하기 위해 모네로 데몬이 다시 시작됩니다.</translation>
+        <translation>변경 사항을 적용하기 위해 Monero Daemon이 다시 시작됩니다.</translation>
     </message>
 </context>
 <context>
@@ -994,7 +993,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="156"/>
         <source>Route All Through Tor</source>
-        <translation>토르를 완전히 통과하는 경로</translation>
+        <translation>TOR 완전 통과 경로</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
@@ -1286,7 +1285,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="62"/>
         <source>Bitcoin Cash</source>
-        <translation>비트코인 캐시</translation>
+        <translation>Bitcoin Cash</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="63"/>
@@ -1401,7 +1400,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="85"/>
         <source>Litecoin</source>
-        <translation>라이트코인</translation>
+        <translation>Litecoin</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="86"/>
@@ -1486,7 +1485,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="102"/>
         <source>New Taiwan Dollar</source>
-        <translation>신대만달러</translation>
+        <translation>신대만 달러</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="103"/>
@@ -1536,9 +1535,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>관리자 비밀번호를 설정해 주십시오. 관리자 비밀번호는 최소 8자 이상이어야 하며, 대문자와 소문자, 숫자, 특수 문자가 포함되어야 합니다.
-
-관리자 비밀번호는 SSH를 통해 Nodo에 원격으로 연결할 때 사용됩니다. 이 비밀번호는 나중에 ‘DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH’에서 변경할 수 있습니다.</translation>
+        <translation>관리자 비밀번호를 설정해 주십시오. 관리자 비밀번호는 최소 8자 이상이어야 하며, 대문자와 소문자, 숫자 및 특수 문자가 포함되어야 합니다. 관리자 비밀번호는 SSH를 통해 Nodo에 원격으로 연결할 때 사용됩니다. 이 비밀번호는 나중에 ‘DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH’에서 변경할 수 있습니다.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
@@ -1576,12 +1573,11 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>모네로 리서치 랩(MRL)은 모든 모네로 노드 운영자에게 스파이 노드로 의심되는 IP 주소의 차단 목록을 활성화할 것을 권고하기로 결정했습니다. 스파이 노드는 모네로 사용자의 개인정보 보호 수준을 저하시킬 수 있습니다.
+        <translation>모네로 리서치 랩(MRL)은 모든 모네로 Nodo 운영자에게 스파이 Nodo로 의심되는 IP 주소의 차단 목록을 활성화할 것을 권고하기로 결정했습니다. 스파이 Nodo는 모네로 사용자의 개인정보 보호 수준을 저하시킬 수 있습니다.
 
-기본적으로 해당 IP 주소를 차단하는 것은 기술적으로 가능하지만, 이는 탈중앙화되지 않은 의사결정 과정을 통해 IP 주소를 차단하는 선례를 남길 수 있습니다. 이에 MRL은 노드 운영자들에게 기본 설정 대신 자발적으로 해당 IP 주소를 차단해 줄 것을 요청하기로 결정했습니다. 보다 영구적인 해결책이 마련될 때까지 모든 차단 목록을 활성화할 것을 권장합니다.
+기본적으로 해당 IP 주소를 차단하는 것은 기술적으로 가능하지만, 이는 탈중앙화되지 않은 의사결정 과정을 통해 IP 주소를 차단하는 선례를 남기게 됩니다. 이에 MRL은 Nodo 운영자들에게 기본 설정 대신 자발적으로 해당 IP 주소를 차단해 줄 것을 요청하기로 결정했습니다. 보다 영구적인 해결책이 마련될 때까지 모든 차단 목록을 활성화할 것을 권장합니다.
 
-이 문제에 대한 자세한 정보와 자주 묻는 질문(FAQ)은 모네로 공식 저장소에서 확인할 수 있습니다:
-https://github.com/monero-project/meta/issues/1124</translation>
+이 문제에 대한 자세한 정보와 자주 묻는 질문(FAQ)은 모네로 공식 저장소에서 확인할 수 있습니다: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -1591,9 +1587,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>6자리 잠금 PIN을 설정해 주세요. 잠금 PIN은 기기의 잠금을 해제하는 데 사용됩니다.
-
-나중에 ‘기기 &gt; 시스템 &gt; PIN 설정’에서 변경할 수 있습니다.</translation>
+        <translation>6자리 잠금 PIN을 설정해 주세요. 잠금 PIN은 기기의 잠금을 해제하는 데 사용됩니다. 나중에 ‘기기 &gt; 시스템 &gt; PIN 설정’에서 변경할 수 있습니다.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
@@ -1624,12 +1618,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="126"/>
         <source>NODE</source>
-        <translation>NODE</translation>
+        <translation>NODO</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="153"/>
         <source>MONEROPAY</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="139"/>
@@ -1639,7 +1633,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="166"/>
         <source>NEWS</source>
-        <translation>뉴스</translation>
+        <translation>NEWS</translation>
     </message>
 </context>
 <context>
@@ -1708,13 +1702,13 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="53"/>
         <source>NEW CONNECTION</source>
-        <translation>새로운 연결</translation>
+        <translation>NEW CONNECTION</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="54"/>
         <location filename="../qml/NodoMessages.qml" line="59"/>
         <source>CONNECT</source>
-        <translation>CONNECT</translation>
+        <translation>연결</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="55"/>
@@ -1735,7 +1729,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="58"/>
         <source>FORGET</source>
-        <translation>잊어버려</translation>
+        <translation>FORGET</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="61"/>
@@ -1882,7 +1876,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="122"/>
         <source>New PIN is set.</source>
-        <translation>새로운 PIN이 설정되었습니다.</translation>
+        <translation>새 PIN이 설정되었습니다.</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="123"/>
@@ -1897,7 +1891,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="152"/>
         <source>Stopping</source>
-        <translation>멈춤</translation>
+        <translation>Stopping</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="80"/>
@@ -1913,7 +1907,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="91"/>
         <source>Blockchain storage not found!</source>
-        <translation>블록체인 저장소를 찾을 수 없습니다!</translation>
+        <translation>Blockchain 저장소를 찾을 수 없습니다!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="92"/>
@@ -1943,7 +1937,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="117"/>
         <source>Connection to Nodonm service failed!</source>
-        <translation>Nodonm 서비스에 연결하지 못했습니다!</translation>
+        <translation>Nodonm 서비스에 연결하는 데 실패했습니다!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="118"/>
@@ -1973,7 +1967,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="137"/>
         <source>No Internet</source>
-        <translation>인터넷 연결 없음</translation>
+        <translation>인터넷 연결 불가</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="138"/>
@@ -2036,7 +2030,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="219"/>
         <source>MONERO DAEMON</source>
-        <translation>모네로 데몬</translation>
+        <translation>Monero Daemon</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="246"/>
@@ -2051,7 +2045,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="282"/>
         <source>Peers</source>
-        <translation>동료들</translation>
+        <translation>Peers</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="330"/>
@@ -2066,7 +2060,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="375"/>
         <source>Daemon</source>
-        <translation>데몬</translation>
+        <translation>Daemon</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="387"/>
@@ -2086,7 +2080,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="454"/>
         <source>SYSTEM</source>
-        <translation>시스템</translation>
+        <translation>SYSTEM</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="505"/>
@@ -2114,7 +2108,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>
         <source>MoneroPay</source>
-        <translation>모네로페이</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="102"/>
@@ -2385,8 +2379,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>5초 후 시스템이 종료됩니다.
-취소하려면 손을 떼십시오.</translation>
+        <translation>5초 후 시스템이 종료됩니다. 취소하려면 손을 떼십시오.</translation>
     </message>
 </context>
 </TS>

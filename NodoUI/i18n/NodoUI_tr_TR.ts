@@ -34,7 +34,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="175"/>
         <source>Sync Dot</source>
-        <translation>Senkronizasyon Noktası</translation>
+        <translation>Sync Noktası</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -74,7 +74,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Display Off</source>
-        <translation>Ekran Kapalı</translation>
+        <translation>EKRAN KAPALI</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -87,12 +87,12 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="270"/>
         <source>Start after</source>
-        <translation>Şundan sonra başla</translation>
+        <translation>Şundan Sonra Başla</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="289"/>
         <source>minutes</source>
-        <translation>dakika</translation>
+        <translation>Dakika</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="314"/>
@@ -121,7 +121,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="474"/>
         <source>Currency</source>
-        <translation>Para birimi</translation>
+        <translation>Para Birimi</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="546"/>
@@ -223,7 +223,7 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="292"/>
         <source>Confirm with PIN to change the password</source>
-        <translation>Şifreyi değiştirmek için PIN kodunuzla onaylayın</translation>
+        <translation>Şifreyi Değiştirmek İçin PIN KODUNUZLA ONAYLAYIN</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="226"/>
@@ -259,7 +259,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="46"/>
         <source>Change PIN and toggle device lock PIN</source>
-        <translation>PIN kodunu değiştir ve cihaz kilidi PIN kodunu etkinleştir/devre dışı bırak</translation>
+        <translation>PIN'i Değiştir ve Cihaz Kilidi PIN'ini Etkinleştir/Devre Dışı Bırak</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
@@ -274,7 +274,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
-        <translation>GÜNLÜKLER</translation>
+        <translation>LOGS</translation>
     </message>
     <message>
         <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
@@ -283,7 +283,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
         <source>View Logs for Monero, NodoUI, LWS and Kernel</source>
-        <translation>Monero, NodoUI, LWS ve Kernel Günlüklerini Görüntüle</translation>
+        <translation>Monero, NodoUI, LWS ve Kernel için Günlükleri Görüntüle</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="105"/>
@@ -309,7 +309,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="187"/>
         <source>Access recovery options</source>
-        <translation>Kurtarma seçeneklerine erişim</translation>
+        <translation>Kurtarma Seçeneklerine Erişim</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="255"/>
@@ -319,17 +319,17 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="267"/>
         <source>Fix filesystem errors without deleting data.</source>
-        <translation>Verileri silmeden dosya sistemi hatalarını düzeltin.</translation>
+        <translation>Verileri silmeden Dosya Sistemi hatalarını düzeltin.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="305"/>
         <source>Will delete all LWS data.</source>
-        <translation>Tüm LWS verilerini silecektir.</translation>
+        <translation>Tüm LWS verileri silinecektir.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="343"/>
         <source>Reset all settings to Factory defaults.</source>
-        <translation>Tüm ayarları fabrika ayarlarına sıfırlayın.</translation>
+        <translation>Tüm Ayarları Fabrika Ayarlarına Sıfırlayın.</translation>
     </message>
     <message>
         <source>Attempts to fix filesystem errors without deleting data.</source>
@@ -370,7 +370,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
         <source>Force Updates, if found, this button will stay greyed out during the update process.</source>
-        <translation>Güncellemeleri Zorla; eğer güncelleme bulunursa, bu düğme güncelleme işlemi sırasında gri renkte kalacaktır.</translation>
+        <translation>Güncellemeleri Zorla; Güncelleme bulunursa, bu düğme Güncelleme işlemi sırasında gri kalacaktır.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="54"/>
@@ -385,7 +385,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
         <source>Monero Daemon</source>
-        <translation>Monero Arka Plan Programı</translation>
+        <translation>Monero Daemon</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
@@ -405,7 +405,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="263"/>
         <source>Updates will still run for Monero, LWS and MoneroPay.</source>
-        <translation>Monero, LWS ve MoneroPay için güncellemeler devam edecek.</translation>
+        <translation>Monero, LWS ve MoneroPay için Güncellemeler devam edecek.</translation>
     </message>
 </context>
 <context>
@@ -471,7 +471,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="180"/>
         <source>On your Light Wallet, enter a URL as Server Address. If your Light Wallet does not support wallet creation requests, manually add it below.</source>
-        <translation>Light Cüzdanınızda, Sunucu Adresi olarak bir URL girin. Light Cüzdanınız cüzdan oluşturma isteklerini desteklemiyorsa, bunu aşağıya manuel olarak ekleyin.</translation>
+        <translation>Light Cüzdanınızda, Sunucu Adresi olarak bir URL girin. Light Cüzdanınız Cüzdan Oluşturma isteklerini desteklemiyorsa, bunu aşağıya manuel olarak ekleyin.</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="194"/>
@@ -610,7 +610,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="228"/>
         <source>Timestamp</source>
-        <translation>Zaman damgası</translation>
+        <translation>Zaman Damgası</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="160"/>
@@ -620,7 +620,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="180"/>
         <source>Note</source>
-        <translation>Not</translation>
+        <translation>NOT</translation>
     </message>
 </context>
 <context>
@@ -633,7 +633,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="105"/>
         <source>Timestamp</source>
-        <translation>Zaman damgası</translation>
+        <translation>Zaman Damgası</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="116"/>
@@ -653,7 +653,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="91"/>
         <source>Note</source>
-        <translation>Not</translation>
+        <translation>NOT</translation>
     </message>
 </context>
 <context>
@@ -666,7 +666,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="102"/>
         <source>Timestamp</source>
-        <translation>Zaman damgası</translation>
+        <translation>Zaman Damgası</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="122"/>
@@ -691,7 +691,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="88"/>
         <source>Note</source>
-        <translation>Not</translation>
+        <translation>NOT</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="187"/>
@@ -715,7 +715,7 @@
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="152"/>
         <source>Note (optional)</source>
-        <translation>Not (isteğe bağlı)</translation>
+        <translation>NOT (isteğe bağlı)</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="172"/>
@@ -767,7 +767,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
         <source>Received transactions will periodically be sent to this address.</source>
-        <translation>Alınan işlemler periyodik olarak bu adrese gönderilecektir.</translation>
+        <translation>Alınan işlemler düzenli aralıklarla bu adrese gönderilecektir.</translation>
     </message>
 </context>
 <context>
@@ -822,7 +822,7 @@
         <location filename="../qml/NodeBandwidthScreen.qml" line="252"/>
         <location filename="../qml/NodeBandwidthScreen.qml" line="343"/>
         <source>Unlimited</source>
-        <translation>Sınırsız</translation>
+        <translation>SINIRSIZ</translation>
     </message>
 </context>
 <context>
@@ -830,7 +830,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="41"/>
         <source>NODE IP BANLIST</source>
-        <translation>DÜĞÜM IP YASAKLAMA LİSTESİ</translation>
+        <translation>NODO IP YASAKLAMA LİSTESİ</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="71"/>
@@ -870,12 +870,11 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>Monero Araştırma Laboratuvarı (MRL), tüm Monero düğüm operatörlerine, casus düğüm olduğundan şüphelenilen IP adreslerinden oluşan bir yasaklama listesini etkinleştirmelerini tavsiye etmeye karar vermiştir. Casus düğümler, Monero kullanıcılarının gizliliğini azaltabilir.
+        <translation>Monero Araştırma Laboratuvarı (MRL), tüm Monero Nodo operatörlerine, casus Nodo olduğundan şüphelenilen IP adreslerinden oluşan bir yasaklama listesini etkinleştirmelerini tavsiye etme kararı almıştır. Casus Nodolar, Monero kullanıcılarının gizliliğini azaltabilir.
 
-IP adreslerini varsayılan olarak engellemek teknik olarak mümkündür, ancak bu, merkezi olmayan bir karar alma süreciyle IP adreslerinin engellenmesi konusunda bir emsal teşkil edecektir. MRL, düğüm operatörlerinden bu IP adreslerini varsayılan olarak değil, gönüllü olarak engellemelerini istemeye karar vermiştir. Daha kalıcı bir çözüm bulunana kadar tüm engelleme listelerinin etkinleştirilmesini öneririz.
+IP adreslerini varsayılan olarak engellemek teknik olarak mümkündür, ancak bu, merkezi olmayan bir karar alma süreci yerine IP adreslerini engelleme konusunda bir emsal teşkil edecektir. MRL, Nodo operatörlerinden bu IP adreslerini varsayılan olarak değil, gönüllü olarak engellemelerini istemeye karar vermiştir. Daha kalıcı bir çözüm bulunana kadar tüm engelleme listelerinin etkinleştirilmesini öneririz.
 
-Bu konuyla ilgili daha fazla bilgi ve SSS’ler Monero’nun Resmi Deposunda bulunabilir:
-https://github.com/monero-project/meta/issues/1124</translation>
+Bu konuyla ilgili daha fazla bilgi ve SSS’ler Monero’nun Resmi Deposunda bulunabilir: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -893,7 +892,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>Monero Daemon’u tamamen anonim hale getirmek için NODE &gt; TOR &gt; Tüm Trafiği Tor Üzerinden Yönlendir seçeneğiyle Gizli RPC’yi etkinleştirin.</translation>
+        <translation>Monero Daemon'u tamamen anonim hale getirmek için NODE &gt; TOR &gt; Tüm Trafiği Tor Üzerinden Yönlendir seçeneğiyle Gizli RPC'yi etkinleştirin.</translation>
     </message>
 </context>
 <context>
@@ -906,7 +905,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeI2PScreen.qml" line="140"/>
         <source>Broadcast and receive transactions through I2P.</source>
-        <translation>I2P üzerinden işlemler gönderip alın.</translation>
+        <translation>I2P üzerinden işlemler gönderin ve alın.</translation>
     </message>
     <message>
         <location filename="../qml/NodeI2PScreen.qml" line="155"/>
@@ -952,7 +951,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="79"/>
         <source>Private Node</source>
-        <translation>Özel Düğüm</translation>
+        <translation>Özel Nodo</translation>
     </message>
     <message>
         <source>Require wallets to enter a username and password to use this node.</source>
@@ -961,7 +960,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password.</source>
-        <translation>Cüzdanların kullanıcı adı ve şifre girmesini zorunlu kılın.</translation>
+        <translation>Cüzdanların KULLANICI ADI ve ŞİFRE girmesini zorunlu kılın.</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="146"/>
@@ -989,12 +988,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="139"/>
         <source>Broadcast and receive transactions through Tor.</source>
-        <translation>Tor üzerinden işlemler gönderip alın.</translation>
+        <translation>Tor ÜZERİNDEN İŞLEMLER GÖNDERİP ALIN.</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="156"/>
         <source>Route All Through Tor</source>
-        <translation>Tor'dan Geçen Tüm Güzergâh</translation>
+        <translation>Tüm Yollar Tor Üzerinden</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
@@ -1351,7 +1350,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="75"/>
         <source>British Pound Sterling</source>
-        <translation>İngiliz Sterlini</translation>
+        <translation>İNGİLİZ STERLİNİ</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="76"/>
@@ -1391,7 +1390,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="83"/>
         <source>South Korean Won</source>
-        <translation>Güney Kore Won'u</translation>
+        <translation>Güney Kore Wonu</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="84"/>
@@ -1536,9 +1535,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>Lütfen Yönetici Şifrenizi belirleyin. Yönetici Şifresi en az 8 karakterden oluşmalı ve büyük harfler, küçük harfler, rakamlar ile bir özel karakter içermelidir.
-
-Yönetici Şifresi, SSH aracılığıyla Nodo’ya uzaktan bağlanmak için kullanılır. Bu şifre daha sonra CİHAZ &gt; SİSTEM &gt; YÖNETİCİ &amp; SSH bölümünden değiştirilebilir.</translation>
+        <translation>Lütfen YÖNETİCİ ŞİFRENİZİ belirleyin. YÖNETİCİ ŞİFRESİ en az 8 karakterden oluşmalı ve büyük ve küçük harfler, rakam ve bir özel karakter içermelidir. YÖNETİCİ ŞİFRESİ, SSH aracılığıyla Nodo’ya uzaktan bağlanmak için kullanılır. Bu şifre daha sonra CİHAZ &gt; SİSTEM &gt; YÖNETİCİ &amp; SSH bölümünden değiştirilebilir.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
@@ -1576,12 +1573,11 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>Monero Araştırma Laboratuvarı (MRL), tüm Monero düğüm operatörlerine, casus düğüm olduğundan şüphelenilen IP adreslerinden oluşan bir yasaklama listesini etkinleştirmelerini tavsiye etmeye karar vermiştir. Casus düğümler, Monero kullanıcılarının gizliliğini azaltabilir.
+        <translation>Monero Araştırma Laboratuvarı (MRL), tüm Monero Nodo operatörlerine, casus Nodo olduğundan şüphelenilen IP adreslerinden oluşan bir yasaklama listesini etkinleştirmelerini tavsiye etme kararı almıştır. Casus Nodolar, Monero kullanıcılarının gizliliğini azaltabilir.
 
-IP adreslerini varsayılan olarak engellemek teknik olarak mümkündür, ancak bu, merkezi olmayan bir karar alma süreciyle IP adreslerinin engellenmesi konusunda bir emsal teşkil edecektir. MRL, düğüm operatörlerinden bu IP adreslerini varsayılan olarak değil, gönüllü olarak engellemelerini istemeye karar vermiştir. Daha kalıcı bir çözüm bulunana kadar tüm engelleme listelerinin etkinleştirilmesini öneririz.
+IP adreslerini varsayılan olarak engellemek teknik olarak mümkündür, ancak bu, merkezi olmayan bir karar alma süreci yerine IP adreslerini engelleme konusunda bir emsal teşkil edecektir. MRL, Nodo operatörlerinden bu IP adreslerini varsayılan olarak değil, gönüllü olarak engellemelerini istemeye karar vermiştir. Daha kalıcı bir çözüm bulunana kadar tüm engelleme listelerinin etkinleştirilmesini öneririz.
 
-Bu konuyla ilgili daha fazla bilgi ve SSS’ler Monero’nun Resmi Repo’sunda bulunabilir:
-https://github.com/monero-project/meta/issues/1124</translation>
+Bu konuyla ilgili daha fazla bilgi ve SSS’ler Monero’nun Resmi Deposunda bulunabilir: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -1591,9 +1587,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>Lütfen 6 haneli Kilit PIN’inizi belirleyin. Kilit PIN’i, cihazın kilidini açmak için kullanılır.
-
-Bu PIN, daha sonra CİHAZ &gt; SİSTEM &gt; PIN AYARLARI bölümünden değiştirilebilir.</translation>
+        <translation>Lütfen 6 haneli Kilit PIN’inizi belirleyin. Kilit PIN’i, cihazın kilidini açmak için kullanılır. Bu PIN, daha sonra CİHAZ &gt; SİSTEM &gt; PIN AYARLARI bölümünden değiştirilebilir.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
@@ -1624,12 +1618,12 @@ Bu PIN, daha sonra CİHAZ &gt; SİSTEM &gt; PIN AYARLARI bölümünden değişti
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="126"/>
         <source>NODE</source>
-        <translation>NODE</translation>
+        <translation>NODO</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="153"/>
         <source>MONEROPAY</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="139"/>
@@ -1647,22 +1641,22 @@ Bu PIN, daha sonra CİHAZ &gt; SİSTEM &gt; PIN AYARLARI bölümünden değişti
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="66"/>
         <source>Lock with PIN</source>
-        <translation>PIN ile kilitle</translation>
+        <translation>PIN ile Kilitle</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="109"/>
         <source>Lock after</source>
-        <translation>Kilitle, ardından</translation>
+        <translation>Kilitle Sonrası</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="138"/>
         <source>minutes</source>
-        <translation>dakika</translation>
+        <translation>Dakika</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="158"/>
         <source>CHANGE LOCK PIN</source>
-        <translation>KİLİT ŞİFRESİNİ DEĞİŞTİR</translation>
+        <translation>KİLİT PIN'İNİ DEĞİŞTİR</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="171"/>
@@ -1677,7 +1671,7 @@ Bu PIN, daha sonra CİHAZ &gt; SİSTEM &gt; PIN AYARLARI bölümünden değişti
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="194"/>
         <source>Re-enter New PIN</source>
-        <translation>Yeni PIN kodunu tekrar girin</translation>
+        <translation>Yeni PIN'i Tekrar Girin</translation>
     </message>
 </context>
 <context>
@@ -1685,12 +1679,12 @@ Bu PIN, daha sonra CİHAZ &gt; SİSTEM &gt; PIN AYARLARI bölümünden değişti
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="73"/>
         <source>Incorrect PIN</source>
-        <translation>Yanlış PIN kodu</translation>
+        <translation>Yanlış PIN Kodu</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="27"/>
         <source>Enter PIN</source>
-        <translation>PIN kodunu girin</translation>
+        <translation>PIN'i Girin</translation>
     </message>
 </context>
 <context>
@@ -1740,7 +1734,7 @@ Bu PIN, daha sonra CİHAZ &gt; SİSTEM &gt; PIN AYARLARI bölümünden değişti
     <message>
         <location filename="../qml/NodoMessages.qml" line="61"/>
         <source>DISCONNECT</source>
-        <translation>BAĞLANTININ KESİLMESİ</translation>
+        <translation>BAĞLANTI KESME</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="62"/>
@@ -1837,22 +1831,22 @@ Bu PIN, daha sonra CİHAZ &gt; SİSTEM &gt; PIN AYARLARI bölümünden değişti
         <location filename="../qml/NodoMessages.qml" line="81"/>
         <location filename="../qml/NodoMessages.qml" line="120"/>
         <source>Ethernet cable disconnected!</source>
-        <translation>Ethernet kablosu çıkmış!</translation>
+        <translation>Ethernet Kablosu Çıkmış!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="84"/>
         <source>Loading</source>
-        <translation>Yükleniyor</translation>
+        <translation>YÜKLENİYOR</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="85"/>
         <source>New PIN is set</source>
-        <translation>Yeni PIN kodu ayarlandı</translation>
+        <translation>Yeni PIN Kodu Ayarlandı</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="86"/>
         <source>PIN codes do not match.</source>
-        <translation>PIN kodları uyuşmuyor.</translation>
+        <translation>PIN Kodları Uymuyor.</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="87"/>
@@ -1862,12 +1856,12 @@ Bu PIN, daha sonra CİHAZ &gt; SİSTEM &gt; PIN AYARLARI bölümünden değişti
     <message>
         <location filename="../qml/NodoMessages.qml" line="88"/>
         <source>Password changed successfully</source>
-        <translation>Şifre başarıyla değiştirildi</translation>
+        <translation>Şifre Başarıyla Değiştirildi</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="89"/>
         <source>Input field can't be empty!</source>
-        <translation>Giriş alanı boş bırakılamaz!</translation>
+        <translation>Giriş Alanı Boş Bırakılamaz!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="90"/>
@@ -1877,12 +1871,12 @@ Bu PIN, daha sonra CİHAZ &gt; SİSTEM &gt; PIN AYARLARI bölümünden değişti
     <message>
         <location filename="../qml/NodoMessages.qml" line="93"/>
         <source>Old password is incorrect!</source>
-        <translation>Eski şifre yanlış!</translation>
+        <translation>ESKI ŞİFRE YANLIŞ!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="122"/>
         <source>New PIN is set.</source>
-        <translation>Yeni PIN kodu ayarlandı.</translation>
+        <translation>Yeni PIN Kodu Ayarlandı.</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="123"/>
@@ -1897,13 +1891,13 @@ Bu PIN, daha sonra CİHAZ &gt; SİSTEM &gt; PIN AYARLARI bölümünden değişti
     <message>
         <location filename="../qml/NodoMessages.qml" line="152"/>
         <source>Stopping</source>
-        <translation>Durma</translation>
+        <translation>Dur</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="80"/>
         <location filename="../qml/NodoMessages.qml" line="119"/>
         <source>No network device found!</source>
-        <translation>Ağ cihazı bulunamadı!</translation>
+        <translation>Ağ Cihazı Bulunamadı!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="83"/>
@@ -1918,7 +1912,7 @@ Bu PIN, daha sonra CİHAZ &gt; SİSTEM &gt; PIN AYARLARI bölümünden değişti
     <message>
         <location filename="../qml/NodoMessages.qml" line="92"/>
         <source>New blockchain storage found!</source>
-        <translation>Yeni bir blok zinciri depolama alanı bulundu!</translation>
+        <translation>Yeni Bir Blok Zinciri Depolama Alanı Bulundu!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="113"/>
@@ -1928,12 +1922,12 @@ Bu PIN, daha sonra CİHAZ &gt; SİSTEM &gt; PIN AYARLARI bölümünden değişti
     <message>
         <location filename="../qml/NodoMessages.qml" line="114"/>
         <source>Restarting tor service failed!</source>
-        <translation>Tor hizmetinin yeniden başlatılması başarısız oldu!</translation>
+        <translation>Tor hizmetini yeniden başlatma işlemi başarısız oldu!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="115"/>
         <source>Restarting monerod service failed!</source>
-        <translation>monerod hizmetinin yeniden başlatılması başarısız oldu!</translation>
+        <translation>Monero Daemon hizmetinin yeniden başlatılması başarısız oldu!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="116"/>
@@ -1958,7 +1952,7 @@ Bu PIN, daha sonra CİHAZ &gt; SİSTEM &gt; PIN AYARLARI bölümünden değişti
     <message>
         <location filename="../qml/NodoMessages.qml" line="124"/>
         <source>Passwords do not match.</source>
-        <translation>Şifreler uyuşmuyor.</translation>
+        <translation>Şifreler UYUŞMUYOR.</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="135"/>
@@ -1973,12 +1967,12 @@ Bu PIN, daha sonra CİHAZ &gt; SİSTEM &gt; PIN AYARLARI bölümünden değişti
     <message>
         <location filename="../qml/NodoMessages.qml" line="137"/>
         <source>No Internet</source>
-        <translation>İnternet yok</translation>
+        <translation>İnternet Yok</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="138"/>
         <source>Disconnected</source>
-        <translation>Bağlantı kesildi</translation>
+        <translation>Bağlantı Kesildi</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="149"/>
@@ -1988,7 +1982,7 @@ Bu PIN, daha sonra CİHAZ &gt; SİSTEM &gt; PIN AYARLARI bölümünden değişti
     <message>
         <location filename="../qml/NodoMessages.qml" line="150"/>
         <source>Inactive</source>
-        <translation>Etkin değil</translation>
+        <translation>Etkin Değil</translation>
     </message>
 </context>
 <context>
@@ -2009,13 +2003,13 @@ Bu PIN, daha sonra CİHAZ &gt; SİSTEM &gt; PIN AYARLARI bölümünden değişti
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="235"/>
         <source>Synchronizing</source>
-        <translation>Senkronize etme</translation>
+        <translation>Senkronize Etme</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="96"/>
         <location filename="../qml/NodoStatusScreen.qml" line="319"/>
         <source>Update available</source>
-        <translation>Güncelleme mevcut</translation>
+        <translation>Güncelleme Mevcut</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="258"/>
@@ -2036,7 +2030,7 @@ Bu PIN, daha sonra CİHAZ &gt; SİSTEM &gt; PIN AYARLARI bölümünden değişti
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="219"/>
         <source>MONERO DAEMON</source>
-        <translation>MONERO ARKA PLAN PROGRAMI</translation>
+        <translation>MONERO DAEMON</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="246"/>
@@ -2119,7 +2113,7 @@ Bu PIN, daha sonra CİHAZ &gt; SİSTEM &gt; PIN AYARLARI bölümünden değişti
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="102"/>
         <source>DISCONNECTED</source>
-        <translation>BAĞLANTI KOPTU</translation>
+        <translation>BAĞLANTISI KESİLMİŞ</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="107"/>
@@ -2196,7 +2190,7 @@ Bu PIN, daha sonra CİHAZ &gt; SİSTEM &gt; PIN AYARLARI bölümünden değişti
     <message>
         <location filename="../qml/NodoTimezones.qml" line="10"/>
         <source>(UTC +03:30) Iran Standard Time (IRST)</source>
-        <translation>(UTC +03:30) İran Standart Saati (IRST)</translation>
+        <translation>(UTC +03:30) Iran Standart Saati (IRST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="11"/>
@@ -2385,8 +2379,7 @@ Bu PIN, daha sonra CİHAZ &gt; SİSTEM &gt; PIN AYARLARI bölümünden değişti
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>5 saniye içinde sistem kapanacak.
-İptal etmek için düğmeyi bırakın.</translation>
+        <translation>5 saniye içinde sistem kapanacak. İptal etmek için parmağınızı kaldırın.</translation>
     </message>
 </context>
 </TS>

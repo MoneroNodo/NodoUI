@@ -6,17 +6,17 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="35"/>
         <source>Brightness</source>
-        <translation>Độ sáng</translation>
+        <translation>Độ Sáng</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="73"/>
         <source>Night Mode</source>
-        <translation>Chế độ ban đêm</translation>
+        <translation>Chế độ Ban đêm</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="209"/>
         <source>Screensaver</source>
-        <translation>Hình nền bảo vệ màn hình</translation>
+        <translation>Trình bảo vệ màn hình</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -24,12 +24,12 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Digital Clock</source>
-        <translation>Đồng hồ kỹ thuật số</translation>
+        <translation>ĐỒNG HỒ KỸ THUẬT SỐ</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="105"/>
         <source>Flip Display</source>
-        <translation>Màn hình lật</translation>
+        <translation>MÀN HÌNH LẬT</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="175"/>
@@ -41,7 +41,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="525"/>
         <source>News</source>
-        <translation>Tin tức</translation>
+        <translation>Tin Tức</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -50,7 +50,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="444"/>
         <source>Price Ticker</source>
-        <translation>Bảng giá</translation>
+        <translation>Bảng Giá</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -58,7 +58,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Classic</source>
-        <translation>Đồng hồ kim cổ điển</translation>
+        <translation>ĐỒNG HỒ KIM CỔ ĐIỂN</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -66,7 +66,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Modern</source>
-        <translation>Đồng hồ kim kiểu hiện đại</translation>
+        <translation>ĐỒNG HỒ KIM KIỂU HIỆN ĐẠI</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -74,7 +74,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Display Off</source>
-        <translation>Tắt màn hình</translation>
+        <translation>TẮT MÀN HÌNH</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -82,17 +82,17 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>None</source>
-        <translation>Không có</translation>
+        <translation>KHÔNG CÓ</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="270"/>
         <source>Start after</source>
-        <translation>Bắt đầu sau khi</translation>
+        <translation>Bắt đầu sau</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="289"/>
         <source>minutes</source>
-        <translation>phút</translation>
+        <translation>Phút</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="314"/>
@@ -102,7 +102,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="346"/>
         <source>Keyboard</source>
-        <translation>Bàn phím</translation>
+        <translation>Bàn Phím</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="380"/>
@@ -116,12 +116,12 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
         <source>Time Zone</source>
-        <translation>Múi giờ</translation>
+        <translation>Múi Giờ</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="474"/>
         <source>Currency</source>
-        <translation>Đơn vị tiền tệ</translation>
+        <translation>Tiền Tệ</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="546"/>
@@ -164,7 +164,7 @@
     <message>
         <location filename="../qml/DeviceLogsScreen.qml" line="64"/>
         <source>KERNEL</source>
-        <translation>KERNEL</translation>
+        <translation>HỌC TRÒ</translation>
     </message>
 </context>
 <context>
@@ -223,17 +223,17 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="292"/>
         <source>Confirm with PIN to change the password</source>
-        <translation>Xác nhận bằng mã PIN để thay đổi mật khẩu</translation>
+        <translation>Xác nhận bằng PIN để thay đổi mật khẩu</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="226"/>
         <source>New Password</source>
-        <translation>Mật khẩu mới</translation>
+        <translation>Mật Khẩu Mới</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="265"/>
         <source>Re-enter New Password</source>
-        <translation>Nhập lại mật khẩu mới</translation>
+        <translation>Nhập Lại Mật Khẩu Mới</translation>
     </message>
 </context>
 <context>
@@ -249,7 +249,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
-        <translation>Tắt máy an toàn</translation>
+        <translation>Tắt Máy An Toàn</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="28"/>
@@ -283,7 +283,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
         <source>View Logs for Monero, NodoUI, LWS and Kernel</source>
-        <translation>Xem nhật ký cho Monero, NodoUI, LWS và Kernel</translation>
+        <translation>Xem Nhật ký cho Monero, NodoUI, LWS và Kernel</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="105"/>
@@ -298,7 +298,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="135"/>
         <source>SHUTDOWN</source>
-        <translation>TẮT MÁY</translation>
+        <translation>NGỪNG HOẠT ĐỘNG</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="165"/>
@@ -309,22 +309,22 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="187"/>
         <source>Access recovery options</source>
-        <translation>Truy cập các tùy chọn khôi phục</translation>
+        <translation>Truy Cập Các Tùy Chọn Khôi Phục</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="255"/>
         <source>Attempt to recover filesystem</source>
-        <translation>Cố gắng khôi phục hệ thống tệp</translation>
+        <translation>Cố gắng Khôi phục Hệ thống Tệp</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="267"/>
         <source>Fix filesystem errors without deleting data.</source>
-        <translation>Sửa lỗi hệ thống tệp mà không cần xóa dữ liệu.</translation>
+        <translation>Sửa lỗi hệ thống tệp mà không xóa dữ liệu.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="305"/>
         <source>Will delete all LWS data.</source>
-        <translation>Sẽ xóa toàn bộ dữ liệu LWS.</translation>
+        <translation>SẼ XÓA TOÀN BỘ DỮ LIỆU LWS.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="343"/>
@@ -338,7 +338,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
-        <translation>Xóa và đồng bộ lại blockchain</translation>
+        <translation>XÓA VÀ ĐỒNG BỘ LẠI BLOCKCHAIN</translation>
     </message>
     <message>
         <source>Also deletes all LWS data.</source>
@@ -347,7 +347,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
         <source>Factory Reset</source>
-        <translation>Khôi phục cài đặt gốc</translation>
+        <translation>KHÔI PHỤC CÀI ĐẶT GỐC</translation>
     </message>
     <message>
         <source>Reset all settings back to Factory defaults.</source>
@@ -370,7 +370,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
         <source>Force Updates, if found, this button will stay greyed out during the update process.</source>
-        <translation>Cập nhật bắt buộc: nếu có bản cập nhật, nút này sẽ vẫn bị mờ trong suốt quá trình cập nhật.</translation>
+        <translation>Cập Nhật Bắt Buộc: nếu có bản cập nhật, nút này sẽ vẫn bị mờ trong suốt quá trình cập nhật.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="54"/>
@@ -400,7 +400,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
         <source>Linux System</source>
-        <translation>Hệ thống Linux</translation>
+        <translation>Hệ Thống Linux</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="263"/>
@@ -421,7 +421,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="55"/>
         <source>Height</source>
-        <translation>Chiều cao</translation>
+        <translation>Chiều Cao</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="76"/>
@@ -436,7 +436,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="66"/>
         <source>Rescan Height</source>
-        <translation>Chiều cao quét lại</translation>
+        <translation>Chiều Cao Quét Lại</translation>
     </message>
 </context>
 <context>
@@ -449,7 +449,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="97"/>
         <source>Clearnet</source>
-        <translation>Clearnet</translation>
+        <translation>Mạng lưới công cộng</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="105"/>
@@ -471,7 +471,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="180"/>
         <source>On your Light Wallet, enter a URL as Server Address. If your Light Wallet does not support wallet creation requests, manually add it below.</source>
-        <translation>Trên Ví Light của bạn, hãy nhập một URL vào mục “Địa chỉ máy chủ”. Nếu Ví Light của bạn không hỗ trợ yêu cầu tạo ví, hãy thêm thủ công vào phần bên dưới.</translation>
+        <translation>Trên Ví Light của bạn, hãy nhập một URL vào mục “Địa chỉ máy chủ”. Nếu Ví Light của bạn không hỗ trợ các yêu cầu tạo ví, hãy thêm thủ công vào phần bên dưới.</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="194"/>
@@ -482,7 +482,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="224"/>
         <source>Private View Key</source>
-        <translation>Mã truy cập buổi xem trước dành riêng</translation>
+        <translation>Mã xem trước riêng</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="265"/>
@@ -503,7 +503,7 @@
     <message>
         <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="55"/>
         <source>Height</source>
-        <translation>Chiều cao</translation>
+        <translation>Chiều Cao</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="68"/>
@@ -565,12 +565,12 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="78"/>
         <source>Status</source>
-        <translation>Trạng thái</translation>
+        <translation>TÌNH TRẠNG</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="83"/>
         <source>Received</source>
-        <translation>Đã nhận</translation>
+        <translation>ĐÃ NHẬN</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="86"/>
@@ -580,7 +580,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="89"/>
         <source>Not Received</source>
-        <translation>Chưa nhận được</translation>
+        <translation>Chưa Nhận Được</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="92"/>
@@ -610,17 +610,17 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="228"/>
         <source>Timestamp</source>
-        <translation>Dấu thời gian</translation>
+        <translation>Dấu Thời Gian</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="160"/>
         <source>Transaction ID</source>
-        <translation>Mã giao dịch</translation>
+        <translation>MÃ GIAO DỊCH</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="180"/>
         <source>Note</source>
-        <translation>Lưu ý</translation>
+        <translation>Lưu Ý</translation>
     </message>
 </context>
 <context>
@@ -633,7 +633,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="105"/>
         <source>Timestamp</source>
-        <translation>Dấu thời gian</translation>
+        <translation>Dấu Thời Gian</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="116"/>
@@ -653,7 +653,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="91"/>
         <source>Note</source>
-        <translation>Lưu ý</translation>
+        <translation>Lưu Ý</translation>
     </message>
 </context>
 <context>
@@ -666,7 +666,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="102"/>
         <source>Timestamp</source>
-        <translation>Dấu thời gian</translation>
+        <translation>Dấu Thời Gian</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="122"/>
@@ -686,12 +686,12 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="201"/>
         <source>Transaction ID</source>
-        <translation>Mã giao dịch</translation>
+        <translation>MÃ GIAO DỊCH</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="88"/>
         <source>Note</source>
-        <translation>Lưu ý</translation>
+        <translation>Lưu Ý</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="187"/>
@@ -710,7 +710,7 @@
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="92"/>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="134"/>
         <source>Value out of range</source>
-        <translation>Giá trị nằm ngoài phạm vi</translation>
+        <translation>Giá trị ngoài phạm vi</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="152"/>
@@ -720,12 +720,12 @@
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="172"/>
         <source>Block Confirmations</source>
-        <translation>Số lần xác nhận khối</translation>
+        <translation>SỐ XÁC NHẬN KHỐI</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="207"/>
         <source>0 Confirmations</source>
-        <translation>0 lượt xác nhận</translation>
+        <translation>0 Xác nhận</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="227"/>
@@ -767,7 +767,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
         <source>Received transactions will periodically be sent to this address.</source>
-        <translation>Các giao dịch nhận được sẽ được gửi định kỳ đến địa chỉ này.</translation>
+        <translation>Các giao dịch đã nhận sẽ được gửi định kỳ đến địa chỉ này.</translation>
     </message>
 </context>
 <context>
@@ -775,7 +775,7 @@
     <message>
         <location filename="../qml/NewsMainScreen.qml" line="56"/>
         <source>No feeds available</source>
-        <translation>Không có nguồn cấp dữ liệu nào</translation>
+        <translation>KHÔNG CÓ Nguồn cấp dữ liệu nào</translation>
     </message>
 </context>
 <context>
@@ -796,7 +796,7 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
         <source>Seeds</source>
-        <translation>Hạt giống</translation>
+        <translation>Hạt Giống</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="179"/>
@@ -806,12 +806,12 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="210"/>
         <source>Upload Speed</source>
-        <translation>Tốc độ tải lên</translation>
+        <translation>TỐC ĐỘ TẢI LÊN</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="301"/>
         <source>Download Speed</source>
-        <translation>Tốc độ tải xuống</translation>
+        <translation>TỐC ĐỘ TẢI XUỐNG</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="406"/>
@@ -822,7 +822,7 @@
         <location filename="../qml/NodeBandwidthScreen.qml" line="252"/>
         <location filename="../qml/NodeBandwidthScreen.qml" line="343"/>
         <source>Unlimited</source>
-        <translation>Không giới hạn</translation>
+        <translation>KHÔNG GIỚI HẠN</translation>
     </message>
 </context>
 <context>
@@ -830,7 +830,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="41"/>
         <source>NODE IP BANLIST</source>
-        <translation>DANH SÁCH CÁC ĐỊA CHỈ IP BỊ CHẶN CỦA NODE</translation>
+        <translation>DANH SÁCH IP BỊ CHẶN</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="71"/>
@@ -845,7 +845,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="133"/>
         <source>DNS Banlist</source>
-        <translation>Danh sách chặn DNS</translation>
+        <translation>DANH SÁCH CHẶN DNS</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="145"/>
@@ -870,12 +870,11 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>Phòng Nghiên cứu Monero (MRL) đã quyết định khuyến nghị tất cả các nhà điều hành nút Monero kích hoạt danh sách chặn các địa chỉ IP của các nút nghi là nút gián điệp. Các nút gián điệp này có thể làm giảm mức độ bảo mật của người dùng Monero.
+        <translation>Phòng Thí nghiệm Nghiên cứu Monero (MRL) đã quyết định khuyến nghị tất cả các nhà điều hành Nodo Monero kích hoạt danh sách chặn các địa chỉ IP của các Nodo nghi là Nodo gián điệp. Các Nodo gián điệp có thể làm giảm mức độ riêng tư của người dùng Monero.
 
-Việc chặn các địa chỉ IP theo mặc định là khả thi về mặt kỹ thuật, nhưng điều này sẽ tạo tiền lệ cho việc chặn địa chỉ IP thông qua một quy trình ra quyết định không phi tập trung. MRL đã quyết định yêu cầu các nhà điều hành nút chặn các địa chỉ IP này một cách tự nguyện thay vì theo mặc định. Chúng tôi khuyến nghị kích hoạt tất cả các danh sách chặn cho đến khi tìm được giải pháp lâu dài hơn.
+Việc chặn các địa chỉ IP theo mặc định là khả thi về mặt kỹ thuật, nhưng điều này sẽ tạo tiền lệ cho việc chặn địa chỉ IP thông qua một quy trình ra quyết định không phi tập trung. MRL đã quyết định yêu cầu các nhà điều hành Nodo chặn các địa chỉ IP này một cách tự nguyện thay vì theo mặc định. Chúng tôi khuyến nghị kích hoạt tất cả các danh sách chặn cho đến khi tìm được giải pháp lâu dài hơn.
 
-Thông tin chi tiết về vấn đề này và các câu hỏi thường gặp (FAQ) có thể được tìm thấy trên kho lưu trữ chính thức của Monero:
-https://github.com/monero-project/meta/issues/1124</translation>
+Thông tin chi tiết về vấn đề này và các câu hỏi thường gặp (FAQ) có thể được tìm thấy trên kho lưu trữ chính thức của Monero: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -893,7 +892,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>Kích hoạt RPC ẩn bằng cách chọn NODE &gt; TOR &gt; Chuyển toàn bộ qua Tor, để ẩn danh hoàn toàn cho Monero Daemon.</translation>
+        <translation>Kích hoạt tính năng “Hidden RPC” với tùy chọn “NODE &gt; TOR &gt; Route All Through Tor” để ẩn danh hoàn toàn cho Monero Daemon.</translation>
     </message>
 </context>
 <context>
@@ -961,7 +960,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password.</source>
-        <translation>Yêu cầu người dùng nhập tên người dùng và mật khẩu khi truy cập ví.</translation>
+        <translation>Yêu cầu ví nhập Tên người dùng và Mật khẩu.</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="146"/>
@@ -971,7 +970,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="161"/>
         <source>Password</source>
-        <translation>Mật khẩu</translation>
+        <translation>Mật Khẩu</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="202"/>
@@ -994,12 +993,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="156"/>
         <source>Route All Through Tor</source>
-        <translation>Đi qua toàn bộ Tor</translation>
+        <translation>ĐI QUA TOÀN BỘ Tor</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
         <source>Route all data including blockchain sync through Tor.</source>
-        <translation>Chuyển hướng toàn bộ dữ liệu, bao gồm cả quá trình đồng bộ hóa blockchain, qua Tor.</translation>
+        <translation>Chuyển hướng TOÀN BỘ DỮ LIỆU, bao gồm cả quá trình đồng bộ hóa blockchain, qua Tor.</translation>
     </message>
     <message>
         <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
@@ -1281,7 +1280,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="61"/>
         <source>Australian Dollar</source>
-        <translation>Đồng đô la Úc</translation>
+        <translation>Đô la Úc</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="62"/>
@@ -1296,12 +1295,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="64"/>
         <source>Bahraini Dinar</source>
-        <translation>Đồng dinar Bahrain</translation>
+        <translation>Đồng Dinar Bahrain</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="65"/>
         <source>Brazilian Real</source>
-        <translation>Real Brazil</translation>
+        <translation>Rúp Brazil</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="66"/>
@@ -1311,7 +1310,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="67"/>
         <source>Canadian Dollar</source>
-        <translation>Đồng đô la Canada</translation>
+        <translation>Đô la Canada</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="68"/>
@@ -1326,12 +1325,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="70"/>
         <source>Chinese Yuan</source>
-        <translation>Nhân dân tệ Trung Quốc</translation>
+        <translation>NHÂN DÂN TỆ TRUNG QUỐC</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="71"/>
         <source>Czech Koruna</source>
-        <translation>Cộng hòa Séc Koruna</translation>
+        <translation>Crown Séc</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="72"/>
@@ -1361,7 +1360,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="77"/>
         <source>Hong Kong Dollar</source>
-        <translation>Đồng đô la Hồng Kông</translation>
+        <translation>Đồng Hồng Kông</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="78"/>
@@ -1396,7 +1395,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="84"/>
         <source>Kuwaiti Dinar</source>
-        <translation>Đồng dinar Kuwait</translation>
+        <translation>Đồng Dinar Kuwait</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="85"/>
@@ -1421,7 +1420,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="89"/>
         <source>Malaysian Ringgit</source>
-        <translation>Ringgit Malaysia</translation>
+        <translation>RM</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="90"/>
@@ -1486,17 +1485,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="102"/>
         <source>New Taiwan Dollar</source>
-        <translation>Đồng Đài Loan mới</translation>
+        <translation>Đồng Đài Loan Mới</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="103"/>
         <source>United States Dollar</source>
-        <translation>Đồng đô la Mỹ</translation>
+        <translation>Đô la Mỹ</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="104"/>
         <source>Ukrainian Hryvnia</source>
-        <translation>Hryvnia Ukraine</translation>
+        <translation>Đồng Hryvnia của Ukraine</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="105"/>
@@ -1536,19 +1535,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>Vui lòng đặt Mật khẩu quản trị. Mật khẩu quản trị phải có ít nhất 8 ký tự, bao gồm cả chữ hoa và chữ thường, số và một ký tự đặc biệt.
-
-Mật khẩu quản trị được sử dụng để kết nối từ xa với Nodo qua SSH. Bạn có thể thay đổi mật khẩu này sau này tại mục THIẾT BỊ &gt; HỆ THỐNG &gt; QUẢN TRỊ &amp; SSH.</translation>
+        <translation>Vui lòng đặt Mật khẩu quản trị. Mật khẩu quản trị phải có ít nhất 8 ký tự, bao gồm cả chữ hoa và chữ thường, số và một ký tự đặc biệt. Mật khẩu quản trị được sử dụng để kết nối từ xa với Nodo qua SSH. Bạn có thể thay đổi mật khẩu này sau này tại mục THIẾT BỊ &gt; HỆ THỐNG &gt; QUẢN TRỊ &amp; SSH.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
         <source>New Admin Password</source>
-        <translation>Mật khẩu quản trị mới</translation>
+        <translation>Mật Khẩu Quản Trị Mới</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="207"/>
         <source>Re-enter Admin Password</source>
-        <translation>Nhập lại mật khẩu quản trị viên</translation>
+        <translation>Nhập lại Mật khẩu Quản trị viên</translation>
     </message>
 </context>
 <context>
@@ -1556,7 +1553,7 @@ Mật khẩu quản trị được sử dụng để kết nối từ xa với N
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="31"/>
         <source>Enable All Banlists</source>
-        <translation>Kích hoạt tất cả các danh sách cấm</translation>
+        <translation>Kích Hoạt Tất Cả Danh Sách Cấm</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="54"/>
@@ -1576,12 +1573,11 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>Phòng Nghiên cứu Monero (MRL) đã quyết định khuyến nghị tất cả các nhà điều hành nút Monero kích hoạt danh sách chặn các địa chỉ IP của các nút nghi là nút gián điệp. Các nút gián điệp này có thể làm giảm mức độ bảo mật của người dùng Monero.
+        <translation>Phòng Thí nghiệm Nghiên cứu Monero (MRL) đã quyết định khuyến nghị tất cả các nhà điều hành Nodo Monero kích hoạt danh sách chặn các địa chỉ IP của các Nodo nghi là Nodo gián điệp. Các Nodo gián điệp có thể làm giảm mức độ riêng tư của người dùng Monero.
 
-Việc chặn các địa chỉ IP theo mặc định là khả thi về mặt kỹ thuật, nhưng điều này sẽ tạo tiền lệ cho việc chặn địa chỉ IP thông qua một quy trình ra quyết định không phi tập trung. MRL đã quyết định yêu cầu các nhà điều hành nút chặn các địa chỉ IP này một cách tự nguyện thay vì theo mặc định. Chúng tôi khuyến nghị kích hoạt tất cả các danh sách chặn cho đến khi tìm được giải pháp lâu dài hơn.
+Việc chặn các địa chỉ IP theo mặc định là khả thi về mặt kỹ thuật, nhưng điều này sẽ tạo tiền lệ cho việc chặn địa chỉ IP thông qua một quy trình ra quyết định không phi tập trung. MRL đã quyết định yêu cầu các nhà điều hành Nodo chặn các địa chỉ IP này một cách tự nguyện thay vì theo mặc định. Chúng tôi khuyến nghị kích hoạt tất cả các danh sách chặn cho đến khi tìm được giải pháp lâu dài hơn.
 
-Thông tin chi tiết về vấn đề này và các câu hỏi thường gặp (FAQ) có thể được tìm thấy trên kho lưu trữ chính thức của Monero:
-https://github.com/monero-project/meta/issues/1124</translation>
+Thông tin chi tiết về vấn đề này và các câu hỏi thường gặp (FAQ) có thể được tìm thấy trên kho lưu trữ chính thức của Monero: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -1591,19 +1587,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>Vui lòng thiết lập mã PIN khóa gồm 6 chữ số. Mã PIN khóa được sử dụng để mở khóa thiết bị.
-
-Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; HỆ THỐNG &gt; CÀI ĐẶT PIN.</translation>
+        <translation>Vui lòng thiết lập mã PIN Khóa gồm 6 chữ số. Mã PIN Khóa được sử dụng để mở khóa thiết bị. Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; HỆ THỐNG &gt; CÀI ĐẶT PIN.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
         <source>New Lock PIN</source>
-        <translation>Mã PIN khóa mới</translation>
+        <translation>MÃ PIN KHÓA MỚI</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="105"/>
         <source>Re-enter Lock PIN</source>
-        <translation>Nhập lại mã PIN khóa</translation>
+        <translation>Nhập lại mã PIN Khóa</translation>
     </message>
 </context>
 <context>
@@ -1624,12 +1618,12 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="126"/>
         <source>NODE</source>
-        <translation>NODE</translation>
+        <translation>NODO</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="153"/>
         <source>MONEROPAY</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="139"/>
@@ -1647,17 +1641,17 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="66"/>
         <source>Lock with PIN</source>
-        <translation>Khóa bằng mã PIN</translation>
+        <translation>Khóa bằng PIN</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="109"/>
         <source>Lock after</source>
-        <translation>Khóa lại sau khi</translation>
+        <translation>Khóa sau</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="138"/>
         <source>minutes</source>
-        <translation>phút</translation>
+        <translation>Phút</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="158"/>
@@ -1667,7 +1661,7 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="171"/>
         <source>New Lock PIN</source>
-        <translation>Mã PIN khóa mới</translation>
+        <translation>MÃ PIN KHÓA MỚI</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="212"/>
@@ -1685,12 +1679,12 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="73"/>
         <source>Incorrect PIN</source>
-        <translation>Mã PIN không chính xác</translation>
+        <translation>MÃ PIN SAI</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="27"/>
         <source>Enter PIN</source>
-        <translation>Nhập mã PIN</translation>
+        <translation>Nhập PIN</translation>
     </message>
 </context>
 <context>
@@ -1781,7 +1775,7 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoMessages.qml" line="69"/>
         <source>Subnet Mask</source>
-        <translation>Mặt nạ mạng con</translation>
+        <translation>Mặt Nạ Mạng Con</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="70"/>
@@ -1796,7 +1790,7 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoMessages.qml" line="72"/>
         <source>Device Speed</source>
-        <translation>Tốc độ thiết bị</translation>
+        <translation>TỐC ĐỘ THIẾT BỊ</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="73"/>
@@ -1806,27 +1800,27 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoMessages.qml" line="74"/>
         <source>Security Type</source>
-        <translation>Loại bảo mật</translation>
+        <translation>Loại Bảo Mật</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="75"/>
         <source>Frequency</source>
-        <translation>Tần số</translation>
+        <translation>Tần Số</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="76"/>
         <source>Password</source>
-        <translation>Mật khẩu</translation>
+        <translation>Mật Khẩu</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="77"/>
         <source>Current Network</source>
-        <translation>Mạng hiện tại</translation>
+        <translation>Mạng Hiện Tại</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="78"/>
         <source>Available Networks</source>
-        <translation>Các mạng có sẵn</translation>
+        <translation>Các Mạng Có Sẵn</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="79"/>
@@ -1837,7 +1831,7 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
         <location filename="../qml/NodoMessages.qml" line="81"/>
         <location filename="../qml/NodoMessages.qml" line="120"/>
         <source>Ethernet cable disconnected!</source>
-        <translation>Cáp Ethernet đã bị ngắt kết nối!</translation>
+        <translation>Cáp Ethernet đã ngắt kết nối!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="84"/>
@@ -1847,22 +1841,22 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoMessages.qml" line="85"/>
         <source>New PIN is set</source>
-        <translation>Mã PIN mới đã được thiết lập</translation>
+        <translation>MÃ PIN MỚI ĐÃ ĐƯỢC THIẾT LẬP</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="86"/>
         <source>PIN codes do not match.</source>
-        <translation>Mã PIN không khớp.</translation>
+        <translation>MÃ PIN KHÔNG KHỚP.</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="87"/>
         <source>Failed to change password</source>
-        <translation>Không thể thay đổi mật khẩu</translation>
+        <translation>KHÔNG THỂ THAY ĐỔI MẬT KHẨU</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="88"/>
         <source>Password changed successfully</source>
-        <translation>Đã thay đổi mật khẩu thành công</translation>
+        <translation>Mật khẩu đã được thay đổi thành công</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="89"/>
@@ -1882,7 +1876,7 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoMessages.qml" line="122"/>
         <source>New PIN is set.</source>
-        <translation>Mã PIN mới đã được thiết lập.</translation>
+        <translation>MÃ PIN MỚI ĐÃ ĐƯỢC THIẾT LẬP.</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="123"/>
@@ -1897,13 +1891,13 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoMessages.qml" line="152"/>
         <source>Stopping</source>
-        <translation>Dừng lại</translation>
+        <translation>DỪNG LẠI</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="80"/>
         <location filename="../qml/NodoMessages.qml" line="119"/>
         <source>No network device found!</source>
-        <translation>Không tìm thấy thiết bị mạng nào!</translation>
+        <translation>KHÔNG TÌM THẤY THIẾT BỊ MẠNG NÀO!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="83"/>
@@ -1913,32 +1907,32 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoMessages.qml" line="91"/>
         <source>Blockchain storage not found!</source>
-        <translation>Không tìm thấy bộ nhớ blockchain!</translation>
+        <translation>KHÔNG TÌM THẤY BỘ NHỚ BLOCKCHAIN!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="92"/>
         <source>New blockchain storage found!</source>
-        <translation>Đã phát hiện ra một hệ thống lưu trữ blockchain mới!</translation>
+        <translation>ĐÃ PHÁT HIỆN RA MỘT HỆ THỐNG LƯU TRỮ BLOCKCHAIN MỚI!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="113"/>
         <source>No Error</source>
-        <translation>Không có lỗi</translation>
+        <translation>KHÔNG CÓ LỖI</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="114"/>
         <source>Restarting tor service failed!</source>
-        <translation>Không thể khởi động lại dịch vụ Tor!</translation>
+        <translation>KHÔNG THỂ KHỞI ĐỘNG LẠI DỊCH VỤ Tor!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="115"/>
         <source>Restarting monerod service failed!</source>
-        <translation>Không thể khởi động lại dịch vụ monerod!</translation>
+        <translation>KHÔNG THỂ KHỞI ĐỘNG LẠI DỊCH VỤ monerod!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="116"/>
         <source>Connection to Network Manager service failed!</source>
-        <translation>Không thể kết nối với dịch vụ Network Manager!</translation>
+        <translation>Kết nối với Dịch vụ Network Manager thất bại!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="117"/>
@@ -1948,7 +1942,7 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoMessages.qml" line="118"/>
         <source>IP couldn't be read!</source>
-        <translation>Không thể đọc được địa chỉ IP!</translation>
+        <translation>KHÔNG THỂ ĐỌC ĐƯỢC ĐỊA CHỈ IP!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="121"/>
@@ -1963,7 +1957,7 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoMessages.qml" line="135"/>
         <source>Waiting</source>
-        <translation>Chờ đợi</translation>
+        <translation>Chờ Đợi</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="136"/>
@@ -1973,12 +1967,12 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoMessages.qml" line="137"/>
         <source>No Internet</source>
-        <translation>Không có Internet</translation>
+        <translation>KHÔNG CÓ Internet</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="138"/>
         <source>Disconnected</source>
-        <translation>Bị ngắt kết nối</translation>
+        <translation>Bị Ngắt Kết Nối</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="149"/>
@@ -1988,7 +1982,7 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoMessages.qml" line="150"/>
         <source>Inactive</source>
-        <translation>Không hoạt động</translation>
+        <translation>KHÔNG HOẠT ĐỘNG</translation>
     </message>
 </context>
 <context>
@@ -2015,12 +2009,12 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
         <location filename="../qml/NodoStatusScreen.qml" line="96"/>
         <location filename="../qml/NodoStatusScreen.qml" line="319"/>
         <source>Update available</source>
-        <translation>Có bản cập nhật</translation>
+        <translation>CÓ BẢN CẬP NHẬT</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="258"/>
         <source>Version</source>
-        <translation>Phiên bản</translation>
+        <translation>Phiên Bản</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="318"/>
@@ -2041,12 +2035,12 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="246"/>
         <source>Height</source>
-        <translation>Chiều cao</translation>
+        <translation>Chiều Cao</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="270"/>
         <source>Seeds</source>
-        <translation>Hạt giống</translation>
+        <translation>Hạt Giống</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="282"/>
@@ -2176,7 +2170,7 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoTimezones.qml" line="6"/>
         <source>(UTC +00:00) Greenwich Mean Time (GMT)</source>
-        <translation>(UTC +00:00) Giờ Trung bình Greenwich (GMT)</translation>
+        <translation>(UTC +00:00) Giờ Trung Bình Greenwich (GMT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="7"/>
@@ -2191,17 +2185,17 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoTimezones.qml" line="9"/>
         <source>(UTC +03:00) Moscow Standard Time (MSK)</source>
-        <translation>(UTC +03:00) Giờ chuẩn Moscow (MSK)</translation>
+        <translation>(UTC +03:00) Giờ Chuẩn Moscow (MSK)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="10"/>
         <source>(UTC +03:30) Iran Standard Time (IRST)</source>
-        <translation>(UTC +03:30) Giờ chuẩn Iran (IRST)</translation>
+        <translation>(UTC +03:30) Giờ Chuẩn Iran (IRST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="11"/>
         <source>(UTC +04:00) Gulf Standard Time (GST)</source>
-        <translation>(UTC +04:00) Giờ chuẩn Vùng Vịnh (GST)</translation>
+        <translation>(UTC +04:00) Giờ Chuẩn Vùng Vịnh (GST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="12"/>
@@ -2211,12 +2205,12 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoTimezones.qml" line="13"/>
         <source>(UTC +05:00) Pakistan Standard Time (PKT)</source>
-        <translation>(UTC +05:00) Giờ chuẩn Pakistan (PKT)</translation>
+        <translation>(UTC +05:00) Giờ Chuẩn Pakistan (PKT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="14"/>
         <source>(UTC +05:30) Indian Standard Time (IST)</source>
-        <translation>(UTC +05:30) Giờ chuẩn Ấn Độ (IST)</translation>
+        <translation>(UTC +05:30) Giờ Chuẩn Ấn Độ (IST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="15"/>
@@ -2226,7 +2220,7 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoTimezones.qml" line="16"/>
         <source>(UTC +06:00) Bangladesh Standard Time (BST)</source>
-        <translation>(UTC +06:00) Giờ chuẩn Bangladesh (BST)</translation>
+        <translation>(UTC +06:00) Giờ Chuẩn Bangladesh (BST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="17"/>
@@ -2241,32 +2235,32 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoTimezones.qml" line="19"/>
         <source>(UTC +08:00) China Standard Time (CST)</source>
-        <translation>(UTC +08:00) Giờ chuẩn Trung Quốc (CST)</translation>
+        <translation>(UTC +08:00) Giờ Chuẩn Trung Quốc (CST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="20"/>
         <source>(UTC +08:45) Australian Central Western Standard Time (ACWST)</source>
-        <translation>(UTC +08:45) Giờ chuẩn miền Trung-Tây Úc (ACWST)</translation>
+        <translation>(UTC +08:45) Giờ Chuẩn Miền Trung-Tây Úc (ACWST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="21"/>
         <source>(UTC +09:00) Japan Standard Time (JST)</source>
-        <translation>(UTC +09:00) Giờ chuẩn Nhật Bản (JST)</translation>
+        <translation>(UTC +09:00) Giờ Chuẩn Nhật Bản (JST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="22"/>
         <source>(UTC +09:30) Australian Central Standard Time (ACST)</source>
-        <translation>(UTC +09:30) Giờ chuẩn miền Trung Úc (ACST)</translation>
+        <translation>(UTC +09:30) Giờ Chuẩn Miền Trung Úc (ACST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="23"/>
         <source>(UTC +10:00) Australian Eastern Standard Time (AEST)</source>
-        <translation>(UTC +10:00) Giờ chuẩn miền Đông Úc (AEST)</translation>
+        <translation>(UTC +10:00) Giờ Chuẩn Miền Đông Úc (AEST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="24"/>
         <source>(UTC +10:30) Lord Howe Standard Time (LHST)</source>
-        <translation>(UTC +10:30) Giờ chuẩn Lord Howe (LHST)</translation>
+        <translation>(UTC +10:30) Giờ Chuẩn Lord Howe (LHST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="25"/>
@@ -2281,12 +2275,12 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoTimezones.qml" line="27"/>
         <source>(UTC +12:00) New Zealand Standard Time (NZST)</source>
-        <translation>(UTC +12:00) Giờ chuẩn New Zealand (NZST)</translation>
+        <translation>(UTC +12:00) Giờ Chuẩn New Zealand (NZST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="28"/>
         <source>(UTC +12:45) Chatham Standard Time (CHAST)</source>
-        <translation>(UTC +12:45) Giờ chuẩn Chatham (CHAST)</translation>
+        <translation>(UTC +12:45) Giờ Chuẩn Chatham (CHAST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="29"/>
@@ -2311,27 +2305,27 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoTimezones.qml" line="33"/>
         <source>(UTC -03:00) Amazon Standard Time (AMT)</source>
-        <translation>(UTC -03:00) Giờ chuẩn Amazon (AMT)</translation>
+        <translation>(UTC -03:00) Giờ Chuẩn Amazon (AMT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="34"/>
         <source>(UTC -03:30) Newfoundland Standard Time (NST)</source>
-        <translation>(UTC -03:30) Giờ chuẩn Newfoundland (NST)</translation>
+        <translation>(UTC -03:30) Giờ Chuẩn Newfoundland (NST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="35"/>
         <source>(UTC -04:00) Atlantic Standard Time (AST)</source>
-        <translation>(UTC -04:00) Giờ chuẩn Đại Tây Dương (AST)</translation>
+        <translation>(UTC -04:00) Giờ Chuẩn Đại Tây Dương (AST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="36"/>
         <source>(UTC -04:30) Venezuelan Standard Time (VET)</source>
-        <translation>(UTC -04:30) Giờ chuẩn Venezuela (VET)</translation>
+        <translation>(UTC -04:30) Giờ Chuẩn Venezuela (VET)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="37"/>
         <source>(UTC -05:00) Eastern Standard Time (EST)</source>
-        <translation>(UTC -05:00) Giờ chuẩn miền Đông (EST)</translation>
+        <translation>(UTC -05:00) Giờ Chuẩn Miền Đông (EST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="38"/>
@@ -2341,27 +2335,27 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
     <message>
         <location filename="../qml/NodoTimezones.qml" line="39"/>
         <source>(UTC -07:00) Mountain Standard Time (MST)</source>
-        <translation>(UTC -07:00) Giờ chuẩn vùng núi (MST)</translation>
+        <translation>(UTC -07:00) Giờ Chuẩn Vùng Núi (MST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="40"/>
         <source>(UTC -08:00) Pacific Standard Time (PST)</source>
-        <translation>(UTC -08:00) Giờ chuẩn Thái Bình Dương (PST)</translation>
+        <translation>(UTC -08:00) Giờ Chuẩn Thái Bình Dương (PST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="41"/>
         <source>(UTC -09:00) Alaska Standard Time (AKST)</source>
-        <translation>(UTC -09:00) Giờ chuẩn Alaska (AKST)</translation>
+        <translation>(UTC -09:00) Giờ Chuẩn Alaska (AKST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="42"/>
         <source>(UTC -10:00) Hawaii-Aleutian Standard Time (HAST)</source>
-        <translation>(UTC -10:00) Giờ chuẩn Hawaii-Aleutian (HAST)</translation>
+        <translation>(UTC -10:00) Giờ Chuẩn Hawaii-Aleutian (HAST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="43"/>
         <source>(UTC -11:00) Samoa Standard Time (SST)</source>
-        <translation>(UTC -11:00) Giờ chuẩn Samoa (SST)</translation>
+        <translation>(UTC -11:00) Giờ Chuẩn Samoa (SST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="44"/>
@@ -2385,8 +2379,7 @@ Bạn có thể thay đổi mã PIN này sau này tại mục THIẾT BỊ &gt; 
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>Sẽ tắt máy sau 5 giây.
-Nhả nút để hủy.</translation>
+        <translation>SẼ TẮT MÁY SAU 5 GIÂY. NHẢ NÚT ĐỂ HỦY.</translation>
     </message>
 </context>
 </TS>

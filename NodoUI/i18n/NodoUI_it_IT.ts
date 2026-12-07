@@ -24,17 +24,17 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Digital Clock</source>
-        <translation>Orologio digitale</translation>
+        <translation>Orologio Digitale</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="105"/>
         <source>Flip Display</source>
-        <translation>Display ribaltabile</translation>
+        <translation>Display Ribaltabile</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="175"/>
         <source>Sync Dot</source>
-        <translation>Sync Dot</translation>
+        <translation>Sincronizza Punto</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -58,7 +58,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Classic</source>
-        <translation>Orologio analogico classico</translation>
+        <translation>Orologio Analogico Classico</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -74,7 +74,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Display Off</source>
-        <translation>Schermo spento</translation>
+        <translation>Schermo Spento</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -107,7 +107,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="380"/>
         <source>24-Hour Time</source>
-        <translation>Formato 24 ore</translation>
+        <translation>Formato 24 Ore</translation>
     </message>
     <message>
         <source>24h Time</source>
@@ -116,7 +116,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
         <source>Time Zone</source>
-        <translation>Fuso orario</translation>
+        <translation>Fuso Orario</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="474"/>
@@ -218,7 +218,7 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="168"/>
         <source>CHANGE ADMIN PASSWORD</source>
-        <translation>MODIFICA DELLA PASSWORD AMMINISTRATIVA</translation>
+        <translation>CAMBIA PASSWORD AMMINISTRATORE</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="292"/>
@@ -228,12 +228,12 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="226"/>
         <source>New Password</source>
-        <translation>Nuova password</translation>
+        <translation>Nuova Password</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="265"/>
         <source>Re-enter New Password</source>
-        <translation>Inserisci nuovamente la nuova password</translation>
+        <translation>Re-inserisci Nuova Password</translation>
     </message>
 </context>
 <context>
@@ -249,7 +249,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
-        <translation>Spegnimento sicuro</translation>
+        <translation>Spegnimento Sicuro</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="28"/>
@@ -269,7 +269,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="72"/>
         <source>Change Admin Password and toggle SSH</source>
-        <translation>Modifica della password amministratore e attivazione/disattivazione di SSH</translation>
+        <translation>Modifica Password Amministratore e attiva/disattiva SSH</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
@@ -293,12 +293,12 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="127"/>
         <source>Safe Restart</source>
-        <translation>Ripartenza in sicurezza</translation>
+        <translation>Ripartenza in Sicurezza</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="135"/>
         <source>SHUTDOWN</source>
-        <translation>ARRESTO</translation>
+        <translation>CHIUSURA</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="165"/>
@@ -309,7 +309,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="187"/>
         <source>Access recovery options</source>
-        <translation>Accedi alle opzioni di ripristino</translation>
+        <translation>Accedi alle Opzioni di Ripristino</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="255"/>
@@ -329,7 +329,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="343"/>
         <source>Reset all settings to Factory defaults.</source>
-        <translation>Ripristina tutte le impostazioni ai valori predefiniti di fabbrica.</translation>
+        <translation>Ripristina tutte le impostazioni ai Valori predefiniti di fabbrica.</translation>
     </message>
     <message>
         <source>Attempts to fix filesystem errors without deleting data.</source>
@@ -347,7 +347,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
         <source>Factory Reset</source>
-        <translation>Ripristino delle impostazioni di fabbrica</translation>
+        <translation>Ripristino di fabbrica</translation>
     </message>
     <message>
         <source>Reset all settings back to Factory defaults.</source>
@@ -370,7 +370,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
         <source>Force Updates, if found, this button will stay greyed out during the update process.</source>
-        <translation>Forza aggiornamenti: se sono presenti, questo pulsante rimarrà disattivato durante il processo di aggiornamento.</translation>
+        <translation>Forza Aggiornamenti: se presenti, questo pulsante rimarrà disattivato durante il processo di aggiornamento.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="54"/>
@@ -385,7 +385,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
         <source>Monero Daemon</source>
-        <translation>Daemon Monero</translation>
+        <translation>Monero Daemon</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
@@ -426,7 +426,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="76"/>
         <source>RESCAN</source>
-        <translation>RISCANALIZZAZIONE</translation>
+        <translation>RISCAN</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="102"/>
@@ -471,7 +471,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="180"/>
         <source>On your Light Wallet, enter a URL as Server Address. If your Light Wallet does not support wallet creation requests, manually add it below.</source>
-        <translation>Nel tuo Light Wallet, inserisci un URL come indirizzo del server. Se il tuo Light Wallet non supporta le richieste di creazione di portafogli, aggiungilo manualmente qui sotto.</translation>
+        <translation>Nel tuo Light Wallet, inserisci un URL come indirizzo del server. Se il tuo Light Wallet non supporta le richieste di creazione del portafoglio, aggiungilo manualmente qui sotto.</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="194"/>
@@ -482,12 +482,12 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="224"/>
         <source>Private View Key</source>
-        <translation>Codice per l'anteprima privata</translation>
+        <translation>Codice Anteprima Privata</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="265"/>
         <source>Adding wallets is not possible while the Monero Daemon is not synchronized.</source>
-        <translation>Non è possibile aggiungere portafogli finché il daemon di Monero non è sincronizzato.</translation>
+        <translation>Non è possibile aggiungere portafogli finché il Monero Daemon non è sincronizzato.</translation>
     </message>
 </context>
 <context>
@@ -725,7 +725,7 @@
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="207"/>
         <source>0 Confirmations</source>
-        <translation>0 conferme</translation>
+        <translation>0 Conferme</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="227"/>
@@ -806,17 +806,17 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="210"/>
         <source>Upload Speed</source>
-        <translation>Velocità di upload</translation>
+        <translation>Velocità di Upload</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="301"/>
         <source>Download Speed</source>
-        <translation>Velocità di download</translation>
+        <translation>Velocità di Download</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="406"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Il daemon di Monero si riavvierà per applicare le modifiche.</translation>
+        <translation>Il Monero Daemon si riavvierà per applicare le modifiche.</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="252"/>
@@ -830,7 +830,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="41"/>
         <source>NODE IP BANLIST</source>
-        <translation>LISTA DEI NODI CON IP BLOCCATI</translation>
+        <translation>LISTA NODI IP BLOCCATI</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="71"/>
@@ -860,7 +860,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="184"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Il daemon di Monero si riavvierà per applicare le modifiche.</translation>
+        <translation>Il Monero Daemon si riavvierà per applicare le modifiche.</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="199"/>
@@ -872,10 +872,9 @@ More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
         <translation>Il Monero Research Lab (MRL) ha deciso di raccomandare a tutti gli operatori di nodi Monero di attivare una lista di blocco contenente gli indirizzi IP dei nodi sospettati di essere “spia”. Questi nodi “spia” possono compromettere la privacy degli utenti di Monero.
 
-Il blocco predefinito di questi indirizzi IP è tecnicamente possibile, ma creerebbe un precedente di blocco degli indirizzi IP tramite un processo decisionale non decentralizzato. L’MRL ha deciso di chiedere agli operatori dei nodi di bloccare questi indirizzi IP su base volontaria anziché in modo predefinito. Raccomandiamo di abilitare tutti gli elenchi di blocco fino a quando non sarà possibile trovare una soluzione più definitiva.
+Il blocco predefinito di questi indirizzi IP è tecnicamente possibile, ma creerebbe un precedente di blocco degli indirizzi IP tramite un processo decisionale non decentralizzato. L’MRL ha deciso di chiedere agli operatori dei nodi di bloccare questi indirizzi IP su base volontaria anziché in modo predefinito. Raccomandiamo di abilitare tutte le liste di blocco fino a quando non sarà possibile trovare una soluzione più definitiva.
 
-Maggiori informazioni su questo argomento e le domande frequenti sono disponibili sul repository ufficiale di Monero:
-https://github.com/monero-project/meta/issues/1124</translation>
+Maggiori informazioni su questo argomento e le domande frequenti sono disponibili sul repository ufficiale di Monero: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -893,7 +892,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>Abilita "Hidden RPC" con NODE &gt; TOR &gt; "Route All Through Tor" per rendere completamente anonimo il daemon di Monero.</translation>
+        <translation>Abilita "Hidden RPC" con NODO &gt; TOR &gt; "Route All Through Tor" per rendere completamente anonimo il Monero Daemon.</translation>
     </message>
 </context>
 <context>
@@ -961,7 +960,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password.</source>
-        <translation>Richiedere l'inserimento di nome utente e password per accedere ai portafogli.</translation>
+        <translation>Richiedi l'inserimento di Nome utente e Password per accedere ai portafogli.</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="146"/>
@@ -976,7 +975,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="202"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Il daemon di Monero si riavvierà per applicare le modifiche.</translation>
+        <translation>Il Monero Daemon si riavvierà per applicare le modifiche.</translation>
     </message>
 </context>
 <context>
@@ -994,7 +993,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="156"/>
         <source>Route All Through Tor</source>
-        <translation>Percorso attraverso Tor</translation>
+        <translation>Percorso Attraverso Tor</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
@@ -1281,7 +1280,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="61"/>
         <source>Australian Dollar</source>
-        <translation>Dollaro australiano</translation>
+        <translation>Dollaro Australiano</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="62"/>
@@ -1301,7 +1300,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="65"/>
         <source>Brazilian Real</source>
-        <translation>Real brasiliano</translation>
+        <translation>Real Brasiliano</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="66"/>
@@ -1311,12 +1310,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="67"/>
         <source>Canadian Dollar</source>
-        <translation>Dollaro canadese</translation>
+        <translation>Dollaro Canadese</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="68"/>
         <source>Swiss Franc</source>
-        <translation>Franco svizzero</translation>
+        <translation>Franco Svizzero</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="69"/>
@@ -1326,17 +1325,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="70"/>
         <source>Chinese Yuan</source>
-        <translation>Yuan cinese</translation>
+        <translation>Yuan Cinese</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="71"/>
         <source>Czech Koruna</source>
-        <translation>Corona ceca</translation>
+        <translation>Corona Ceca</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="72"/>
         <source>Danish Krone</source>
-        <translation>Corona danese</translation>
+        <translation>Corona Danese</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="73"/>
@@ -1351,12 +1350,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="75"/>
         <source>British Pound Sterling</source>
-        <translation>Sterlina britannica</translation>
+        <translation>Sterlina Britannica</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="76"/>
         <source>Georgian Lari</source>
-        <translation>Lari georgiano</translation>
+        <translation>Lari Georgiano</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="77"/>
@@ -1366,22 +1365,22 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="78"/>
         <source>Hungarian Forint</source>
-        <translation>Forint ungherese</translation>
+        <translation>Forint Ungherese</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="79"/>
         <source>Indonesian Rupiah</source>
-        <translation>Rupia indonesiana</translation>
+        <translation>Rupia Indonesiana</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="80"/>
         <source>Israeli New Shekel</source>
-        <translation>Nuovo shekel israeliano</translation>
+        <translation>Nuovo Shekel Israeliano</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="81"/>
         <source>Indian Rupee</source>
-        <translation>Rupia indiana</translation>
+        <translation>Rupia Indiana</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="82"/>
@@ -1396,7 +1395,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="84"/>
         <source>Kuwaiti Dinar</source>
-        <translation>Dinar kuwaitiano</translation>
+        <translation>Dinar Kuwaitiano</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="85"/>
@@ -1416,7 +1415,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="88"/>
         <source>Mexican Peso</source>
-        <translation>Peso messicano</translation>
+        <translation>Peso Messicano</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="89"/>
@@ -1436,12 +1435,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="92"/>
         <source>New Zealand Dollar</source>
-        <translation>Dollaro neozelandese</translation>
+        <translation>Dollaro Neozelandese</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="93"/>
         <source>Philippine Peso</source>
-        <translation>Peso filippino</translation>
+        <translation>Peso Filippino</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="94"/>
@@ -1461,12 +1460,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="97"/>
         <source>Saudi Riyal</source>
-        <translation>Rial saudita</translation>
+        <translation>Rial Saudita</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="98"/>
         <source>Swedish Krona</source>
-        <translation>Corona svedese</translation>
+        <translation>Corona Svedese</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="99"/>
@@ -1481,7 +1480,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="101"/>
         <source>Turkish Lira</source>
-        <translation>Lira turca</translation>
+        <translation>Lira Turca</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="102"/>
@@ -1516,7 +1515,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="108"/>
         <source>Gold Ounce</source>
-        <translation>Oncia d'oro</translation>
+        <translation>Oncia d'Oro</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="109"/>
@@ -1536,19 +1535,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>Imposta la password di amministratore. La password di amministratore deve contenere almeno 8 caratteri, tra cui lettere maiuscole e minuscole, un numero e un carattere speciale.
-
-La password di amministratore viene utilizzata per connettersi in remoto a Nodo tramite SSH. È possibile modificarla in un secondo momento dalla sezione DISPOSITIVO &gt; SISTEMA &gt; AMMINISTRAZIONE E SSH.</translation>
+        <translation>Imposta la Password di Amministratore. La Password di Amministratore deve contenere almeno 8 caratteri, tra cui lettere maiuscole e minuscole, un numero e un carattere speciale. La Password di Amministratore viene utilizzata per connettersi in remoto a Nodo tramite SSH. È possibile modificarla in un secondo momento dalla sezione DISPOSITIVO &gt; SISTEMA &gt; AMMINISTRAZIONE E SSH.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
         <source>New Admin Password</source>
-        <translation>Nuova password amministratore</translation>
+        <translation>Nuova Password Amministratore</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="207"/>
         <source>Re-enter Admin Password</source>
-        <translation>Inserisci nuovamente la password di amministratore</translation>
+        <translation>Re-inserisci Password di Amministratore</translation>
     </message>
 </context>
 <context>
@@ -1556,7 +1553,7 @@ La password di amministratore viene utilizzata per connettersi in remoto a Nodo 
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="31"/>
         <source>Enable All Banlists</source>
-        <translation>Abilita tutte le liste di ban</translation>
+        <translation>Abilita tutte le Banlist</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="54"/>
@@ -1576,12 +1573,11 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>Il Monero Research Lab (MRL) ha deciso di raccomandare a tutti gli operatori di nodi Monero di attivare una lista di blocco contenente gli indirizzi IP dei nodi sospettati di essere “spia”. Questi nodi “spia” possono compromettere la privacy degli utenti di Monero.
+        <translation>Il Monero Research Lab (MRL) ha deciso di raccomandare a tutti gli operatori di nodi Monero di attivare una lista di blocco contenente gli indirizzi IP dei nodi sospettati di essere “spy node”. Questi nodi possono compromettere la privacy degli utenti di Monero.
 
-Il blocco predefinito di questi indirizzi IP è tecnicamente possibile, ma creerebbe un precedente di blocco degli indirizzi IP tramite un processo decisionale non decentralizzato. L’MRL ha deciso di chiedere agli operatori dei nodi di bloccare questi indirizzi IP su base volontaria anziché in modo predefinito. Raccomandiamo di abilitare tutti gli elenchi di blocco fino a quando non sarà possibile trovare una soluzione più definitiva.
+Il blocco predefinito di questi indirizzi IP è tecnicamente possibile, ma creerebbe un precedente di blocco degli indirizzi IP tramite un processo decisionale non decentralizzato. L’MRL ha deciso di chiedere agli operatori dei nodi di bloccare questi indirizzi IP su base volontaria anziché in modo predefinito. Raccomandiamo di abilitare tutte le liste di blocco fino a quando non sarà possibile trovare una soluzione più definitiva.
 
-Maggiori informazioni su questo argomento e le domande frequenti sono disponibili sul repository ufficiale di Monero:
-https://github.com/monero-project/meta/issues/1124</translation>
+Maggiori informazioni su questo argomento e le domande frequenti sono disponibili sul repository ufficiale di Monero: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -1591,19 +1587,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>Imposta il tuo PIN di blocco a 6 cifre. Il PIN di blocco serve per sbloccare il dispositivo.
-
-Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IMPOSTAZIONI PIN.</translation>
+        <translation>Imposta il tuo PIN di blocco a 6 cifre. Il PIN di blocco serve per sbloccare il dispositivo. Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IMPOSTAZIONI PIN.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
         <source>New Lock PIN</source>
-        <translation>Nuovo PIN del lucchetto</translation>
+        <translation>Nuovo PIN del Lucchetto</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="105"/>
         <source>Re-enter Lock PIN</source>
-        <translation>Inserisci nuovamente il PIN di blocco</translation>
+        <translation>Re-inserisci PIN di blocco</translation>
     </message>
 </context>
 <context>
@@ -1629,7 +1623,7 @@ Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IM
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="153"/>
         <source>MONEROPAY</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="139"/>
@@ -1662,12 +1656,12 @@ Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IM
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="158"/>
         <source>CHANGE LOCK PIN</source>
-        <translation>SOSTITUIRE IL PERNO DI BLOCCAGGIO</translation>
+        <translation>CAMBIARE IL PERNO DI BLOCCAGGIO</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="171"/>
         <source>New Lock PIN</source>
-        <translation>Nuovo PIN del lucchetto</translation>
+        <translation>Nuovo PIN del Lucchetto</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="212"/>
@@ -1801,12 +1795,12 @@ Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IM
     <message>
         <location filename="../qml/NodoMessages.qml" line="73"/>
         <source>Signal Strength</source>
-        <translation>Potenza del segnale</translation>
+        <translation>Potenza del Segnale</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="74"/>
         <source>Security Type</source>
-        <translation>Tipo di sicurezza</translation>
+        <translation>Tipo di Sicurezza</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="75"/>
@@ -1862,7 +1856,7 @@ Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IM
     <message>
         <location filename="../qml/NodoMessages.qml" line="88"/>
         <source>Password changed successfully</source>
-        <translation>La password è stata modificata con successo</translation>
+        <translation>La Password è stata modificata con successo</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="89"/>
@@ -1887,7 +1881,7 @@ Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IM
     <message>
         <location filename="../qml/NodoMessages.qml" line="123"/>
         <source>Password does not meet requirements.</source>
-        <translation>La password non soddisfa i requisiti.</translation>
+        <translation>La Password non soddisfa i requisiti.</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="151"/>
@@ -1913,12 +1907,12 @@ Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IM
     <message>
         <location filename="../qml/NodoMessages.qml" line="91"/>
         <source>Blockchain storage not found!</source>
-        <translation>Archiviazione blockchain non trovata!</translation>
+        <translation>Archiviazione Blockchain non trovata!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="92"/>
         <source>New blockchain storage found!</source>
-        <translation>Scoperto un nuovo sistema di archiviazione basato su blockchain!</translation>
+        <translation>Scoperto un nuovo sistema di archiviazione basato su Blockchain!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="113"/>
@@ -2015,7 +2009,7 @@ Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IM
         <location filename="../qml/NodoStatusScreen.qml" line="96"/>
         <location filename="../qml/NodoStatusScreen.qml" line="319"/>
         <source>Update available</source>
-        <translation>È disponibile un aggiornamento</translation>
+        <translation>Aggiornamento disponibile</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="258"/>
@@ -2036,7 +2030,7 @@ Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IM
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="219"/>
         <source>MONERO DAEMON</source>
-        <translation>MONERO DAEMON</translation>
+        <translation>Monero Daemon</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="246"/>
@@ -2139,7 +2133,7 @@ Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IM
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="121"/>
         <source>WAITING</source>
-        <translation>ATTESA</translation>
+        <translation>IN ATTESA</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="469"/>
@@ -2171,7 +2165,7 @@ Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IM
     <message>
         <location filename="../qml/NodoTimezones.qml" line="5"/>
         <source>(UTC +00:00) Coordinated Universal Time (UTC)</source>
-        <translation>(UTC +00:00) Tempo universale coordinato (UTC)</translation>
+        <translation>(UTC +00:00) Tempo Universale Coordinato (UTC)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="6"/>
@@ -2186,22 +2180,22 @@ Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IM
     <message>
         <location filename="../qml/NodoTimezones.qml" line="8"/>
         <source>(UTC +02:00) Eastern European Time (EET)</source>
-        <translation>(UTC +02:00) Ora dell'Europa orientale (EET)</translation>
+        <translation>(UTC +02:00) Ora dell'Europa Orientale (EET)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="9"/>
         <source>(UTC +03:00) Moscow Standard Time (MSK)</source>
-        <translation>(UTC +03:00) Ora standard di Mosca (MSK)</translation>
+        <translation>(UTC +03:00) Ora Standard di Mosca (MSK)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="10"/>
         <source>(UTC +03:30) Iran Standard Time (IRST)</source>
-        <translation>(UTC +03:30) Ora standard dell'Iran (IRST)</translation>
+        <translation>(UTC +03:30) Ora Standard dell'Iran (IRST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="11"/>
         <source>(UTC +04:00) Gulf Standard Time (GST)</source>
-        <translation>(UTC +04:00) Ora standard del Golfo (GST)</translation>
+        <translation>(UTC +04:00) Ora Standard del Golfo (GST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="12"/>
@@ -2211,12 +2205,12 @@ Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IM
     <message>
         <location filename="../qml/NodoTimezones.qml" line="13"/>
         <source>(UTC +05:00) Pakistan Standard Time (PKT)</source>
-        <translation>(UTC +05:00) Ora standard del Pakistan (PKT)</translation>
+        <translation>(UTC +05:00) Ora Standard del Pakistan (PKT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="14"/>
         <source>(UTC +05:30) Indian Standard Time (IST)</source>
-        <translation>(UTC +05:30) Ora standard indiana (IST)</translation>
+        <translation>(UTC +05:30) Ora Standard Indiana (IST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="15"/>
@@ -2226,7 +2220,7 @@ Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IM
     <message>
         <location filename="../qml/NodoTimezones.qml" line="16"/>
         <source>(UTC +06:00) Bangladesh Standard Time (BST)</source>
-        <translation>(UTC +06:00) Ora standard del Bangladesh (BST)</translation>
+        <translation>(UTC +06:00) Ora Standard del Bangladesh (BST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="17"/>
@@ -2241,32 +2235,32 @@ Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IM
     <message>
         <location filename="../qml/NodoTimezones.qml" line="19"/>
         <source>(UTC +08:00) China Standard Time (CST)</source>
-        <translation>(UTC +08:00) Ora standard cinese (CST)</translation>
+        <translation>(UTC +08:00) Ora Standard Cinese (CST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="20"/>
         <source>(UTC +08:45) Australian Central Western Standard Time (ACWST)</source>
-        <translation>(UTC +08:45) Ora standard dell'Australia centro-occidentale (ACWST)</translation>
+        <translation>(UTC +08:45) Ora Standard dell'Australia Centro-Occidentale (ACWST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="21"/>
         <source>(UTC +09:00) Japan Standard Time (JST)</source>
-        <translation>(UTC +09:00) Ora standard del Giappone (JST)</translation>
+        <translation>(UTC +09:00) Ora Standard del Giappone (JST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="22"/>
         <source>(UTC +09:30) Australian Central Standard Time (ACST)</source>
-        <translation>(UTC +09:30) Ora standard dell'Australia centrale (ACST)</translation>
+        <translation>(UTC +09:30) Ora Standard dell'Australia Centrale (ACST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="23"/>
         <source>(UTC +10:00) Australian Eastern Standard Time (AEST)</source>
-        <translation>(UTC +10:00) Ora standard dell'Australia orientale (AEST)</translation>
+        <translation>(UTC +10:00) Ora Standard dell'Australia Orientale (AEST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="24"/>
         <source>(UTC +10:30) Lord Howe Standard Time (LHST)</source>
-        <translation>(UTC +10:30) Ora standard di Lord Howe (LHST)</translation>
+        <translation>(UTC +10:30) Ora Standard di Lord Howe (LHST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="25"/>
@@ -2281,12 +2275,12 @@ Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IM
     <message>
         <location filename="../qml/NodoTimezones.qml" line="27"/>
         <source>(UTC +12:00) New Zealand Standard Time (NZST)</source>
-        <translation>(UTC +12:00) Ora standard della Nuova Zelanda (NZST)</translation>
+        <translation>(UTC +12:00) Ora Standard della Nuova Zelanda (NZST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="28"/>
         <source>(UTC +12:45) Chatham Standard Time (CHAST)</source>
-        <translation>(UTC +12:45) Ora standard di Chatham (CHAST)</translation>
+        <translation>(UTC +12:45) Ora Standard di Chatham (CHAST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="29"/>
@@ -2311,57 +2305,57 @@ Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IM
     <message>
         <location filename="../qml/NodoTimezones.qml" line="33"/>
         <source>(UTC -03:00) Amazon Standard Time (AMT)</source>
-        <translation>(UTC -03:00) Ora standard dell'Amazzonia (AMT)</translation>
+        <translation>(UTC -03:00) Ora Standard dell'Amazzonia (AMT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="34"/>
         <source>(UTC -03:30) Newfoundland Standard Time (NST)</source>
-        <translation>(UTC -03:30) Ora standard di Terranova (NST)</translation>
+        <translation>(UTC -03:30) Ora Standard di Terranova (NST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="35"/>
         <source>(UTC -04:00) Atlantic Standard Time (AST)</source>
-        <translation>(UTC -04:00) Ora standard dell'Atlantico (AST)</translation>
+        <translation>(UTC -04:00) Ora Standard dell'Atlantico (AST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="36"/>
         <source>(UTC -04:30) Venezuelan Standard Time (VET)</source>
-        <translation>(UTC -04:30) Ora standard del Venezuela (VET)</translation>
+        <translation>(UTC -04:30) Ora Standard del Venezuela (VET)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="37"/>
         <source>(UTC -05:00) Eastern Standard Time (EST)</source>
-        <translation>(UTC -05:00) Ora standard dell'Est (EST)</translation>
+        <translation>(UTC -05:00) Ora Standard dell'Est (EST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="38"/>
         <source>(UTC -06:00) Central Standard Time (CST)</source>
-        <translation>(UTC -06:00) Ora standard del Centro (CST)</translation>
+        <translation>(UTC -06:00) Ora Standard del Centro (CST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="39"/>
         <source>(UTC -07:00) Mountain Standard Time (MST)</source>
-        <translation>(UTC -07:00) Ora standard delle Montagne Rocciose (MST)</translation>
+        <translation>(UTC -07:00) Ora Standard delle Montagne (MST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="40"/>
         <source>(UTC -08:00) Pacific Standard Time (PST)</source>
-        <translation>(UTC -08:00) Ora standard del Pacifico (PST)</translation>
+        <translation>(UTC -08:00) Ora Standard del Pacifico (PST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="41"/>
         <source>(UTC -09:00) Alaska Standard Time (AKST)</source>
-        <translation>(UTC -09:00) Ora standard dell'Alaska (AKST)</translation>
+        <translation>(UTC -09:00) Ora Standard dell'Alaska (AKST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="42"/>
         <source>(UTC -10:00) Hawaii-Aleutian Standard Time (HAST)</source>
-        <translation>(UTC -10:00) Ora standard delle Hawaii e delle Aleutine (HAST)</translation>
+        <translation>(UTC -10:00) Ora Standard delle Hawaii e delle Aleutine (HAST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="43"/>
         <source>(UTC -11:00) Samoa Standard Time (SST)</source>
-        <translation>(UTC -11:00) Ora standard delle Samoa (SST)</translation>
+        <translation>(UTC -11:00) Ora Standard delle Samoa (SST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="44"/>
@@ -2385,8 +2379,7 @@ Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IM
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>Spegnimento tra 5 secondi.
-Rilasciare per annullare.</translation>
+        <translation>Spegnimento tra 5 secondi. Rilasciare per annullare.</translation>
     </message>
 </context>
 </TS>

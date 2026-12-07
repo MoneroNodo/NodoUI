@@ -58,7 +58,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Classic</source>
-        <translation>经典指针钟</translation>
+        <translation>经典款指针钟</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -66,7 +66,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Modern</source>
-        <translation>现代风格的指针式时钟</translation>
+        <translation>现代指针式时钟</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -87,7 +87,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="270"/>
         <source>Start after</source>
-        <translation>从……开始</translation>
+        <translation>从……之后开始</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="289"/>
@@ -164,7 +164,7 @@
     <message>
         <location filename="../qml/DeviceLogsScreen.qml" line="64"/>
         <source>KERNEL</source>
-        <translation>KERNEL</translation>
+        <translation>内核</translation>
     </message>
 </context>
 <context>
@@ -187,7 +187,7 @@
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="58"/>
         <source>UPDATES</source>
-        <translation>最新动态</translation>
+        <translation>更新</translation>
     </message>
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="68"/>
@@ -274,7 +274,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
-        <translation>日志</translation>
+        <translation>LOGS</translation>
     </message>
     <message>
         <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
@@ -370,7 +370,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
         <source>Force Updates, if found, this button will stay greyed out during the update process.</source>
-        <translation>强制更新：如果检测到更新，此按钮在更新过程中将保持灰色不可用状态。</translation>
+        <translation>强制更新——如果检测到更新，此按钮在更新过程中将保持灰色不可用状态。</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="54"/>
@@ -385,7 +385,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
         <source>Monero Daemon</source>
-        <translation>门罗币守护进程</translation>
+        <translation>Monero Daemon</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
@@ -426,7 +426,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="76"/>
         <source>RESCAN</source>
-        <translation>重新扫描</translation>
+        <translation>RESCAN</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="102"/>
@@ -487,7 +487,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="265"/>
         <source>Adding wallets is not possible while the Monero Daemon is not synchronized.</source>
-        <translation>在门罗币守护进程未同步时，无法添加钱包。</translation>
+        <translation>在Monero Daemon未同步时，无法添加钱包。</translation>
     </message>
 </context>
 <context>
@@ -513,7 +513,7 @@
     <message>
         <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="83"/>
         <source>DELETE</source>
-        <translation>DELETE</translation>
+        <translation>删除</translation>
     </message>
 </context>
 <context>
@@ -526,7 +526,7 @@
     <message>
         <location filename="../qml/MoneroLWSMainScreen.qml" line="92"/>
         <source>ACTIVE</source>
-        <translation>ACTIVE</translation>
+        <translation>活动</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSMainScreen.qml" line="102"/>
@@ -595,7 +595,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="189"/>
         <source>CLEAR PAYMENT</source>
-        <translation>支付完成</translation>
+        <translation>支付确认</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="203"/>
@@ -643,7 +643,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="127"/>
         <source>NEW PAYMENT</source>
-        <translation>新支付方式</translation>
+        <translation>新支付</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="169"/>
@@ -676,12 +676,12 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="134"/>
         <source>NEW PAYMENT</source>
-        <translation>新支付方式</translation>
+        <translation>新支付</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="151"/>
         <source>VIEW PAYMENTS</source>
-        <translation>查看付款记录</translation>
+        <translation>查看付款</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="201"/>
@@ -738,7 +738,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="120"/>
         <source>MONEROPAY DEPOSIT ADDRESS</source>
-        <translation>MONEROPAY 充值地址</translation>
+        <translation>MoneroPay 充值地址</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="132"/>
@@ -775,7 +775,7 @@
     <message>
         <location filename="../qml/NewsMainScreen.qml" line="56"/>
         <source>No feeds available</source>
-        <translation>没有可用订阅源</translation>
+        <translation>无可用订阅源</translation>
     </message>
 </context>
 <context>
@@ -783,7 +783,7 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="19"/>
         <source>kB/s</source>
-        <translation>kB/s</translation>
+        <translation>KB/s</translation>
     </message>
     <message>
         <source>Outgoing Peers</source>
@@ -816,7 +816,7 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="406"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>门罗币守护进程将重启以应用更改。</translation>
+        <translation>Monero Daemon 将重新启动以应用更改。</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="252"/>
@@ -830,7 +830,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="41"/>
         <source>NODE IP BANLIST</source>
-        <translation>节点 IP 封禁列表</translation>
+        <translation>NODO IP 封禁列表</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="71"/>
@@ -855,12 +855,12 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="164"/>
         <source>CLEAR</source>
-        <translation>CLEAR</translation>
+        <translation>清除</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="184"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>门罗币守护进程将重启以应用更改。</translation>
+        <translation>Monero Daemon 将重新启动以应用更改。</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="199"/>
@@ -874,8 +874,7 @@ https://github.com/monero-project/meta/issues/1124</source>
 
 虽然从技术上讲可以默认屏蔽这些 IP 地址，但这将开创一个先例，即通过非去中心化的决策流程来屏蔽 IP 地址。MRL 决定要求节点运营商自愿屏蔽这些 IP 地址，而非默认屏蔽。我们建议启用所有屏蔽列表，直到找到更持久的解决方案为止。
 
-有关此问题的更多信息和常见问题解答，请参见门罗币官方代码库：
-https://github.com/monero-project/meta/issues/1124</translation>
+有关此问题的更多信息和常见问题解答，请参阅门罗币官方代码库： https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -893,7 +892,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>通过“节点 &gt; TOR &gt; 所有流量均经由Tor路由”启用隐藏RPC，以实现门罗币守护进程的完全匿名化。</translation>
+        <translation>通过“NODO &gt; TOR &gt; 所有流量均经由Tor路由”启用隐藏RPC，以实现Monero Daemon的完全匿名化。</translation>
     </message>
 </context>
 <context>
@@ -952,7 +951,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="79"/>
         <source>Private Node</source>
-        <translation>私有节点</translation>
+        <translation>私有Nodo</translation>
     </message>
     <message>
         <source>Require wallets to enter a username and password to use this node.</source>
@@ -976,7 +975,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="202"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>门罗币守护进程将重启以应用更改。</translation>
+        <translation>Monero Daemon 将重新启动以应用更改。</translation>
     </message>
 </context>
 <context>
@@ -994,12 +993,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="156"/>
         <source>Route All Through Tor</source>
-        <translation>全程穿越托尔的路线</translation>
+        <translation>通过Tor全程路由</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
         <source>Route all data including blockchain sync through Tor.</source>
-        <translation>将所有数据（包括区块链同步）都通过Tor进行转发。</translation>
+        <translation>通过Tor传输所有数据（含区块链同步）。</translation>
     </message>
     <message>
         <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
@@ -1361,7 +1360,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="77"/>
         <source>Hong Kong Dollar</source>
-        <translation>港元</translation>
+        <translation>HKD</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="78"/>
@@ -1436,7 +1435,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="92"/>
         <source>New Zealand Dollar</source>
-        <translation>新西兰元</translation>
+        <translation>NZD</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="93"/>
@@ -1536,14 +1535,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>请设置管理员密码。管理员密码应至少包含 8 个字符，并包含大写字母、小写字母、数字和一个特殊字符。
-
-管理员密码用于通过 SSH 远程连接到 Nodo。您稍后可在“设备 &gt; 系统 &gt; 管理员与 SSH”中更改该密码。</translation>
+        <translation>请设置管理员密码。管理员密码应至少包含 8 个字符，并包含大写字母、小写字母、数字和一个特殊字符。 管理员密码用于通过 SSH 远程连接到 Nodo。您稍后可在“设备 &gt; 系统 &gt; 管理员与 SSH”中更改该密码。</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
         <source>New Admin Password</source>
-        <translation>新的管理员密码</translation>
+        <translation>新管理员密码</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="207"/>
@@ -1580,8 +1577,7 @@ https://github.com/monero-project/meta/issues/1124</source>
 
 虽然从技术上讲可以默认屏蔽这些 IP 地址，但这将开创一个先例，即通过非去中心化的决策流程来屏蔽 IP 地址。MRL 决定要求节点运营商自愿屏蔽这些 IP 地址，而非默认屏蔽。我们建议启用所有屏蔽列表，直到找到更持久的解决方案为止。
 
-有关此问题的更多信息和常见问题解答，请参见门罗币官方代码库：
-https://github.com/monero-project/meta/issues/1124</translation>
+有关此问题的更多信息和常见问题解答，请参阅门罗币官方代码库： https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -1591,9 +1587,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>请设置您的 6 位锁屏密码。锁屏密码用于解锁设备。
-
-您稍后可在“设备”&gt;“系统”&gt;“密码设置”中更改该密码。</translation>
+        <translation>请设置您的 6 位锁屏密码。锁屏密码用于解锁设备。 您稍后可在“设备”&gt;“系统”&gt;“密码设置”中更改该密码。</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
@@ -1611,7 +1605,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoFirstTimeRebootScreen.qml" line="33"/>
         <source>Nodo will now reboot.</source>
-        <translation>Nodo 现在将重新启动。</translation>
+        <translation>Nodo 即将重启。</translation>
     </message>
 </context>
 <context>
@@ -1624,12 +1618,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="126"/>
         <source>NODE</source>
-        <translation>NODE</translation>
+        <translation>NODO</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="153"/>
         <source>MONEROPAY</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="139"/>
@@ -1647,7 +1641,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="66"/>
         <source>Lock with PIN</source>
-        <translation>使用密码锁定</translation>
+        <translation>PIN锁定</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="109"/>
@@ -1685,7 +1679,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="73"/>
         <source>Incorrect PIN</source>
-        <translation>PIN 码错误</translation>
+        <translation>错误的PIN</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="27"/>
@@ -1714,7 +1708,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/NodoMessages.qml" line="54"/>
         <location filename="../qml/NodoMessages.qml" line="59"/>
         <source>CONNECT</source>
-        <translation>CONNECT</translation>
+        <translation>连接</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="55"/>
@@ -1735,7 +1729,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="58"/>
         <source>FORGET</source>
-        <translation>FORGET</translation>
+        <translation>忘记</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="61"/>
@@ -1938,7 +1932,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="116"/>
         <source>Connection to Network Manager service failed!</source>
-        <translation>连接到 Network Manager 服务失败！</translation>
+        <translation>连接到网络管理器服务失败！</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="117"/>
@@ -1973,7 +1967,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="137"/>
         <source>No Internet</source>
-        <translation>没有网络</translation>
+        <translation>无网络</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="138"/>
@@ -2036,7 +2030,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="219"/>
         <source>MONERO DAEMON</source>
-        <translation>门罗守护进程</translation>
+        <translation>Monero Daemon</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="246"/>
@@ -2385,8 +2379,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>5秒后关机。
-松开即可取消。</translation>
+        <translation>5秒后关机。 松开按钮即可取消。</translation>
     </message>
 </context>
 </TS>

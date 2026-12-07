@@ -874,8 +874,7 @@ https://github.com/monero-project/meta/issues/1124</source>
 
 Blocking the IP addresses by default is technically possible, but it would set a precedent of blocking IP addresses by a decision making process that is not decentralized. MRL has decided to ask node operators to block these IP addresses voluntarily instead of by default. We recommend enabling all banlists until a more permanent solution can be found.
 
-More info on this issue and FAQs can be found on Monero's Official Repo:
-https://github.com/monero-project/meta/issues/1124</translation>
+More info on this issue and FAQs can be found on Monero's Official Repo: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -893,7 +892,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</translation>
+        <translation>Enable Hidden RPC with NODO &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</translation>
     </message>
 </context>
 <context>
@@ -1536,9 +1535,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
-
-The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</translation>
+        <translation>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character. The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
@@ -1580,8 +1577,7 @@ https://github.com/monero-project/meta/issues/1124</source>
 
 Blocking the IP addresses by default is technically possible, but it would set a precedent of blocking IP addresses by a decision making process that is not decentralized. MRL has decided to ask node operators to block these IP addresses voluntarily instead of by default. We recommend enabling all banlists until a more permanent solution can be found.
 
-More info on this issue and FAQs can be found on Monero's Official Repo:
-https://github.com/monero-project/meta/issues/1124</translation>
+More info on this issue and FAQs can be found on Monero's Official Repo: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -1591,9 +1587,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
-
-It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</translation>
+        <translation>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device. It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
@@ -1629,7 +1623,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</translation>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="153"/>
         <source>MONEROPAY</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="139"/>
@@ -2385,8 +2379,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</translation>
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>Shutdown in 5 seconds.
-Release to Cancel.</translation>
+        <translation>Shutdown in 5 seconds. Release to Cancel.</translation>
     </message>
 </context>
 </TS>

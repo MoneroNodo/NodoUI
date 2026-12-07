@@ -6,12 +6,12 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="35"/>
         <source>Brightness</source>
-        <translation>Φωτεινότητα</translation>
+        <translation>ΦΩΤΙΣΜΟΣ</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="73"/>
         <source>Night Mode</source>
-        <translation>Νυχτερινή λειτουργία</translation>
+        <translation>Νυχτερινή Λειτουργία</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="209"/>
@@ -29,12 +29,12 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="105"/>
         <source>Flip Display</source>
-        <translation>Αναστρέψιμη οθόνη</translation>
+        <translation>Αναστρέψιμη Οθόνη</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="175"/>
         <source>Sync Dot</source>
-        <translation>Συγχρονισμός Dot</translation>
+        <translation>ΣΥΝΧΡΟΝΙΣΜΟΣ Dot</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -50,7 +50,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="444"/>
         <source>Price Ticker</source>
-        <translation>Ενημέρωση τιμών</translation>
+        <translation>Τιμή</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -58,7 +58,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Classic</source>
-        <translation>Κλασικό αναλογικό ρολόι</translation>
+        <translation>Κλασικό Αναλογικό Ρολόι</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -66,7 +66,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Modern</source>
-        <translation>Μοντέρνο αναλογικό ρολόι</translation>
+        <translation>Αναλογικό ρολόι Μοντέρνο</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -74,7 +74,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Display Off</source>
-        <translation>Απενεργοποίηση οθόνης</translation>
+        <translation>ΑΠΕΝΕΡΓΟΠΟΙΗΣΗ ΟΘΟΝΗΣ</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -87,12 +87,12 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="270"/>
         <source>Start after</source>
-        <translation>Ξεκινήστε μετά από</translation>
+        <translation>Ξεκινήστε μετά</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="289"/>
         <source>minutes</source>
-        <translation>λεπτά</translation>
+        <translation>ΛΕΠΤΑ</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="314"/>
@@ -107,7 +107,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="380"/>
         <source>24-Hour Time</source>
-        <translation>24ωρη χρονική κλίμακα</translation>
+        <translation>24ΩΡΗ ΧΡΟΝΙΚΗ ΚΛΙΜΑΚΑ</translation>
     </message>
     <message>
         <source>24h Time</source>
@@ -116,7 +116,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
         <source>Time Zone</source>
-        <translation>Ζώνη ώρας</translation>
+        <translation>Ζώνη Ωρας</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="474"/>
@@ -218,7 +218,7 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="168"/>
         <source>CHANGE ADMIN PASSWORD</source>
-        <translation>ΑΛΛΑΓΗ ΚΩΔΙΚΟΥ ΠΡΟΣΒΑΣΗΣ ΔΙΑΧΕΙΡΙΣΤΗ</translation>
+        <translation>ΑΛΛΑΓΗ ΚΩΔΙΚΟΥ ΔΙΑΧΕΙΡΙΣΤΗ</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="292"/>
@@ -228,7 +228,7 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="226"/>
         <source>New Password</source>
-        <translation>Νέος κωδικός πρόσβασης</translation>
+        <translation>Νέος Κωδικός</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="265"/>
@@ -249,7 +249,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
-        <translation>Ασφαλής τερματισμός λειτουργίας</translation>
+        <translation>Ασφαλής Τερματισμός</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="28"/>
@@ -259,22 +259,22 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="46"/>
         <source>Change PIN and toggle device lock PIN</source>
-        <translation>Αλλαγή κωδικού PIN και ενεργοποίηση/απενεργοποίηση του κωδικού PIN κλειδώματος της συσκευής</translation>
+        <translation>Αλλαγή PIN και ενεργοποίηση/απενεργοποίηση PIN κλειδώματος συσκευής</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
         <source>ADMIN &amp; SSH</source>
-        <translation>Διαχείριση &amp; SSH</translation>
+        <translation>ΔΙΑΧΕΙΡΙΣΗ &amp; SSH</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="72"/>
         <source>Change Admin Password and toggle SSH</source>
-        <translation>Αλλαγή κωδικού πρόσβασης διαχειριστή και ενεργοποίηση/απενεργοποίηση SSH</translation>
+        <translation>Αλλαγή Κωδικού Πρόσβασης Διαχειριστή και Ενεργοποίηση/Απενεργοποίηση SSH</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
-        <translation>ΑΡΧΕΙΑ ΚΑΤΑΓΡΑΦΗΣ</translation>
+        <translation>ΑΡΧΕΙΑ</translation>
     </message>
     <message>
         <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
@@ -298,7 +298,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="135"/>
         <source>SHUTDOWN</source>
-        <translation>ΔΙΑΚΟΠΗ ΛΕΙΤΟΥΡΓΙΑΣ</translation>
+        <translation>ΔΙΑΚΟΠΗ</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="165"/>
@@ -314,7 +314,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="255"/>
         <source>Attempt to recover filesystem</source>
-        <translation>Προσπάθεια ανάκτησης του συστήματος αρχείων</translation>
+        <translation>ΠΡΟΣΠΑΘΕΙΑ ΑΝΑΚΤΗΣΗΣ ΤΟΥ ΣΥΣΤΗΜΑΤΟΣ ΑΡΧΕΙΩΝ</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="267"/>
@@ -347,7 +347,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
         <source>Factory Reset</source>
-        <translation>Επαναφορά εργοστασιακών ρυθμίσεων</translation>
+        <translation>Επαναφορά Εργοστασιακών Ρυθμίσεων</translation>
     </message>
     <message>
         <source>Reset all settings back to Factory defaults.</source>
@@ -370,7 +370,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
         <source>Force Updates, if found, this button will stay greyed out during the update process.</source>
-        <translation>Επιβολή ενημερώσεων: εάν εντοπιστούν ενημερώσεις, αυτό το κουμπί θα παραμείνει απενεργοποιημένο κατά τη διάρκεια της διαδικασίας ενημέρωσης.</translation>
+        <translation>Επιβολή Ενημερώσεων: εάν εντοπιστούν ενημερώσεις, αυτό το κουμπί θα παραμείνει απενεργοποιημένο κατά τη διάρκεια της διαδικασίας ενημέρωσης.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="54"/>
@@ -385,7 +385,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
         <source>Monero Daemon</source>
-        <translation>Δαίμονας Monero</translation>
+        <translation>Monero Daemon</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
@@ -444,12 +444,12 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="78"/>
         <source>LIGHT WALLET SERVER ADDRESS</source>
-        <translation>Διεύθυνση διακομιστή LIGHT WALLET</translation>
+        <translation>ΔΙΕΥΘΥΝΣΗ ΔΙΑΚΟΜΙΣΤΗ LIGHT WALLET</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="97"/>
         <source>Clearnet</source>
-        <translation>Clearnet</translation>
+        <translation>Κλεαρνετ</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="105"/>
@@ -482,7 +482,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="224"/>
         <source>Private View Key</source>
-        <translation>Κλειδί για την ιδιωτική προβολή</translation>
+        <translation>Ιδιωτικό Κλειδί Προβολής</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="265"/>
@@ -565,12 +565,12 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="78"/>
         <source>Status</source>
-        <translation>Κατάσταση</translation>
+        <translation>ΚΑΤΑΣΤΑΣΗ</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="83"/>
         <source>Received</source>
-        <translation>Λήφθηκε</translation>
+        <translation>ΛΗΦΘΗΚΕ</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="86"/>
@@ -580,7 +580,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="89"/>
         <source>Not Received</source>
-        <translation>Δεν παραλήφθηκε</translation>
+        <translation>ΔΕΝ ΠΑΡΑΛΗΦΘΗΚΕ</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="92"/>
@@ -615,12 +615,12 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="160"/>
         <source>Transaction ID</source>
-        <translation>Αριθμός συναλλαγής</translation>
+        <translation>Αριθμός Συναλλαγής</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="180"/>
         <source>Note</source>
-        <translation>Σημείωση</translation>
+        <translation>ΣΗΜΕΙΩΣΗ</translation>
     </message>
 </context>
 <context>
@@ -638,7 +638,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="116"/>
         <source>AWAITING PAYMENT</source>
-        <translation>Σε αναμονή πληρωμής</translation>
+        <translation>ΣΕ ΑΝΑΜΟΝΗ ΠΛΗΡΩΜΗΣ</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="127"/>
@@ -653,7 +653,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="91"/>
         <source>Note</source>
-        <translation>Σημείωση</translation>
+        <translation>ΣΗΜΕΙΩΣΗ</translation>
     </message>
 </context>
 <context>
@@ -686,12 +686,12 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="201"/>
         <source>Transaction ID</source>
-        <translation>Αριθμός συναλλαγής</translation>
+        <translation>Αριθμός Συναλλαγής</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="88"/>
         <source>Note</source>
-        <translation>Σημείωση</translation>
+        <translation>ΣΗΜΕΙΩΣΗ</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="187"/>
@@ -710,17 +710,17 @@
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="92"/>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="134"/>
         <source>Value out of range</source>
-        <translation>Η τιμή βρίσκεται εκτός εύρους</translation>
+        <translation>ΤΙΜΗ ΕΚΤΟΣ ΕΥΡΟΥΣ</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="152"/>
         <source>Note (optional)</source>
-        <translation>Σημείωση (προαιρετική)</translation>
+        <translation>ΣΗΜΕΙΩΣΗ (προαιρετική)</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="172"/>
         <source>Block Confirmations</source>
-        <translation>Επιβεβαιώσεις μπλοκ</translation>
+        <translation>Επιβεβαιώσεις Μπλοκ</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="207"/>
@@ -801,17 +801,17 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="179"/>
         <source>Peers</source>
-        <translation>Συμφοιτητές</translation>
+        <translation>ΣΥΝΟΜΗΛΙΚΟΙ</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="210"/>
         <source>Upload Speed</source>
-        <translation>Ταχύτητα αποστολής</translation>
+        <translation>ΤΑΧΥΤΗΤΑ ΑΠΟΣΤΟΛΗΣ</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="301"/>
         <source>Download Speed</source>
-        <translation>Ταχύτητα λήψης</translation>
+        <translation>Ταχύτητα Λήψης</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="406"/>
@@ -830,7 +830,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="41"/>
         <source>NODE IP BANLIST</source>
-        <translation>ΛΙΣΤΑ ΑΠΑΓΟΡΕΥΜΕΝΩΝ IP ΤΟΥ NODE</translation>
+        <translation>ΛΙΣΤΑ ΑΠΟΚΛΕΙΣΜΕΝΩΝ ΔΙΕΥΘΥΝΣΕΩΝ IP ΚΟΜΒΩΝ</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="71"/>
@@ -845,7 +845,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="133"/>
         <source>DNS Banlist</source>
-        <translation>Λίστα αποκλεισμένων DNS</translation>
+        <translation>Λίστα Αποκλεισμένων DNS</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="145"/>
@@ -870,12 +870,11 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>Το Monero Research Lab (MRL) αποφάσισε να συστήσει σε όλους τους διαχειριστές κόμβων Monero να ενεργοποιήσουν μια λίστα αποκλεισμού με IP διευθύνσεις κόμβων που θεωρούνται ύποπτοι ως «κόμβοι-κατάσκοποι». Οι κόμβοι-κατάσκοποι μπορούν να περιορίσουν το απόρρητο των χρηστών του Monero.
+        <translation>Το Monero Research Lab (MRL) αποφάσισε να συστήσει σε όλους τους διαχειριστές NODO Monero να ενεργοποιήσουν μια λίστα αποκλεισμού με IP διευθύνσεις NODO που θεωρούνται ύποπτοι ως «NODO-κατάσκοποι». Οι NODO-κατάσκοποι μπορούν να περιορίσουν το απόρρητο των χρηστών του Monero.
 
-Ο αποκλεισμός των διευθύνσεων IP από προεπιλογή είναι τεχνικά εφικτός, αλλά θα δημιουργούσε ένα προηγούμενο αποκλεισμού διευθύνσεων IP μέσω μιας διαδικασίας λήψης αποφάσεων που δεν είναι αποκεντρωμένη. Το MRL αποφάσισε να ζητήσει από τους διαχειριστές κόμβων να αποκλείσουν αυτές τις διευθύνσεις IP εθελοντικά και όχι από προεπιλογή. Συνιστούμε την ενεργοποίηση όλων των λιστών αποκλεισμού έως ότου βρεθεί μια πιο μόνιμη λύση.
+Ο αποκλεισμός των διευθύνσεων IP ως προεπιλογή είναι τεχνικά εφικτός, αλλά θα δημιουργούσε ένα προηγούμενο αποκλεισμού διευθύνσεων IP μέσω μιας διαδικασίας λήψης αποφάσεων που δεν είναι αποκεντρωμένη. Το MRL αποφάσισε να ζητήσει από τους διαχειριστές NODO να αποκλείσουν αυτές τις διευθύνσεις IP εθελοντικά και όχι ως προεπιλογή. Συνιστούμε την ενεργοποίηση όλων των λιστών αποκλεισμού έως ότου βρεθεί μια πιο μόνιμη λύση.
 
-Περισσότερες πληροφορίες σχετικά με αυτό το ζήτημα και συχνές ερωτήσεις μπορείτε να βρείτε στο επίσημο αποθετήριο του Monero:
-https://github.com/monero-project/meta/issues/1124</translation>
+Περισσότερες πληροφορίες σχετικά με αυτό το ζήτημα και συχνές ερωτήσεις μπορείτε να βρείτε στο επίσημο αποθετήριο του Monero: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -893,7 +892,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>Ενεργοποιήστε το «Hidden RPC» με τη ρύθμιση «NODE &gt; TOR &gt; Route All Through Tor», για να εξασφαλίσετε την πλήρη ανωνυμία του δαίμονα Monero.</translation>
+        <translation>Ενεργοποιήστε το «Hidden RPC» με τη ρύθμιση «NODO &gt; TOR &gt; Route All Through Tor», για να εξασφαλίσετε πλήρη ανωνυμία του Monero Daemon.</translation>
     </message>
 </context>
 <context>
@@ -934,7 +933,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeMainScreen.qml" line="60"/>
         <source>BANDWIDTH</source>
-        <translation>ΕΥΡΟΣ ΖΩΝΗΣ</translation>
+        <translation>ΕΥΡΟΣ</translation>
     </message>
     <message>
         <location filename="../qml/NodeMainScreen.qml" line="70"/>
@@ -952,7 +951,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="79"/>
         <source>Private Node</source>
-        <translation>Ιδιωτικός κόμβος</translation>
+        <translation>Ιδιωτικός Nodo</translation>
     </message>
     <message>
         <source>Require wallets to enter a username and password to use this node.</source>
@@ -971,7 +970,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="161"/>
         <source>Password</source>
-        <translation>Κωδικός πρόσβασης</translation>
+        <translation>Κωδικός</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="202"/>
@@ -994,12 +993,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="156"/>
         <source>Route All Through Tor</source>
-        <translation>Διαδρομή που περνά εξ ολοκλήρου από το Tor</translation>
+        <translation>Διαδρομή Όλη Μέσω Tor</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
         <source>Route all data including blockchain sync through Tor.</source>
-        <translation>Δρομολογήστε όλα τα δεδομένα, συμπεριλαμβανομένου του συγχρονισμού της αλυσίδας μπλοκ, μέσω του Tor.</translation>
+        <translation>Να δρομολογούνται όλα τα δεδομένα, συμπεριλαμβανομένου του συγχρονισμού της αλυσίδας μπλοκ, μέσω του Tor.</translation>
     </message>
     <message>
         <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
@@ -1281,7 +1280,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="61"/>
         <source>Australian Dollar</source>
-        <translation>Αυστραλιανό δολάριο</translation>
+        <translation>Αυστραλιανό Δολάριο</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="62"/>
@@ -1316,27 +1315,27 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="68"/>
         <source>Swiss Franc</source>
-        <translation>Ελβετικό φράγκο</translation>
+        <translation>Ελβετικό Φράγκο</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="69"/>
         <source>Chilean Peso</source>
-        <translation>Χιλιανό πέσο</translation>
+        <translation>Χιλιανό Peso</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="70"/>
         <source>Chinese Yuan</source>
-        <translation>Κινεζικό γιουάν</translation>
+        <translation>Κινεζικό Γιουάν</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="71"/>
         <source>Czech Koruna</source>
-        <translation>Τσεχική κορόνα</translation>
+        <translation>Τσεχική Κορόνα</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="72"/>
         <source>Danish Krone</source>
-        <translation>Δανική κορόνα</translation>
+        <translation>Δανική Κορόνα</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="73"/>
@@ -1351,7 +1350,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="75"/>
         <source>British Pound Sterling</source>
-        <translation>Βρετανική λίρα στερλίνα</translation>
+        <translation>Βρετανική Λίρα Στερλίνα</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="76"/>
@@ -1366,7 +1365,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="78"/>
         <source>Hungarian Forint</source>
-        <translation>Ουγγρικό φιορίνι</translation>
+        <translation>Ουγγρικό Φιορίνι</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="79"/>
@@ -1376,17 +1375,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="80"/>
         <source>Israeli New Shekel</source>
-        <translation>Νέο ισραηλινό σέκελ</translation>
+        <translation>Νέο Ισραηλινό Σέκελ</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="81"/>
         <source>Indian Rupee</source>
-        <translation>Ινδική ρουπία</translation>
+        <translation>Ινδική Ρουπία</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="82"/>
         <source>Japanese Yen</source>
-        <translation>Ιαπωνικό γιεν</translation>
+        <translation>Ιαπωνικό Γιεν</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="83"/>
@@ -1416,12 +1415,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="88"/>
         <source>Mexican Peso</source>
-        <translation>Μεξικάνικο πέσο</translation>
+        <translation>Μεξικάνικο Πέσο</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="89"/>
         <source>Malaysian Ringgit</source>
-        <translation>Μαλαισιανό ρινγκίτ</translation>
+        <translation>Μαλαισιανό Ρινγκίτ</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="90"/>
@@ -1456,17 +1455,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="96"/>
         <source>Russian Ruble</source>
-        <translation>Ρωσικό ρούβλι</translation>
+        <translation>Ρωσικό Ρούβλι</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="97"/>
         <source>Saudi Riyal</source>
-        <translation>Σαουδικό ριάλ</translation>
+        <translation>Σαουδικό Ριάλ</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="98"/>
         <source>Swedish Krona</source>
-        <translation>Σουηδική κορόνα</translation>
+        <translation>Σουηδική Κορόνα</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="99"/>
@@ -1476,17 +1475,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="100"/>
         <source>Thai Baht</source>
-        <translation>Ταϊλανδικό μπατ</translation>
+        <translation>Ταϊλανδικό Μπατ</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="101"/>
         <source>Turkish Lira</source>
-        <translation>Τουρκική λίρα</translation>
+        <translation>Τουρκική Λίρα</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="102"/>
         <source>New Taiwan Dollar</source>
-        <translation>Νέο δολάριο Ταϊβάν</translation>
+        <translation>Νέο Δολάριο Ταϊβάν</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="103"/>
@@ -1496,7 +1495,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="104"/>
         <source>Ukrainian Hryvnia</source>
-        <translation>Ουκρανική γρίβνα</translation>
+        <translation>Ουκρανική Γρίβνα</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="105"/>
@@ -1511,12 +1510,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="107"/>
         <source>Silver Ounce</source>
-        <translation>Ουγγιά αργύρου</translation>
+        <translation>Ουγγιά Αργύρου</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="108"/>
         <source>Gold Ounce</source>
-        <translation>Ουγγιά χρυσού</translation>
+        <translation>Ουγγιά Χρυσού</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="109"/>
@@ -1536,19 +1535,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>Παρακαλούμε ορίστε τον κωδικό πρόσβασης διαχειριστή. Ο κωδικός πρόσβασης διαχειριστή πρέπει να αποτελείται από τουλάχιστον 8 χαρακτήρες, με κεφαλαία και μικρά γράμματα, αριθμό και έναν ειδικό χαρακτήρα.
-
-Ο κωδικός πρόσβασης διαχειριστή χρησιμοποιείται για την απομακρυσμένη σύνδεση με το Nodo μέσω SSH. Μπορεί να αλλάξει αργότερα από την επιλογή DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</translation>
+        <translation>Παρακαλούμε ορίστε τον Κωδικό Πρόσβασης Διαχειριστή. Ο Κωδικός Πρόσβασης Διαχειριστή πρέπει να αποτελείται από τουλάχιστον 8 χαρακτήρες, με Κεφαλαία και Μικρά Γράμματα, Αριθμό και έναν Ειδικό Χαρακτήρα. Ο Κωδικός Πρόσβασης Διαχειριστή χρησιμοποιείται για την απομακρυσμένη σύνδεση με το Nodo μέσω SSH. Μπορεί να αλλάξει αργότερα από την επιλογή DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
         <source>New Admin Password</source>
-        <translation>Νέος κωδικός πρόσβασης διαχειριστή</translation>
+        <translation>Νέος Κωδικός Πρόσβασης Διαχειριστή</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="207"/>
         <source>Re-enter Admin Password</source>
-        <translation>Εισάγετε ξανά τον κωδικό πρόσβασης διαχειριστή</translation>
+        <translation>Εισάγετε ξανά τον Κωδικό πρόσβασης διαχειριστή</translation>
     </message>
 </context>
 <context>
@@ -1556,12 +1553,12 @@ The Admin Password is used to connect to Nodo remotely via SSH. It can be change
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="31"/>
         <source>Enable All Banlists</source>
-        <translation>Ενεργοποίηση όλων των λιστών αποκλεισμού</translation>
+        <translation>ΕΝΕΡΓΟΠΟΙΗΣΗ ΟΛΩΝ ΤΩΝ ΛΙΣΤΩΝ ΑΠΟΚΛΕΙΣΜΟΥ</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="54"/>
         <source>Boog900, gui.xmr.pm, DNS Banlist</source>
-        <translation>Boog900, gui.xmr.pm, Λίστα αποκλεισμένων DNS</translation>
+        <translation>Boog900, gui.xmr.pm, ΛΙΣΤΑ ΑΠΟΚΛΕΙΣΜΕΝΩΝ DNS</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="66"/>
@@ -1576,12 +1573,11 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>Το Monero Research Lab (MRL) αποφάσισε να συστήσει σε όλους τους διαχειριστές κόμβων Monero να ενεργοποιήσουν μια λίστα αποκλεισμού με IP διευθύνσεις κόμβων που θεωρούνται ύποπτοι ως «κόμβοι-κατάσκοποι». Οι κόμβοι-κατάσκοποι μπορούν να περιορίσουν το απόρρητο των χρηστών του Monero.
+        <translation>Το Monero Research Lab (MRL) αποφάσισε να συστήσει σε όλους τους διαχειριστές NODO Monero να ενεργοποιήσουν μια λίστα αποκλεισμού με IP διευθύνσεις NODO που θεωρούνται ύποπτοι ως «NODO-κατάσκοποι». Οι NODO-κατάσκοποι μπορούν να περιορίσουν το απόρρητο των χρηστών του Monero.
 
-Ο αποκλεισμός των διευθύνσεων IP ως προεπιλογή είναι τεχνικά εφικτός, αλλά θα δημιουργούσε ένα προηγούμενο αποκλεισμού διευθύνσεων IP μέσω μιας διαδικασίας λήψης αποφάσεων που δεν είναι αποκεντρωμένη. Το MRL αποφάσισε να ζητήσει από τους διαχειριστές κόμβων να αποκλείσουν αυτές τις διευθύνσεις IP εθελοντικά και όχι ως προεπιλογή. Συνιστούμε την ενεργοποίηση όλων των λιστών αποκλεισμού έως ότου βρεθεί μια πιο μόνιμη λύση.
+Ο αποκλεισμός των διευθύνσεων IP ως προεπιλογή είναι τεχνικά εφικτός, αλλά θα δημιουργούσε ένα προηγούμενο αποκλεισμού διευθύνσεων IP μέσω μιας διαδικασίας λήψης αποφάσεων που δεν είναι αποκεντρωμένη. Το MRL αποφάσισε να ζητήσει από τους διαχειριστές NODO να αποκλείσουν αυτές τις διευθύνσεις IP εθελοντικά και όχι ως προεπιλογή. Συνιστούμε την ενεργοποίηση όλων των λιστών αποκλεισμού έως ότου βρεθεί μια πιο μόνιμη λύση.
 
-Περισσότερες πληροφορίες σχετικά με αυτό το ζήτημα και συχνές ερωτήσεις μπορείτε να βρείτε στο επίσημο αποθετήριο του Monero:
-https://github.com/monero-project/meta/issues/1124</translation>
+Περισσότερες πληροφορίες σχετικά με αυτό το ζήτημα και συχνές ερωτήσεις μπορείτε να βρείτε στο επίσημο αποθετήριο του Monero: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -1591,14 +1587,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>Παρακαλώ ορίστε τον 6ψήφιο κωδικό PIN κλειδώματος. Ο κωδικός PIN κλειδώματος χρησιμοποιείται για το ξεκλείδωμα της συσκευής.
-
-Μπορείτε να τον αλλάξετε αργότερα από το μενού ΣΥΣΚΕΥΗ &gt; ΣΥΣΤΗΜΑ &gt; ΡΥΘΜΙΣΕΙΣ PIN.</translation>
+        <translation>Παρακαλώ ορίστε τον 6ψήφιο κωδικό PIN κλειδώματος. Ο κωδικός PIN κλειδώματος χρησιμοποιείται για το ξεκλείδωμα της συσκευής. Μπορείτε να τον αλλάξετε αργότερα από το μενού ΣΥΣΚΕΥΗ &gt; ΣΥΣΤΗΜΑ &gt; ΡΥΘΜΙΣΕΙΣ PIN.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
         <source>New Lock PIN</source>
-        <translation>Νέος κωδικός PIN κλειδώματος</translation>
+        <translation>Νέος Κωδικός PIN Κλειδώματος</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="105"/>
@@ -1624,12 +1618,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="126"/>
         <source>NODE</source>
-        <translation>NODE</translation>
+        <translation>NODO</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="153"/>
         <source>MONEROPAY</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="139"/>
@@ -1652,12 +1646,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="109"/>
         <source>Lock after</source>
-        <translation>Κλείδωμα μετά από</translation>
+        <translation>Κλείδωμα μετά</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="138"/>
         <source>minutes</source>
-        <translation>λεπτά</translation>
+        <translation>ΛΕΠΤΑ</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="158"/>
@@ -1667,7 +1661,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="171"/>
         <source>New Lock PIN</source>
-        <translation>Νέος κωδικός PIN κλειδώματος</translation>
+        <translation>Νέος Κωδικός PIN Κλειδώματος</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="212"/>
@@ -1685,7 +1679,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="73"/>
         <source>Incorrect PIN</source>
-        <translation>Λανθασμένος κωδικός PIN</translation>
+        <translation>Λανθασμένος Κωδικός PIN</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="27"/>
@@ -1781,7 +1775,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="69"/>
         <source>Subnet Mask</source>
-        <translation>Μάσκα υποδικτύου</translation>
+        <translation>Μάσκα Υποδικτύου</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="70"/>
@@ -1801,32 +1795,32 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="73"/>
         <source>Signal Strength</source>
-        <translation>Ισχύς σήματος</translation>
+        <translation>Ισχύς Σήματος</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="74"/>
         <source>Security Type</source>
-        <translation>Τύπος ασφάλειας</translation>
+        <translation>Τύπος Ασφάλειας</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="75"/>
         <source>Frequency</source>
-        <translation>Συχνότητα</translation>
+        <translation>ΣΥΧΝΟΤΗΤΑ</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="76"/>
         <source>Password</source>
-        <translation>Κωδικός πρόσβασης</translation>
+        <translation>Κωδικός</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="77"/>
         <source>Current Network</source>
-        <translation>Τρέχον δίκτυο</translation>
+        <translation>Τρέχον Δίκτυο</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="78"/>
         <source>Available Networks</source>
-        <translation>Διαθέσιμα δίκτυα</translation>
+        <translation>Διαθέσιμα Δίκτυα</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="79"/>
@@ -1862,12 +1856,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="88"/>
         <source>Password changed successfully</source>
-        <translation>Ο κωδικός πρόσβασης άλλαξε με επιτυχία</translation>
+        <translation>Ο ΚΩΔΙΚΟΣ ΠΡΟΣΒΑΣΗΣ ΑΛΛΑΞΕ ΜΕ ΕΠΙΤΥΧΙΑ</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="89"/>
         <source>Input field can't be empty!</source>
-        <translation>Το πεδίο εισαγωγής δεν μπορεί να είναι κενό!</translation>
+        <translation>Το πεδίο εισαγωγής ΔΕΝ ΜΠΟΡΕΙ να είναι κενό!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="90"/>
@@ -1887,7 +1881,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="123"/>
         <source>Password does not meet requirements.</source>
-        <translation>Ο κωδικός πρόσβασης δεν πληροί τις απαιτήσεις.</translation>
+        <translation>Ο ΚΩΔΙΚΟΣ ΠΡΟΣΒΑΣΗΣ ΔΕΝ ΠΛΗΡΟΙ ΤΙΣ ΑΠΑΙΤΗΣΕΙΣ.</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="151"/>
@@ -1897,7 +1891,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="152"/>
         <source>Stopping</source>
-        <translation>Διακοπή</translation>
+        <translation>ΔΙΑΚΟΠΗ</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="80"/>
@@ -1913,12 +1907,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="91"/>
         <source>Blockchain storage not found!</source>
-        <translation>Δεν βρέθηκε χώρος αποθήκευσης blockchain!</translation>
+        <translation>Δεν βρέθηκε χώρος αποθήκευσης Blockchain!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="92"/>
         <source>New blockchain storage found!</source>
-        <translation>Εντοπίστηκε νέος χώρος αποθήκευσης blockchain!</translation>
+        <translation>ΕΝΤΟΠΙΣΤΗΚΕ ΝΕΟΣ ΧΩΡΟΣ ΑΠΟΘΗΚΕΥΣΗΣ BLOCKCHAIN!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="113"/>
@@ -1938,12 +1932,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="116"/>
         <source>Connection to Network Manager service failed!</source>
-        <translation>Αποτυχία σύνδεσης με την υπηρεσία Network Manager!</translation>
+        <translation>ΑΠΟΤΥΧΙΑ ΣΥΝΔΕΣΗΣ ΜΕ ΤΗΝ ΥΠΗΡΕΣΙΑ Network Manager!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="117"/>
         <source>Connection to Nodonm service failed!</source>
-        <translation>Αποτυχία σύνδεσης με την υπηρεσία Nodonm!</translation>
+        <translation>ΑΠΟΤΥΧΙΑ ΣΥΝΔΕΣΗΣ ΜΕ ΤΗΝ ΥΠΗΡΕΣΙΑ Nodonm!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="118"/>
@@ -1963,7 +1957,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="135"/>
         <source>Waiting</source>
-        <translation>Αναμονή</translation>
+        <translation>ΑΝΑΜΟΝΗ</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="136"/>
@@ -1973,12 +1967,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="137"/>
         <source>No Internet</source>
-        <translation>Δεν υπάρχει σύνδεση στο Διαδίκτυο</translation>
+        <translation>ΔΕΝ ΥΠΑΡΧΕΙ ΣΥΝΔΕΣΗ ΣΤΟ ΔΙΑΔΙΚΤΥΟ</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="138"/>
         <source>Disconnected</source>
-        <translation>Αποσυνδεδεμένος</translation>
+        <translation>ΑΠΟΣΥΝΔΕΔΕΜΕΝΟΣ</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="149"/>
@@ -1988,7 +1982,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="150"/>
         <source>Inactive</source>
-        <translation>Ανενεργό</translation>
+        <translation>ΑΝΕΝΕΡΓΟ</translation>
     </message>
 </context>
 <context>
@@ -2004,18 +1998,18 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="235"/>
         <source>Synchronized</source>
-        <translation>Συγχρονισμένο</translation>
+        <translation>ΣΥΓΧΡΟΝΙΣΜΕΝΟ</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="235"/>
         <source>Synchronizing</source>
-        <translation>Συγχρονισμός</translation>
+        <translation>ΣΥΓΧΡΟΝΙΣΜΟΣ</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="96"/>
         <location filename="../qml/NodoStatusScreen.qml" line="319"/>
         <source>Update available</source>
-        <translation>Διατίθεται ενημέρωση</translation>
+        <translation>Διατίθεται Ενημέρωση</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="258"/>
@@ -2051,7 +2045,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="282"/>
         <source>Peers</source>
-        <translation>Συμφοιτητές</translation>
+        <translation>ΣΥΝΟΜΗΛΙΚΟΙ</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="330"/>
@@ -2109,7 +2103,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>
         <source>Uptime</source>
-        <translation>Χρόνος λειτουργίας</translation>
+        <translation>Χρόνος Λειτουργίας</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>
@@ -2176,7 +2170,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="6"/>
         <source>(UTC +00:00) Greenwich Mean Time (GMT)</source>
-        <translation>(UTC +00:00) Μέση ώρα Γκρήνουιτς (GMT)</translation>
+        <translation>(UTC +00:00) Μέση Ωρα Γκρήνουιτς (GMT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="7"/>
@@ -2196,7 +2190,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="10"/>
         <source>(UTC +03:30) Iran Standard Time (IRST)</source>
-        <translation>(UTC +03:30) Τυπική ώρα του Ιράν (IRST)</translation>
+        <translation>(UTC +03:30) Τυπική Ωρα του Ιράν (IRST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="11"/>
@@ -2211,12 +2205,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="13"/>
         <source>(UTC +05:00) Pakistan Standard Time (PKT)</source>
-        <translation>(UTC +05:00) Τυπική ώρα του Πακιστάν (PKT)</translation>
+        <translation>(UTC +05:00) Τυπική Ωρα του Πακιστάν (PKT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="14"/>
         <source>(UTC +05:30) Indian Standard Time (IST)</source>
-        <translation>(UTC +05:30) Τυπική ώρα Ινδίας (IST)</translation>
+        <translation>(UTC +05:30) Τυπική Ωρα Ινδίας (IST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="15"/>
@@ -2226,7 +2220,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="16"/>
         <source>(UTC +06:00) Bangladesh Standard Time (BST)</source>
-        <translation>(UTC +06:00) Τυπική ώρα του Μπαγκλαντές (BST)</translation>
+        <translation>(UTC +06:00) Τυπική Ωρα Μπαγκλαντές (BST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="17"/>
@@ -2241,17 +2235,17 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="19"/>
         <source>(UTC +08:00) China Standard Time (CST)</source>
-        <translation>(UTC +08:00) Τυπική ώρα Κίνας (CST)</translation>
+        <translation>(UTC +08:00) Τυπική Ωρα Κίνας (CST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="20"/>
         <source>(UTC +08:45) Australian Central Western Standard Time (ACWST)</source>
-        <translation>(UTC +08:45) Τυπική ώρα της Κεντρικής Δυτικής Αυστραλίας (ACWST)</translation>
+        <translation>(UTC +08:45) Κεντρική Δυτική Αυστραλιανή Ώρα (ACWST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="21"/>
         <source>(UTC +09:00) Japan Standard Time (JST)</source>
-        <translation>(UTC +09:00) Τυπική ώρα Ιαπωνίας (JST)</translation>
+        <translation>(UTC +09:00) Τυπική Ωρα Ιαπωνίας (JST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="22"/>
@@ -2266,7 +2260,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="24"/>
         <source>(UTC +10:30) Lord Howe Standard Time (LHST)</source>
-        <translation>(UTC +10:30) Τυπική ώρα του Λόρδου Χάου (LHST)</translation>
+        <translation>(UTC +10:30) Τυπική Ωρα του Λόρδου Χάου (LHST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="25"/>
@@ -2281,12 +2275,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="27"/>
         <source>(UTC +12:00) New Zealand Standard Time (NZST)</source>
-        <translation>(UTC +12:00) Τυπική ώρα Νέας Ζηλανδίας (NZST)</translation>
+        <translation>(UTC +12:00) Τυπική Ωρα Νέας Ζηλανδίας (NZST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="28"/>
         <source>(UTC +12:45) Chatham Standard Time (CHAST)</source>
-        <translation>(UTC +12:45) Τυπική ώρα του Τσάταμ (CHAST)</translation>
+        <translation>(UTC +12:45) Τυπική Ωρα Τσάταμ (CHAST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="29"/>
@@ -2311,12 +2305,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="33"/>
         <source>(UTC -03:00) Amazon Standard Time (AMT)</source>
-        <translation>(UTC -03:00) Ώρα Αμαζονίας (AMT)</translation>
+        <translation>(UTC -03:00) Ώρα Αμαζονίου (AMT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="34"/>
         <source>(UTC -03:30) Newfoundland Standard Time (NST)</source>
-        <translation>(UTC -03:30) Τυπική ώρα της Νέας Γης (NST)</translation>
+        <translation>(UTC -03:30) Τυπική Ωρα Νέας Γης (NST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="35"/>
@@ -2326,7 +2320,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="36"/>
         <source>(UTC -04:30) Venezuelan Standard Time (VET)</source>
-        <translation>(UTC -04:30) Τυπική ώρα της Βενεζουέλας (VET)</translation>
+        <translation>(UTC -04:30) Τυπική Ωρα της Βενεζουέλας (VET)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="37"/>
@@ -2341,7 +2335,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="39"/>
         <source>(UTC -07:00) Mountain Standard Time (MST)</source>
-        <translation>(UTC -07:00) Ώρα των Βουνών (MST)</translation>
+        <translation>(UTC -07:00) Ώρα Ορεινής Ζώνης (MST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="40"/>
@@ -2351,17 +2345,17 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="41"/>
         <source>(UTC -09:00) Alaska Standard Time (AKST)</source>
-        <translation>(UTC -09:00) Τυπική ώρα της Αλάσκας (AKST)</translation>
+        <translation>(UTC -09:00) Τυπική Ωρα της Αλάσκας (AKST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="42"/>
         <source>(UTC -10:00) Hawaii-Aleutian Standard Time (HAST)</source>
-        <translation>(UTC -10:00) Τυπική ώρα Χαβάης-Αλεούτιων (HAST)</translation>
+        <translation>(UTC -10:00) Τυπική Ωρα Χαβάης-Αλεούτιων (HAST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="43"/>
         <source>(UTC -11:00) Samoa Standard Time (SST)</source>
-        <translation>(UTC -11:00) Τυπική ώρα της Σαμόα (SST)</translation>
+        <translation>(UTC -11:00) Τυπική Ωρα της Σαμόα (SST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="44"/>
@@ -2385,8 +2379,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>Τερματισμός λειτουργίας σε 5 δευτερόλεπτα.
-Αφήστε το κουμπί για ακύρωση.</translation>
+        <translation>Τερματισμός λειτουργίας σε 5 δευτερόλεπτα. Αφήστε το κουμπί για ακύρωση.</translation>
     </message>
 </context>
 </TS>

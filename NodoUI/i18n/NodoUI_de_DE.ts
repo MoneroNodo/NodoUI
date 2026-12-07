@@ -58,7 +58,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Classic</source>
-        <translation>Analoguhr Classic</translation>
+        <translation>Analog Uhr Classic</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -74,7 +74,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Display Off</source>
-        <translation>Display aus</translation>
+        <translation>Display Aus</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -107,7 +107,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="380"/>
         <source>24-Hour Time</source>
-        <translation>24-Stunden-Zeitformat</translation>
+        <translation>24-Stunden-Zeit</translation>
     </message>
     <message>
         <source>24h Time</source>
@@ -259,7 +259,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="46"/>
         <source>Change PIN and toggle device lock PIN</source>
-        <translation>PIN ändern und Gerätesperr-PIN aktivieren/deaktivieren</translation>
+        <translation>PIN Ändern und Gerätesperr-PIN Aktivieren/Deaktivieren</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
@@ -370,7 +370,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
         <source>Force Updates, if found, this button will stay greyed out during the update process.</source>
-        <translation>Updates erzwingen – falls welche gefunden werden, bleibt diese Schaltfläche während des Update-Vorgangs deaktiviert.</translation>
+        <translation>Updates erzwingen – falls vorhanden – Diese Schaltfläche bleibt während des Update-Vorgangs ausgegraut.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="54"/>
@@ -385,7 +385,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
         <source>Monero Daemon</source>
-        <translation>Monero-Daemon</translation>
+        <translation>Monero Daemon</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
@@ -426,7 +426,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="76"/>
         <source>RESCAN</source>
-        <translation>RESCAN</translation>
+        <translation>NEUEINLESUNG</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="102"/>
@@ -436,7 +436,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="66"/>
         <source>Rescan Height</source>
-        <translation>Höhe für erneuten Scan</translation>
+        <translation>Höhe erneut scannen</translation>
     </message>
 </context>
 <context>
@@ -482,12 +482,12 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="224"/>
         <source>Private View Key</source>
-        <translation>Schlüssel für die Vernissage</translation>
+        <translation>PRIVATE VORBESICHTIGUNGSSCHLÜSSEL</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="265"/>
         <source>Adding wallets is not possible while the Monero Daemon is not synchronized.</source>
-        <translation>Das Hinzufügen von Wallets ist nicht möglich, solange der Monero-Daemon nicht synchronisiert ist.</translation>
+        <translation>Das Hinzufügen von Wallets ist nicht möglich, solange der Monero Daemon nicht synchronisiert ist.</translation>
     </message>
 </context>
 <context>
@@ -600,7 +600,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="203"/>
         <source>VIEW QR</source>
-        <translation>QR-Code anzeigen</translation>
+        <translation>QR-CODE ANZEIGEN</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="215"/>
@@ -738,7 +738,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="120"/>
         <source>MONEROPAY DEPOSIT ADDRESS</source>
-        <translation>MONEROPAY-EINZAHLUNGSADRESSE</translation>
+        <translation>MoneroPay-EINZAHLUNGSADRESSE</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="132"/>
@@ -748,7 +748,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="154"/>
         <source>SET ADDRESS</source>
-        <translation>ADRESSE FESTLEGEN</translation>
+        <translation>ADRESSE EINSTELLEN</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="176"/>
@@ -816,7 +816,7 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="406"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Der Monero-Daemon wird neu gestartet, um die Änderungen zu übernehmen.</translation>
+        <translation>Der Monero Daemon wird neu gestartet, um die Änderungen zu übernehmen.</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="252"/>
@@ -830,7 +830,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="41"/>
         <source>NODE IP BANLIST</source>
-        <translation>IP-Sperrliste für Knoten</translation>
+        <translation>IP-SPERRLISTE FÜR KNOTEN</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="71"/>
@@ -860,7 +860,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="184"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Der Monero-Daemon wird neu gestartet, um die Änderungen zu übernehmen.</translation>
+        <translation>Der Monero Daemon wird neu gestartet, um die Änderungen zu übernehmen.</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="199"/>
@@ -870,12 +870,11 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>Das Monero Research Lab (MRL) hat beschlossen, allen Monero-Knotenbetreibern zu empfehlen, eine Sperrliste mit IP-Adressen von mutmaßlichen Spionageknoten zu aktivieren. Diese Spionageknoten können die Privatsphäre der Monero-Nutzer beeinträchtigen.
+        <translation>Das Monero Research Lab (MRL) hat beschlossen, allen Monero-NODObetreibern zu empfehlen, eine Sperrliste mit IP-Adressen von mutmaßlichen Spionageknoten zu aktivieren. Diese Spionageknoten können die Privatsphäre der Monero-Nutzer beeinträchtigen.
 
 Das standardmäßige Blockieren der IP-Adressen ist technisch möglich, würde jedoch einen Präzedenzfall schaffen, bei dem IP-Adressen durch einen nicht dezentralisierten Entscheidungsprozess blockiert werden. Das MRL hat beschlossen, Knotenbetreiber zu bitten, diese IP-Adressen freiwillig statt standardmäßig zu blockieren. Wir empfehlen, alle Sperrlisten zu aktivieren, bis eine dauerhaftere Lösung gefunden werden kann.
 
-Weitere Informationen zu diesem Thema sowie häufig gestellte Fragen (FAQs) finden Sie im offiziellen Repository von Monero:
-https://github.com/monero-project/meta/issues/1124</translation>
+Weitere Informationen zu diesem Thema sowie häufig gestellte Fragen (FAQs) finden Sie im offiziellen Repository von Monero: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -893,7 +892,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>Aktivieren Sie „Hidden RPC“ mit „NODE &gt; TOR &gt; Route All Through Tor“, um den Monero-Daemon vollständig zu anonymisieren.</translation>
+        <translation>Aktivieren Sie „Hidden RPC“ mit „NODO &gt; TOR &gt; Route All Through Tor“, um den Monero Daemon vollständig zu anonymisieren.</translation>
     </message>
 </context>
 <context>
@@ -952,7 +951,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="79"/>
         <source>Private Node</source>
-        <translation>Privater Knoten</translation>
+        <translation>Privater Nodo</translation>
     </message>
     <message>
         <source>Require wallets to enter a username and password to use this node.</source>
@@ -976,7 +975,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="202"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Der Monero-Daemon wird neu gestartet, um die Änderungen zu übernehmen.</translation>
+        <translation>Der Monero Daemon wird neu gestartet, um die Änderungen zu übernehmen.</translation>
     </message>
 </context>
 <context>
@@ -994,7 +993,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="156"/>
         <source>Route All Through Tor</source>
-        <translation>Route durch ganz Tor</translation>
+        <translation>Route Durch Ganz Tor</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
@@ -1476,7 +1475,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="100"/>
         <source>Thai Baht</source>
-        <translation>Thailändischer Baht</translation>
+        <translation>Thai Baht</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="101"/>
@@ -1536,9 +1535,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>Bitte legen Sie Ihr Administratorpasswort fest. Das Administratorpasswort muss mindestens 8 Zeichen lang sein und Groß- und Kleinbuchstaben, eine Ziffer sowie ein Sonderzeichen enthalten.
-
-Das Administratorpasswort wird verwendet, um über SSH eine Fernverbindung zu Nodo herzustellen. Es kann später unter „DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH“ geändert werden.</translation>
+        <translation>Bitte legen Sie Ihr Administratorpasswort fest. Das Administratorpasswort muss mindestens 8 Zeichen lang sein und Groß- und Kleinbuchstaben, eine Ziffer sowie ein Sonderzeichen enthalten. Das Administratorpasswort wird verwendet, um über SSH eine Fernverbindung zu Nodo herzustellen. Es kann später unter „DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH“ geändert werden.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
@@ -1576,12 +1573,11 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>Das Monero Research Lab (MRL) hat beschlossen, allen Monero-Knotenbetreibern zu empfehlen, eine Sperrliste mit IP-Adressen von mutmaßlichen Spionageknoten zu aktivieren. Diese Spionageknoten können die Privatsphäre der Monero-Nutzer beeinträchtigen.
+        <translation>Das Monero Research Lab (MRL) hat beschlossen, allen Monero-NODO-Betreibern zu empfehlen, eine Sperrliste mit IP-Adressen von mutmaßlichen Spionageknoten zu aktivieren. Diese Spionageknoten können die Privatsphäre der Monero-Nutzer beeinträchtigen.
 
 Das standardmäßige Blockieren der IP-Adressen ist technisch möglich, würde jedoch einen Präzedenzfall schaffen, bei dem IP-Adressen durch einen nicht dezentralisierten Entscheidungsprozess blockiert werden. Das MRL hat beschlossen, Knotenbetreiber zu bitten, diese IP-Adressen freiwillig statt standardmäßig zu blockieren. Wir empfehlen, alle Sperrlisten zu aktivieren, bis eine dauerhaftere Lösung gefunden werden kann.
 
-Weitere Informationen zu diesem Thema sowie häufig gestellte Fragen (FAQs) finden Sie im offiziellen Repository von Monero:
-https://github.com/monero-project/meta/issues/1124</translation>
+Weitere Informationen zu diesem Thema sowie häufig gestellte Fragen (FAQs) finden Sie im offiziellen Repository von Monero: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -1591,9 +1587,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>Bitte legen Sie Ihre 6-stellige Sperr-PIN fest. Die Sperr-PIN dient zum Entsperren des Geräts.
-
-Sie kann später unter „GERÄT &gt; SYSTEM &gt; PIN-EINSTELLUNGEN“ geändert werden.</translation>
+        <translation>Bitte legen Sie Ihre 6-stellige Sperr-PIN fest. Die Sperr-PIN dient zum Entsperren des Geräts. Sie kann später unter „GERÄT &gt; SYSTEM &gt; PIN-EINSTELLUNGEN“ geändert werden.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
@@ -1624,12 +1618,12 @@ Sie kann später unter „GERÄT &gt; SYSTEM &gt; PIN-EINSTELLUNGEN“ geändert
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="126"/>
         <source>NODE</source>
-        <translation>NODE</translation>
+        <translation>NODO</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="153"/>
         <source>MONEROPAY</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="139"/>
@@ -1948,7 +1942,7 @@ Sie kann später unter „GERÄT &gt; SYSTEM &gt; PIN-EINSTELLUNGEN“ geändert
     <message>
         <location filename="../qml/NodoMessages.qml" line="118"/>
         <source>IP couldn't be read!</source>
-        <translation>Die IP-Adresse konnte nicht gelesen werden!</translation>
+        <translation>IP konnte nicht gelesen werden!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="121"/>
@@ -1978,7 +1972,7 @@ Sie kann später unter „GERÄT &gt; SYSTEM &gt; PIN-EINSTELLUNGEN“ geändert
     <message>
         <location filename="../qml/NodoMessages.qml" line="138"/>
         <source>Disconnected</source>
-        <translation>Nicht verbunden</translation>
+        <translation>Nicht Verbunden</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="149"/>
@@ -2036,7 +2030,7 @@ Sie kann später unter „GERÄT &gt; SYSTEM &gt; PIN-EINSTELLUNGEN“ geändert
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="219"/>
         <source>MONERO DAEMON</source>
-        <translation>MONERO-DAEMON</translation>
+        <translation>MONERO DAEMON</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="246"/>
@@ -2066,7 +2060,7 @@ Sie kann später unter „GERÄT &gt; SYSTEM &gt; PIN-EINSTELLUNGEN“ geändert
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="375"/>
         <source>Daemon</source>
-        <translation>Dämon</translation>
+        <translation>Daemon</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="387"/>
@@ -2119,7 +2113,7 @@ Sie kann später unter „GERÄT &gt; SYSTEM &gt; PIN-EINSTELLUNGEN“ geändert
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="102"/>
         <source>DISCONNECTED</source>
-        <translation>NICHT VERBUNDEN</translation>
+        <translation>GETRENNT</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="107"/>
@@ -2201,7 +2195,7 @@ Sie kann später unter „GERÄT &gt; SYSTEM &gt; PIN-EINSTELLUNGEN“ geändert
     <message>
         <location filename="../qml/NodoTimezones.qml" line="11"/>
         <source>(UTC +04:00) Gulf Standard Time (GST)</source>
-        <translation>(UTC +04:00) Gulf Standard Time (GST)</translation>
+        <translation>(UTC +04:00) Golf Standard Time (GST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="12"/>
@@ -2211,7 +2205,7 @@ Sie kann später unter „GERÄT &gt; SYSTEM &gt; PIN-EINSTELLUNGEN“ geändert
     <message>
         <location filename="../qml/NodoTimezones.qml" line="13"/>
         <source>(UTC +05:00) Pakistan Standard Time (PKT)</source>
-        <translation>(UTC +05:00) Pakistanische Standardzeit (PKT)</translation>
+        <translation>(UTC +05:00) Pakistan Standard Time (PKT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="14"/>
@@ -2341,12 +2335,12 @@ Sie kann später unter „GERÄT &gt; SYSTEM &gt; PIN-EINSTELLUNGEN“ geändert
     <message>
         <location filename="../qml/NodoTimezones.qml" line="39"/>
         <source>(UTC -07:00) Mountain Standard Time (MST)</source>
-        <translation>(UTC -07:00) Mountain Standard Time (MST)</translation>
+        <translation>(UTC -07:00) Bergzeit (MST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="40"/>
         <source>(UTC -08:00) Pacific Standard Time (PST)</source>
-        <translation>(UTC -08:00) Pacific Standard Time (PST)</translation>
+        <translation>(UTC -08:00) Pazifische Standardzeit (PST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="41"/>
@@ -2385,8 +2379,7 @@ Sie kann später unter „GERÄT &gt; SYSTEM &gt; PIN-EINSTELLUNGEN“ geändert
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>Herunterfahren in 5 Sekunden.
-Zum Abbrechen loslassen.</translation>
+        <translation>Herunterfahren in 5 Sekunden. Zum Abbrechen loslassen.</translation>
     </message>
 </context>
 </TS>

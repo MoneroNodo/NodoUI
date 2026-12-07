@@ -24,7 +24,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Digital Clock</source>
-        <translation>Цифров часовник</translation>
+        <translation>Цифров Часовник</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="105"/>
@@ -50,7 +50,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="444"/>
         <source>Price Ticker</source>
-        <translation>Тикър за цени</translation>
+        <translation>Ценов Тикър</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -74,7 +74,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Display Off</source>
-        <translation>Изключен дисплей</translation>
+        <translation>Изключен Дисплей</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -82,7 +82,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>None</source>
-        <translation>Няма</translation>
+        <translation>НЯМА</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="270"/>
@@ -213,7 +213,7 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="151"/>
         <source>Username</source>
-        <translation>Потребителско име</translation>
+        <translation>Потребителско Име</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="168"/>
@@ -223,17 +223,17 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="292"/>
         <source>Confirm with PIN to change the password</source>
-        <translation>Потвърдете с ПИН-кода, за да промените паролата</translation>
+        <translation>Потвърдете с ПИН да промените паролата</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="226"/>
         <source>New Password</source>
-        <translation>Нова парола</translation>
+        <translation>Нова Парола</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="265"/>
         <source>Re-enter New Password</source>
-        <translation>Въведете отново новата парола</translation>
+        <translation>Въведете отново Новата парола</translation>
     </message>
 </context>
 <context>
@@ -249,7 +249,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
-        <translation>Безопасно изключване</translation>
+        <translation>Безопасно Изключване</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="28"/>
@@ -259,17 +259,17 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="46"/>
         <source>Change PIN and toggle device lock PIN</source>
-        <translation>Промяна на ПИН-кода и включване/изключване на ПИН-кода за заключване на устройството</translation>
+        <translation>Промяна на ПИН и включване/изключване на ПИН за заключване на устройството</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
         <source>ADMIN &amp; SSH</source>
-        <translation>АДМИНИСТРАЦИЯ И SSH</translation>
+        <translation>АДМИН И SSH</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="72"/>
         <source>Change Admin Password and toggle SSH</source>
-        <translation>Промяна на администраторската парола и активиране/деактивиране на SSH</translation>
+        <translation>Промяна на Администраторската парола и включване/изключване на SSH</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
@@ -283,7 +283,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
         <source>View Logs for Monero, NodoUI, LWS and Kernel</source>
-        <translation>Преглед на логовете за Monero, NodoUI, LWS и ядрото</translation>
+        <translation>Преглед на логовете за Monero, NodoUI, LWS и Kernel</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="105"/>
@@ -293,7 +293,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="127"/>
         <source>Safe Restart</source>
-        <translation>Безопасно възобновяване</translation>
+        <translation>Безопасно Възобновяване</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="135"/>
@@ -370,7 +370,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
         <source>Force Updates, if found, this button will stay greyed out during the update process.</source>
-        <translation>Принудителни актуализации – ако бъдат открити, този бутон ще остане неактивен по време на процеса на актуализация.</translation>
+        <translation>Принудителни актуализации – ако бъдат открити, този бутон ще остане затъмнен по време на процеса на актуализация.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="54"/>
@@ -385,7 +385,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
         <source>Monero Daemon</source>
-        <translation>Демон на Monero</translation>
+        <translation>Monero Daemon</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
@@ -405,7 +405,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="263"/>
         <source>Updates will still run for Monero, LWS and MoneroPay.</source>
-        <translation>Актуализациите за Monero, LWS и MoneroPay ще продължат да се изпълняват.</translation>
+        <translation>Актуализациите за Monero, LWS и MoneroPay ще продължат да се извършват.</translation>
     </message>
 </context>
 <context>
@@ -426,7 +426,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="76"/>
         <source>RESCAN</source>
-        <translation>ПРЕСКАНИРАНЕ</translation>
+        <translation>ПРЕОСКАНИРАНЕ</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="102"/>
@@ -482,12 +482,12 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="224"/>
         <source>Private View Key</source>
-        <translation>Ключ за частен преглед</translation>
+        <translation>Частен ключ за гледане</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="265"/>
         <source>Adding wallets is not possible while the Monero Daemon is not synchronized.</source>
-        <translation>Добавянето на портфейли не е възможно, докато демонът на Monero не е синхронизиран.</translation>
+        <translation>Добавянето на портфейли не е възможно, докато Monero Daemon не е синхронизиран.</translation>
     </message>
 </context>
 <context>
@@ -585,7 +585,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="92"/>
         <source>Waiting</source>
-        <translation>В очакване</translation>
+        <translation>Очакване</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="131"/>
@@ -615,7 +615,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="160"/>
         <source>Transaction ID</source>
-        <translation>Идентификационен номер на транзакцията</translation>
+        <translation>ID на транзакцията</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="180"/>
@@ -638,7 +638,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="116"/>
         <source>AWAITING PAYMENT</source>
-        <translation>В очакване на плащане</translation>
+        <translation>В ОЧАКВАНЕ НА ПЛАЩАНЕ</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="127"/>
@@ -686,7 +686,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="201"/>
         <source>Transaction ID</source>
-        <translation>Идентификационен номер на транзакцията</translation>
+        <translation>ID на транзакцията</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="88"/>
@@ -710,7 +710,7 @@
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="92"/>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="134"/>
         <source>Value out of range</source>
-        <translation>Стойността е извън допустимия диапазон</translation>
+        <translation>Стойността е извън диапазона</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="152"/>
@@ -725,7 +725,7 @@
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="207"/>
         <source>0 Confirmations</source>
-        <translation>0 потвърждения</translation>
+        <translation>0 Потвърждения</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="227"/>
@@ -753,7 +753,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="176"/>
         <source>CLEAR ADDRESS</source>
-        <translation>ИЗЧИСТВАНЕ НА АДРЕСА</translation>
+        <translation>ИЗЧИСТИ АДРЕС</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="183"/>
@@ -801,28 +801,28 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="179"/>
         <source>Peers</source>
-        <translation>Съученици</translation>
+        <translation>Връстници</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="210"/>
         <source>Upload Speed</source>
-        <translation>Скорост на качване</translation>
+        <translation>СКОРОСТ НА КАЧВАНЕ</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="301"/>
         <source>Download Speed</source>
-        <translation>Скорост на изтегляне</translation>
+        <translation>СКОРОСТ НА ИЗТЕГЛЯНЕ</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="406"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Демонът на Monero ще се рестартира, за да приложи промените.</translation>
+        <translation>Monero Daemon ще се рестартира, за да приложи промените.</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="252"/>
         <location filename="../qml/NodeBandwidthScreen.qml" line="343"/>
         <source>Unlimited</source>
-        <translation>Без ограничения</translation>
+        <translation>Без ограничение</translation>
     </message>
 </context>
 <context>
@@ -830,7 +830,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="41"/>
         <source>NODE IP BANLIST</source>
-        <translation>СПИСЪК С БЛОКИРАНИ IP АДРЕСИ НА ВЪЗЛИ</translation>
+        <translation>СПИСЪК С ЗАБРАНЕНИ IP АДРЕСИ НА ВЪЗЛИ</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="71"/>
@@ -845,7 +845,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="133"/>
         <source>DNS Banlist</source>
-        <translation>Списък със забранени DNS адреси</translation>
+        <translation>DNS Забранителен списък</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="145"/>
@@ -860,7 +860,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="184"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Демонът на Monero ще се рестартира, за да приложи промените.</translation>
+        <translation>Monero Daemon ще се рестартира, за да приложи промените.</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="199"/>
@@ -870,12 +870,11 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>Изследователската лаборатория на Monero (MRL) реши да препоръча на всички оператори на възли на Monero да активират списък за блокиране на IP адреси на възли, за които се подозира, че шпионират. Тези шпионски възли могат да нарушат поверителността на потребителите на Monero.
+        <translation>Изследователската лаборатория на Monero (MRL) реши да препоръча на всички оператори на възли на Monero да активират списък за блокиране на IP адреси на възли, за които се подозира, че шпионират. Тези шпионски възли могат да намалят неприкосновеността на личния живот на потребителите на Monero.
 
 Блокирането на IP адресите по подразбиране е технически възможно, но това би създало прецедент за блокиране на IP адреси чрез процес на вземане на решения, който не е децентрализиран. MRL реши да помоли операторите на възли да блокират тези IP адреси доброволно, вместо по подразбиране. Препоръчваме да активирате всички списъци със забранени адреси, докато не бъде намерено по-трайно решение.
 
-Повече информация по този въпрос и често задавани въпроси можете да намерите в официалното хранилище на Monero:
-https://github.com/monero-project/meta/issues/1124</translation>
+Повече информация по този въпрос и често задавани въпроси можете да намерите в официалното хранилище на Monero: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -888,7 +887,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="159"/>
         <source>Allow wallets to connect only through Tor and I2P, enable on untrusted networks.</source>
-        <translation>Позволете на портфейлите да се свързват само чрез Tor и I2P; активирайте тази опция в ненадеждни мрежи.</translation>
+        <translation>Позволете на портфейлите да се свързват само чрез Tor и I2P; активирайте тази опция в недоверителни мрежи.</translation>
     </message>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
@@ -952,7 +951,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="79"/>
         <source>Private Node</source>
-        <translation>Частен възел</translation>
+        <translation>Частен Nodo</translation>
     </message>
     <message>
         <source>Require wallets to enter a username and password to use this node.</source>
@@ -961,12 +960,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password.</source>
-        <translation>Наложете изискване за въвеждане на потребителско име и парола при достъп до портфейлите.</translation>
+        <translation>Изисквайте от портфейлите да въвеждат потребителско име и парола.</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="146"/>
         <source>Username</source>
-        <translation>Потребителско име</translation>
+        <translation>Потребителско Име</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="161"/>
@@ -976,7 +975,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="202"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Демонът на Monero ще се рестартира, за да приложи промените.</translation>
+        <translation>Monero Daemon ще се рестартира, за да приложи промените.</translation>
     </message>
 </context>
 <context>
@@ -1271,17 +1270,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="59"/>
         <source>United Arab Emirates Dirham</source>
-        <translation>Дирхам на Обединените арабски емирства</translation>
+        <translation>Дирхам на Обединените Арабски Емирства</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="60"/>
         <source>Argentine Peso</source>
-        <translation>Аржентинско песо</translation>
+        <translation>Аржентинско Песо</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="61"/>
         <source>Australian Dollar</source>
-        <translation>Австралийски долар</translation>
+        <translation>Австралийски Долар</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="62"/>
@@ -1311,17 +1310,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="67"/>
         <source>Canadian Dollar</source>
-        <translation>Канадски долар</translation>
+        <translation>Канадски Долар</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="68"/>
         <source>Swiss Franc</source>
-        <translation>Швейцарски франк</translation>
+        <translation>Швейцарски Франк</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="69"/>
         <source>Chilean Peso</source>
-        <translation>Чилианско песо</translation>
+        <translation>Чилийско песо</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="70"/>
@@ -1336,7 +1335,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="72"/>
         <source>Danish Krone</source>
-        <translation>Датска крона</translation>
+        <translation>Датска Крона</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="73"/>
@@ -1351,37 +1350,37 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="75"/>
         <source>British Pound Sterling</source>
-        <translation>Британска лира стерлинга</translation>
+        <translation>Британска лира стерлинг</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="76"/>
         <source>Georgian Lari</source>
-        <translation>Грузински лари</translation>
+        <translation>Грузински Лари</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="77"/>
         <source>Hong Kong Dollar</source>
-        <translation>Хонконгски долар</translation>
+        <translation>Хонконгски Долар</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="78"/>
         <source>Hungarian Forint</source>
-        <translation>Унгарски форинт</translation>
+        <translation>Унгарски Форинт</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="79"/>
         <source>Indonesian Rupiah</source>
-        <translation>Индонезийска рупия</translation>
+        <translation>Индонезийска Рупия</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="80"/>
         <source>Israeli New Shekel</source>
-        <translation>Израелски нов шекел</translation>
+        <translation>Израелски Нов Шекел</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="81"/>
         <source>Indian Rupee</source>
-        <translation>Индийска рупия</translation>
+        <translation>Индийска Рупия</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="82"/>
@@ -1396,7 +1395,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="84"/>
         <source>Kuwaiti Dinar</source>
-        <translation>Кувейтски динар</translation>
+        <translation>Кувейтски Динар</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="85"/>
@@ -1406,17 +1405,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="86"/>
         <source>Sri Lankan Rupee</source>
-        <translation>Шриланкийска рупия</translation>
+        <translation>Шриланкийска Рупия</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="87"/>
         <source>Myanmar Kyat</source>
-        <translation>Мианмарски киат</translation>
+        <translation>Мианмарски Киат</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="88"/>
         <source>Mexican Peso</source>
-        <translation>Мексиканско песо</translation>
+        <translation>Мексиканско Песо</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="89"/>
@@ -1426,7 +1425,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="90"/>
         <source>Nigerian Naira</source>
-        <translation>нигерийска найра</translation>
+        <translation>Нигерийска Найра</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="91"/>
@@ -1436,17 +1435,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="92"/>
         <source>New Zealand Dollar</source>
-        <translation>Новозеландски долар</translation>
+        <translation>Новозеландски Долар</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="93"/>
         <source>Philippine Peso</source>
-        <translation>Филипинско песо</translation>
+        <translation>Филипинско Песо</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="94"/>
         <source>Pakistani Rupee</source>
-        <translation>Пакистанска рупия</translation>
+        <translation>Пакистанска Рупия</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="95"/>
@@ -1456,7 +1455,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="96"/>
         <source>Russian Ruble</source>
-        <translation>Руска рубла</translation>
+        <translation>Руска Рубла</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="97"/>
@@ -1466,22 +1465,22 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="98"/>
         <source>Swedish Krona</source>
-        <translation>Шведска крона</translation>
+        <translation>Шведска Крона</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="99"/>
         <source>Singapore Dollar</source>
-        <translation>Сингапурски долар</translation>
+        <translation>Сингапурски Долар</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="100"/>
         <source>Thai Baht</source>
-        <translation>Тайландски бат</translation>
+        <translation>Тайландски Бат</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="101"/>
         <source>Turkish Lira</source>
-        <translation>Турска лира</translation>
+        <translation>Турска Лира</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="102"/>
@@ -1491,32 +1490,32 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="103"/>
         <source>United States Dollar</source>
-        <translation>Американски долар</translation>
+        <translation>Американски Долар</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="104"/>
         <source>Ukrainian Hryvnia</source>
-        <translation>Украинска гривна</translation>
+        <translation>Украинска Гривна</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="105"/>
         <source>Venezuelan Bolívar</source>
-        <translation>Венецуелски боливар</translation>
+        <translation>Венецуелски Боливар</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="106"/>
         <source>Vietnamese Dong</source>
-        <translation>виетнамски донг</translation>
+        <translation>Виетнамски донг</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="107"/>
         <source>Silver Ounce</source>
-        <translation>Сребърна унция</translation>
+        <translation>Сребърна Унция</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="108"/>
         <source>Gold Ounce</source>
-        <translation>Златна унция</translation>
+        <translation>Златна Унция</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="109"/>
@@ -1536,14 +1535,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>Моля, задайте паролата си за администратор. Паролата за администратор трябва да съдържа най-малко 8 символа, включващи главни и малки букви, цифра и специален символ.
-
-Паролата за администратор се използва за отдалечено свързване с Nodo чрез SSH. Тя може да бъде променена по-късно в менюто „УСТРОЙСТВО“ &gt; „СИСТЕМА“ &gt; „АДМИНИСТРАТОР И SSH“.</translation>
+        <translation>Моля, задайте паролата си за администратор. Паролата за администратор трябва да съдържа най-малко 8 символа, включващи главни и малки букви, цифра и специален символ. Паролата за администратор се използва за отдалечено свързване към Nodo чрез SSH. Тя може да бъде променена по-късно в менюто „DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH“.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
         <source>New Admin Password</source>
-        <translation>Нова парола за администратора</translation>
+        <translation>Нова Парола за Администратора</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="207"/>
@@ -1556,7 +1553,7 @@ The Admin Password is used to connect to Nodo remotely via SSH. It can be change
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="31"/>
         <source>Enable All Banlists</source>
-        <translation>Активиране на всички списъци с блокирани потребители</translation>
+        <translation>Активиране на Всички Списъци с Забранени Думи</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="54"/>
@@ -1576,12 +1573,11 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>Изследователската лаборатория на Monero (MRL) реши да препоръча на всички оператори на възли на Monero да активират списък за блокиране на IP адреси на възли, за които се подозира, че шпионират. Тези шпионски възли могат да нарушат поверителността на потребителите на Monero.
+        <translation>Изследователската лаборатория на Monero (MRL) реши да препоръча на всички оператори на възли на Monero да активират списък за блокиране на IP адреси на възли, за които се подозира, че шпионират. Тези шпионски възли могат да намалят неприкосновеността на личния живот на потребителите на Monero.
 
 Блокирането на IP адресите по подразбиране е технически възможно, но това би създало прецедент за блокиране на IP адреси чрез процес на вземане на решения, който не е децентрализиран. MRL реши да помоли операторите на възли да блокират тези IP адреси доброволно, вместо по подразбиране. Препоръчваме да активирате всички списъци със забранени адреси, докато не бъде намерено по-трайно решение.
 
-Повече информация по този въпрос и често задавани въпроси можете да намерите в официалното хранилище на Monero:
-https://github.com/monero-project/meta/issues/1124</translation>
+Повече информация по този въпрос и често задавани въпроси можете да намерите в официалното хранилище на Monero: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -1591,9 +1587,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>Моля, задайте 6-цифрен PIN код за заключване. PIN кодът за заключване се използва за отключване на устройството.
-
-Той може да бъде променен по-късно в менюто „УСТРОЙСТВО“ &gt; „СИСТЕМА“ &gt; „НАСТРОЙКИ НА PIN КОДА“.</translation>
+        <translation>Моля, задайте 6-цифрен PIN код за заключване. PIN кодът за заключване се използва за отключване на устройството. Той може да бъде променен по-късно в менюто „УСТРОЙСТВО“ &gt; „СИСТЕМА“ &gt; „НАСТРОЙКИ НА PIN КОДА“.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
@@ -1629,7 +1623,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="153"/>
         <source>MONEROPAY</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="139"/>
@@ -1647,7 +1641,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="66"/>
         <source>Lock with PIN</source>
-        <translation>Заключване с ПИН код</translation>
+        <translation>Заключване с ПИН</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="109"/>
@@ -1740,12 +1734,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="61"/>
         <source>DISCONNECT</source>
-        <translation>ПРЕКЪСНИ ВРЪЗКАТА</translation>
+        <translation>ПРЕКЪСВАНЕ</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="62"/>
         <source>DISCONNECTING</source>
-        <translation>ПРЕКЪСВАНЕ НА ВРЪЗКАТА</translation>
+        <translation>ПРЕКЪСВАНЕ</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="63"/>
@@ -1765,7 +1759,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="66"/>
         <source>SSID</source>
-        <translation>SSID</translation>
+        <translation>ИМЕ НА МРЕЖА</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="67"/>
@@ -1781,7 +1775,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="69"/>
         <source>Subnet Mask</source>
-        <translation>Маска на подмрежата</translation>
+        <translation>Маска на Подмрежата</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="70"/>
@@ -1796,7 +1790,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="72"/>
         <source>Device Speed</source>
-        <translation>Скорост на устройството</translation>
+        <translation>СКОРОСТ НА УСТРОЙСТВОТО</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="73"/>
@@ -1826,12 +1820,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="78"/>
         <source>Available Networks</source>
-        <translation>Налични мрежи</translation>
+        <translation>Налични Мрежи</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="79"/>
         <source>ADVANCED</source>
-        <translation>НАПРЕДНАЛО НИВО</translation>
+        <translation>НАПРЕДНАЛО</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="81"/>
@@ -1847,12 +1841,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="85"/>
         <source>New PIN is set</source>
-        <translation>Новият ПИН код е зададен</translation>
+        <translation>Новият ПИН е зададен</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="86"/>
         <source>PIN codes do not match.</source>
-        <translation>PIN кодовете не съвпадат.</translation>
+        <translation>ПИН кодовете не съвпадат.</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="87"/>
@@ -1872,7 +1866,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="90"/>
         <source>ACCEPT</source>
-        <translation>ПРИЕМИ</translation>
+        <translation>ПРИЕМАМ</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="93"/>
@@ -1882,7 +1876,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="122"/>
         <source>New PIN is set.</source>
-        <translation>Новият ПИН код е зададен.</translation>
+        <translation>Новият ПИН е зададен.</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="123"/>
@@ -1913,7 +1907,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="91"/>
         <source>Blockchain storage not found!</source>
-        <translation>Не беше открито хранилище на блокчейна!</translation>
+        <translation>Хранилище на блокчейна не беше открито!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="92"/>
@@ -1928,7 +1922,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="114"/>
         <source>Restarting tor service failed!</source>
-        <translation>Не успяхме да рестартираме услугата tor!</translation>
+        <translation>Не успяхме да рестартираме услугата Tor!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="115"/>
@@ -1948,7 +1942,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="118"/>
         <source>IP couldn't be read!</source>
-        <translation>Не беше възможно да се прочете IP адресът!</translation>
+        <translation>IP не може да се прочете!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="121"/>
@@ -1963,22 +1957,22 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="135"/>
         <source>Waiting</source>
-        <translation>В очакване</translation>
+        <translation>Очакване</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="136"/>
         <source>Connected</source>
-        <translation>Свързано</translation>
+        <translation>СВЪРЗАНО</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="137"/>
         <source>No Internet</source>
-        <translation>Няма интернет</translation>
+        <translation>НЯМА ИНТЕРНЕТ</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="138"/>
         <source>Disconnected</source>
-        <translation>Без връзка</translation>
+        <translation>Без Връзка</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="149"/>
@@ -2051,7 +2045,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="282"/>
         <source>Peers</source>
-        <translation>Съученици</translation>
+        <translation>Връстници</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="330"/>
@@ -2066,7 +2060,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="375"/>
         <source>Daemon</source>
-        <translation>Демон</translation>
+        <translation>Daemon</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="387"/>
@@ -2109,7 +2103,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>
         <source>Uptime</source>
-        <translation>Време на работа</translation>
+        <translation>Време На Работа</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>
@@ -2171,12 +2165,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="5"/>
         <source>(UTC +00:00) Coordinated Universal Time (UTC)</source>
-        <translation>(UTC +00:00) Координирано универсално време (UTC)</translation>
+        <translation>(UTC +00:00) Координирано Универсално Време (UTC)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="6"/>
         <source>(UTC +00:00) Greenwich Mean Time (GMT)</source>
-        <translation>(UTC +00:00) Средно време по Гринуич (GMT)</translation>
+        <translation>(UTC +00:00) Средно Време По Гринуич (GMT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="7"/>
@@ -2186,87 +2180,87 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="8"/>
         <source>(UTC +02:00) Eastern European Time (EET)</source>
-        <translation>(UTC +02:00) Източноевропейско време (EET)</translation>
+        <translation>(UTC +02:00) Източноевропейско Време (EET)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="9"/>
         <source>(UTC +03:00) Moscow Standard Time (MSK)</source>
-        <translation>(UTC +03:00) Московско стандартно време (MSK)</translation>
+        <translation>(UTC +03:00) Московско Стандартно Време (MSK)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="10"/>
         <source>(UTC +03:30) Iran Standard Time (IRST)</source>
-        <translation>(UTC +03:30) Стандартно иранско време (IRST)</translation>
+        <translation>(UTC +03:30) Стандартно Иранско Време (IRST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="11"/>
         <source>(UTC +04:00) Gulf Standard Time (GST)</source>
-        <translation>(UTC +04:00) Стандартно време на Персийския залив (GST)</translation>
+        <translation>(UTC +04:00) Стандартно Време на Персийския Залив (GST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="12"/>
         <source>(UTC +04:30) Afghanistan Time (AFT)</source>
-        <translation>(UTC +04:30) Афганистанско време (AFT)</translation>
+        <translation>(UTC +04:30) Афганистанско Време (AFT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="13"/>
         <source>(UTC +05:00) Pakistan Standard Time (PKT)</source>
-        <translation>(UTC +05:00) Стандартно време в Пакистан (PKT)</translation>
+        <translation>(UTC +05:00) Стандартно Време В Пакистан (PKT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="14"/>
         <source>(UTC +05:30) Indian Standard Time (IST)</source>
-        <translation>(UTC +05:30) Индийско стандартно време (IST)</translation>
+        <translation>(UTC +05:30) Индийско Стандартно Време (IST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="15"/>
         <source>(UTC +05:45) Nepal Time (NPT)</source>
-        <translation>(UTC +05:45) Непалско време (NPT)</translation>
+        <translation>(UTC +05:45) Непалско Време (NPT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="16"/>
         <source>(UTC +06:00) Bangladesh Standard Time (BST)</source>
-        <translation>(UTC +06:00) Стандартно време в Бангладеш (BST)</translation>
+        <translation>(UTC +06:00) Стандартно Време В Бангладеш (BST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="17"/>
         <source>(UTC +06:30) Myanmar Time (MMT)</source>
-        <translation>(UTC +06:30) Време в Мианмар (MMT)</translation>
+        <translation>(UTC +06:30) Време В Мианмар (MMT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="18"/>
         <source>(UTC +07:00) Indochina Time (ICT)</source>
-        <translation>(UTC +07:00) Индокитайско време (ICT)</translation>
+        <translation>(UTC +07:00) Индокитайско Време (ICT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="19"/>
         <source>(UTC +08:00) China Standard Time (CST)</source>
-        <translation>(UTC +08:00) Китайско стандартно време (CST)</translation>
+        <translation>(UTC +08:00) Китайско Стандартно Време (CST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="20"/>
         <source>(UTC +08:45) Australian Central Western Standard Time (ACWST)</source>
-        <translation>(UTC +08:45) Австралийско централно-западно стандартно време (ACWST)</translation>
+        <translation>(UTC +08:45) Австралийско Централно-Западно Стандартно Време (ACWST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="21"/>
         <source>(UTC +09:00) Japan Standard Time (JST)</source>
-        <translation>(UTC +09:00) Стандартно японско време (JST)</translation>
+        <translation>(UTC +09:00) Стандартно Японско Време (JST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="22"/>
         <source>(UTC +09:30) Australian Central Standard Time (ACST)</source>
-        <translation>(UTC +09:30) Австралийско централно стандартно време (ACST)</translation>
+        <translation>(UTC +09:30) Австралийско Централно Стандартно Време (ACST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="23"/>
         <source>(UTC +10:00) Australian Eastern Standard Time (AEST)</source>
-        <translation>(UTC +10:00) Австралийско източно стандартно време (AEST)</translation>
+        <translation>(UTC +10:00) Австралийско Източно Стандартно Време (AEST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="24"/>
         <source>(UTC +10:30) Lord Howe Standard Time (LHST)</source>
-        <translation>(UTC +10:30) Стандартно време на Лорд Хау (LHST)</translation>
+        <translation>(UTC +10:30) Стандартно Време на Лорд Хау (LHST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="25"/>
@@ -2281,12 +2275,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="27"/>
         <source>(UTC +12:00) New Zealand Standard Time (NZST)</source>
-        <translation>(UTC +12:00) Стандартно новозеландско време (NZST)</translation>
+        <translation>(UTC +12:00) Стандартно Новозеландско Време (NZST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="28"/>
         <source>(UTC +12:45) Chatham Standard Time (CHAST)</source>
-        <translation>(UTC +12:45) Стандартно време в Чатъм (CHAST)</translation>
+        <translation>(UTC +12:45) Стандартно Време В Чатъм (CHAST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="29"/>
@@ -2311,57 +2305,57 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="33"/>
         <source>(UTC -03:00) Amazon Standard Time (AMT)</source>
-        <translation>(UTC -03:00) Стандартно време на Амазонка (AMT)</translation>
+        <translation>(UTC -03:00) Стандартно Време на Амазонка (AMT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="34"/>
         <source>(UTC -03:30) Newfoundland Standard Time (NST)</source>
-        <translation>(UTC -03:30) Стандартно време в Нюфаундленд (NST)</translation>
+        <translation>(UTC -03:30) Стандартно Време В Нюфаундленд (NST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="35"/>
         <source>(UTC -04:00) Atlantic Standard Time (AST)</source>
-        <translation>(UTC -04:00) Атлантическо стандартно време (AST)</translation>
+        <translation>(UTC -04:00) Атлантическо Стандартно Време (AST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="36"/>
         <source>(UTC -04:30) Venezuelan Standard Time (VET)</source>
-        <translation>(UTC -04:30) Венецуелско стандартно време (VET)</translation>
+        <translation>(UTC -04:30) Венецуелско Стандартно Време (VET)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="37"/>
         <source>(UTC -05:00) Eastern Standard Time (EST)</source>
-        <translation>(UTC -05:00) Източно стандартно време (EST)</translation>
+        <translation>(UTC -05:00) Източно Стандартно Време (EST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="38"/>
         <source>(UTC -06:00) Central Standard Time (CST)</source>
-        <translation>(UTC -06:00) Централно стандартно време (CST)</translation>
+        <translation>(UTC -06:00) Централно Стандартно Време (CST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="39"/>
         <source>(UTC -07:00) Mountain Standard Time (MST)</source>
-        <translation>(UTC -07:00) Планинско стандартно време (MST)</translation>
+        <translation>(UTC -07:00) Планинско Стандартно Време (MST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="40"/>
         <source>(UTC -08:00) Pacific Standard Time (PST)</source>
-        <translation>(UTC -08:00) Тихоокеанско стандартно време (PST)</translation>
+        <translation>(UTC -08:00) Тихоокеанско Стандартно Време (PST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="41"/>
         <source>(UTC -09:00) Alaska Standard Time (AKST)</source>
-        <translation>(UTC -09:00) Стандартно време в Аляска (AKST)</translation>
+        <translation>(UTC -09:00) Стандартно Време В Аляска (AKST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="42"/>
         <source>(UTC -10:00) Hawaii-Aleutian Standard Time (HAST)</source>
-        <translation>(UTC -10:00) Стандартно време на Хавайските и Алеутските острови (HAST)</translation>
+        <translation>(UTC -10:00) Стандартно Време на Хавайските и Алеутските Острови (HAST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="43"/>
         <source>(UTC -11:00) Samoa Standard Time (SST)</source>
-        <translation>(UTC -11:00) Стандартно време в Самоа (SST)</translation>
+        <translation>(UTC -11:00) Стандартно Време В Самоа (SST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="44"/>
@@ -2385,8 +2379,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>Изключване след 5 секунди.
-Отпуснете бутона, за да отмените.</translation>
+        <translation>Изключване след 5 секунди. Отпуснете, за да отмените.</translation>
     </message>
 </context>
 </TS>

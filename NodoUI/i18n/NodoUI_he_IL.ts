@@ -50,7 +50,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="444"/>
         <source>Price Ticker</source>
-        <translation>עדכון מחירים</translation>
+        <translation>מחיר Ticker</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -74,7 +74,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Display Off</source>
-        <translation>כיבוי תצוגה</translation>
+        <translation>כיבוי התצוגה</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -126,7 +126,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="546"/>
         <source>MANAGE</source>
-        <translation>ניהול</translation>
+        <translation>MANAGE</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="357"/>
@@ -172,12 +172,12 @@
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="29"/>
         <source>WI-FI</source>
-        <translation>Wi-Fi</translation>
+        <translation>ווי-פי</translation>
     </message>
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="39"/>
         <source>ETHERNET</source>
-        <translation>אתרנט</translation>
+        <translation>ETHERNET</translation>
     </message>
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="49"/>
@@ -200,7 +200,7 @@
     <message>
         <location filename="../qml/DevicePinScreen.qml" line="29"/>
         <source>PIN SETTINGS</source>
-        <translation>הגדרות PIN</translation>
+        <translation>הגדרות ה-PIN</translation>
     </message>
 </context>
 <context>
@@ -218,7 +218,7 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="168"/>
         <source>CHANGE ADMIN PASSWORD</source>
-        <translation>שינוי סיסמת מנהל המערכת</translation>
+        <translation>שינוי סיסמת מנהל</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="292"/>
@@ -254,27 +254,27 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="28"/>
         <source>PIN SETTINGS</source>
-        <translation>הגדרות PIN</translation>
+        <translation>הגדרות ה-PIN</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="46"/>
         <source>Change PIN and toggle device lock PIN</source>
-        <translation>שינוי קוד ה-PIN והפעלת/כיבוי נעילת המכשיר באמצעות קוד ה-PIN</translation>
+        <translation>שינוי PIN והפעלה/כיבוי נעילת המכשיר ב-PIN</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
         <source>ADMIN &amp; SSH</source>
-        <translation>ניהול ו-SSH</translation>
+        <translation>ADMIN &amp; SSH</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="72"/>
         <source>Change Admin Password and toggle SSH</source>
-        <translation>שינוי סיסמת מנהל והפעלה/כיבוי של SSH</translation>
+        <translation>שינוי סיסמת Admin והפעלה/כיבוי של SSH</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
-        <translation>יומנים</translation>
+        <translation>LOGS</translation>
     </message>
     <message>
         <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
@@ -283,12 +283,12 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
         <source>View Logs for Monero, NodoUI, LWS and Kernel</source>
-        <translation>הצגת יומנים עבור Monero, NodoUI, LWS ו-Kernel</translation>
+        <translation>צפייה ביומנים עבור Monero, NodoUI, LWS ו-Kernel</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="105"/>
         <source>RESTART</source>
-        <translation>הפעלה מחדש</translation>
+        <translation>RESTART</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="127"/>
@@ -324,7 +324,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="305"/>
         <source>Will delete all LWS data.</source>
-        <translation>הפעולה תמחק את כל נתוני ה-LWS.</translation>
+        <translation>מחק את כל נתוני LWS.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="343"/>
@@ -380,12 +380,12 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="70"/>
         <source>Nodo</source>
-        <translation>נודו</translation>
+        <translation>Nodo</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
         <source>Monero Daemon</source>
-        <translation>הדמון של Monero</translation>
+        <translation>Monero Daemon</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
@@ -436,7 +436,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="66"/>
         <source>Rescan Height</source>
-        <translation>גובה הסריקה מחדש</translation>
+        <translation>גובה סריקה מחדש</translation>
     </message>
 </context>
 <context>
@@ -449,7 +449,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="97"/>
         <source>Clearnet</source>
-        <translation>Clearnet</translation>
+        <translation>קלירנט</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="105"/>
@@ -471,7 +471,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="180"/>
         <source>On your Light Wallet, enter a URL as Server Address. If your Light Wallet does not support wallet creation requests, manually add it below.</source>
-        <translation>ב-Light Wallet שלך, הזן כתובת URL ככתובת השרת. אם ה-Light Wallet שלך אינו תומך בבקשות ליצירת ארנק, הוסף אותה באופן ידני להלן.</translation>
+        <translation>ב-Light Wallet שלך, הזן כתובת URL ככתובת השרת. אם ה-Light Wallet שלך אינו תומך בבקשות ליצירת ארנק, הוסף אותה ידנית להלן.</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="194"/>
@@ -482,12 +482,12 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="224"/>
         <source>Private View Key</source>
-        <translation>מפתח לתצוגה פרטית</translation>
+        <translation>מפתח תצוגה פרטית</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="265"/>
         <source>Adding wallets is not possible while the Monero Daemon is not synchronized.</source>
-        <translation>לא ניתן להוסיף ארנקים כל עוד הדמון של Monero אינו מסונכרן.</translation>
+        <translation>לא ניתן להוסיף ארנקים כל עוד Monero Daemon אינו מסונכרן.</translation>
     </message>
 </context>
 <context>
@@ -638,7 +638,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="116"/>
         <source>AWAITING PAYMENT</source>
-        <translation>ממתינים לתשלום</translation>
+        <translation>ממתין לתשלום</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="127"/>
@@ -671,7 +671,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="122"/>
         <source>PAYMENT RECEIVED</source>
-        <translation>התשלום התקבל</translation>
+        <translation>תשלום התקבל</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="134"/>
@@ -738,7 +738,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="120"/>
         <source>MONEROPAY DEPOSIT ADDRESS</source>
-        <translation>כתובת ההפקדה של MONEROPAY</translation>
+        <translation>כתובת ההפקדה של MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="132"/>
@@ -758,7 +758,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="183"/>
         <source>RESET</source>
-        <translation>איפוס</translation>
+        <translation>RESET</translation>
     </message>
     <message>
         <source>Reset</source>
@@ -783,7 +783,7 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="19"/>
         <source>kB/s</source>
-        <translation>kB/s</translation>
+        <translation>KB/s</translation>
     </message>
     <message>
         <source>Outgoing Peers</source>
@@ -811,12 +811,12 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="301"/>
         <source>Download Speed</source>
-        <translation>מהירות ההורדה</translation>
+        <translation>מהירות הורדה</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="406"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>הדמון של Monero יופעל מחדש כדי ליישם את השינויים.</translation>
+        <translation>Monero Daemon יופעל מחדש כדי ליישם את השינויים.</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="252"/>
@@ -830,7 +830,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="41"/>
         <source>NODE IP BANLIST</source>
-        <translation>רשימת חסימות כתובות IP של NODE</translation>
+        <translation>רשימת כתובות IP חסומות ב-NODE</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="71"/>
@@ -845,7 +845,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="133"/>
         <source>DNS Banlist</source>
-        <translation>רשימת החסימות של ה-DNS</translation>
+        <translation>DNS Banlist</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="145"/>
@@ -860,7 +860,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="184"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>הדמון של Monero יופעל מחדש כדי ליישם את השינויים.</translation>
+        <translation>Monero Daemon יופעל מחדש כדי ליישם את השינויים.</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="199"/>
@@ -874,8 +874,7 @@ https://github.com/monero-project/meta/issues/1124</source>
 
 חסימת כתובות ה-IP כברירת מחדל היא אפשרית מבחינה טכנית, אך היא תיצור תקדים של חסימת כתובות IP באמצעות תהליך קבלת החלטות שאינו מבוזר. MRL החליטה לבקש ממפעילי הצמתים לחסום כתובות IP אלה מרצונם החופשי, במקום כברירת מחדל. אנו ממליצים להפעיל את כל רשימות החסימה עד שיימצא פתרון קבוע יותר.
 
-מידע נוסף בנושא זה ושאלות נפוצות ניתן למצוא במאגר הרשמי של Monero:
-https://github.com/monero-project/meta/issues/1124</translation>
+מידע נוסף בנושא זה ושאלות נפוצות ניתן למצוא במאגר הרשמי של Monero: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -893,7 +892,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>הפעל את ה-RPC המוסתר באמצעות NODE &gt; TOR &gt; "נתב הכל דרך Tor", כדי להפוך את הדמון של Monero לאנונימי לחלוטין.</translation>
+        <translation>הפעל את ה-RPC המוסתר באמצעות NODE &gt; TOR &gt; "נתב הכל דרך Tor", כדי להפוך את Monero Daemon לאנונימי לחלוטין.</translation>
     </message>
 </context>
 <context>
@@ -952,7 +951,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="79"/>
         <source>Private Node</source>
-        <translation>צומת פרטית</translation>
+        <translation>Nodo פרטי</translation>
     </message>
     <message>
         <source>Require wallets to enter a username and password to use this node.</source>
@@ -976,7 +975,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="202"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>הדמון של Monero יופעל מחדש כדי ליישם את השינויים.</translation>
+        <translation>Monero Daemon יופעל מחדש כדי ליישם את השינויים.</translation>
     </message>
 </context>
 <context>
@@ -989,7 +988,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="139"/>
         <source>Broadcast and receive transactions through Tor.</source>
-        <translation>שידור וקבלת עסקאות באמצעות Tor.</translation>
+        <translation>שידור וקבלת עסקאות דרך Tor.</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="156"/>
@@ -999,7 +998,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
         <source>Route all data including blockchain sync through Tor.</source>
-        <translation>להעביר את כל הנתונים, כולל סנכרון הבלוקצ'יין, דרך Tor.</translation>
+        <translation>להעביר את כל הנתונים כולל סנכרון הבלוקצ'יין דרך Tor.</translation>
     </message>
     <message>
         <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
@@ -1496,12 +1495,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="104"/>
         <source>Ukrainian Hryvnia</source>
-        <translation>הגריבנה האוקראינית</translation>
+        <translation>גריבנה אוקראינית</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="105"/>
         <source>Venezuelan Bolívar</source>
-        <translation>בוליבר ונצואלי</translation>
+        <translation>הבוליבר הוונצואלי</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="106"/>
@@ -1536,14 +1535,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>אנא הגדר את סיסמת המנהל שלך. סיסמת המנהל צריכה להכיל לפחות 8 תווים, כולל אותיות גדולות וקטנות, מספר ותו מיוחד.
-
-סיסמת המנהל משמשת להתחברות מרחוק ל-Nodo באמצעות SSH. ניתן לשנות אותה בהמשך בתפריט DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</translation>
+        <translation>אנא הגדר את סיסמת המנהל שלך. סיסמת המנהל צריכה להכיל לפחות 8 תווים, כולל אותיות גדולות וקטנות, מספר ותו מיוחד. סיסמת המנהל משמשת להתחברות מרחוק ל-Nodo באמצעות SSH. ניתן לשנות אותה בהמשך בתפריט DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
         <source>New Admin Password</source>
-        <translation>סיסמה חדשה למנהל המערכת</translation>
+        <translation>סיסמה חדשה למנהל</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="207"/>
@@ -1576,12 +1573,11 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>מעבדת המחקר של מונרו (MRL) החליטה להמליץ לכל מפעילי הצמתים של מונרו להפעיל רשימת חסימה של כתובות IP של צמתים החשודים כצמתים מרגלים. צמתים מרגלים עלולים לפגוע בפרטיותם של משתמשי מונרו.
+        <translation>מעבדת המחקר של מונרו (MRL) החליטה להמליץ לכל מפעילי הצמתים של מונרו להפעיל רשימת חסימה של כתובות IP של צמתים החשודים כצמתים מרגלים. הצמתים המרגלים עלולים לפגוע בפרטיותם של משתמשי מונרו.
 
 חסימת כתובות ה-IP כברירת מחדל היא אפשרית מבחינה טכנית, אך היא תיצור תקדים של חסימת כתובות IP באמצעות תהליך קבלת החלטות שאינו מבוזר. MRL החליטה לבקש ממפעילי הצמתים לחסום כתובות IP אלה מרצונם החופשי, במקום כברירת מחדל. אנו ממליצים להפעיל את כל רשימות החסימה עד שיימצא פתרון קבוע יותר.
 
-מידע נוסף בנושא זה ושאלות נפוצות ניתן למצוא במאגר הרשמי של Monero:
-https://github.com/monero-project/meta/issues/1124</translation>
+מידע נוסף בנושא זה ושאלות נפוצות ניתן למצוא במאגר הרשמי של Monero: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -1591,9 +1587,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>אנא הגדר את קוד ה-PIN בן 6 הספרות שלך. קוד ה-PIN משמש לפתיחת נעילת המכשיר.
-
-ניתן לשנות אותו בהמשך בתפריט: מכשיר &gt; מערכת &gt; הגדרות PIN.</translation>
+        <translation>אנא הגדר את קוד ה-PIN בן 6 הספרות שלך. קוד ה-PIN משמש לפתיחת הנעילה של המכשיר. ניתן לשנות אותו בהמשך בתפריט: מכשיר &gt; מערכת &gt; הגדרות PIN.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
@@ -1624,12 +1618,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="126"/>
         <source>NODE</source>
-        <translation>NODE</translation>
+        <translation>NODO</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="153"/>
         <source>MONEROPAY</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="139"/>
@@ -1690,7 +1684,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="27"/>
         <source>Enter PIN</source>
-        <translation>הזן את הקוד הסודי</translation>
+        <translation>הזן PIN</translation>
     </message>
 </context>
 <context>
@@ -1714,7 +1708,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/NodoMessages.qml" line="54"/>
         <location filename="../qml/NodoMessages.qml" line="59"/>
         <source>CONNECT</source>
-        <translation>התחבר</translation>
+        <translation>CONNECT</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="55"/>
@@ -1857,12 +1851,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="87"/>
         <source>Failed to change password</source>
-        <translation>לא הצליח לשנות את הסיסמה</translation>
+        <translation>לא הצלחתי לשנות את הסיסמה</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="88"/>
         <source>Password changed successfully</source>
-        <translation>הסיסמה שונתה בהצלחה</translation>
+        <translation>סיסמה שונתה בהצלחה</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="89"/>
@@ -1877,7 +1871,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="93"/>
         <source>Old password is incorrect!</source>
-        <translation>הסיסמה הישנה אינה נכונה!</translation>
+        <translation>סיסמה ישנה אינה נכונה!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="122"/>
@@ -1887,7 +1881,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="123"/>
         <source>Password does not meet requirements.</source>
-        <translation>הסיסמה אינה עומדת בדרישות.</translation>
+        <translation>סיסמה אינה עומדת בדרישות.</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="151"/>
@@ -1958,7 +1952,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="124"/>
         <source>Passwords do not match.</source>
-        <translation>הסיסמאות אינן תואמות.</translation>
+        <translation>סיסמאות אינן תואמות.</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="135"/>
@@ -2066,7 +2060,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="375"/>
         <source>Daemon</source>
-        <translation>דמון</translation>
+        <translation>Daemon</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="387"/>
@@ -2134,7 +2128,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="117"/>
         <source>NOT SYNCHRONIZING</source>
-        <translation>לא מסתנכרן</translation>
+        <translation>לא מסונכרן</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="121"/>
@@ -2385,8 +2379,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>המערכת תיסגר בעוד 5 שניות.
-שחרר כדי לבטל.</translation>
+        <translation>סגירה בעוד 5 שניות. שחרר כדי לבטל.</translation>
     </message>
 </context>
 </TS>

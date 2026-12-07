@@ -11,7 +11,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="73"/>
         <source>Night Mode</source>
-        <translation>Modul nocturn</translation>
+        <translation>Modul Nocturn</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="209"/>
@@ -24,7 +24,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Digital Clock</source>
-        <translation>Ceas digital</translation>
+        <translation>Ceas Digital</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="105"/>
@@ -34,7 +34,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="175"/>
         <source>Sync Dot</source>
-        <translation>Sync Dot</translation>
+        <translation>Punct de sincronizare</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -50,7 +50,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="444"/>
         <source>Price Ticker</source>
-        <translation>Cotații în timp real</translation>
+        <translation>Cotele de preț</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -66,7 +66,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Modern</source>
-        <translation>Ceas analogic modern</translation>
+        <translation>Ceas Analogic Modern</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -74,7 +74,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Display Off</source>
-        <translation>Ecran oprit</translation>
+        <translation>Ecran Oprit</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -107,7 +107,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="380"/>
         <source>24-Hour Time</source>
-        <translation>Format de 24 de ore</translation>
+        <translation>Format 24 de ore</translation>
     </message>
     <message>
         <source>24h Time</source>
@@ -116,7 +116,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
         <source>Time Zone</source>
-        <translation>Fus orar</translation>
+        <translation>Fus Orar</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="474"/>
@@ -126,7 +126,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="546"/>
         <source>MANAGE</source>
-        <translation>GESTIONARE</translation>
+        <translation>GESTIONA</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="357"/>
@@ -164,7 +164,7 @@
     <message>
         <location filename="../qml/DeviceLogsScreen.qml" line="64"/>
         <source>KERNEL</source>
-        <translation>KERNEL</translation>
+        <translation>NUCLEU</translation>
     </message>
 </context>
 <context>
@@ -192,7 +192,7 @@
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="68"/>
         <source>DISPLAY</source>
-        <translation>AFIȘARE</translation>
+        <translation>AFIȘAJ</translation>
     </message>
 </context>
 <context>
@@ -218,22 +218,22 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="168"/>
         <source>CHANGE ADMIN PASSWORD</source>
-        <translation>MODIFICARE PAROLĂ ADMINISTRATOR</translation>
+        <translation>SCHIMBA PAROLĂ ADMIN</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="292"/>
         <source>Confirm with PIN to change the password</source>
-        <translation>Confirmați cu codul PIN pentru a schimba parola</translation>
+        <translation>Confirmați cu PIN pentru a schimba parola</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="226"/>
         <source>New Password</source>
-        <translation>Parolă nouă</translation>
+        <translation>Parolă Nouă</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="265"/>
         <source>Re-enter New Password</source>
-        <translation>Introduceți din nou noua parolă</translation>
+        <translation>Introduceți din nou Noua Parolă</translation>
     </message>
 </context>
 <context>
@@ -249,7 +249,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
-        <translation>Oprire în condiții de siguranță</translation>
+        <translation>OPRIRE Siguranță</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="28"/>
@@ -259,7 +259,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="46"/>
         <source>Change PIN and toggle device lock PIN</source>
-        <translation>Modificarea codului PIN și activarea/dezactivarea codului PIN de blocare a dispozitivului</translation>
+        <translation>Schimbare PIN și comutare blocare dispozitiv PIN</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
@@ -269,7 +269,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="72"/>
         <source>Change Admin Password and toggle SSH</source>
-        <translation>Modificarea parolei de administrator și activarea/dezactivarea SSH</translation>
+        <translation>Schimbare Parolă Administrator și activare/dezactivare SSH</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
@@ -293,7 +293,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="127"/>
         <source>Safe Restart</source>
-        <translation>Repornire în condiții de siguranță</translation>
+        <translation>Repornire în siguranță</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="135"/>
@@ -309,7 +309,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="187"/>
         <source>Access recovery options</source>
-        <translation>Opțiuni de recuperare a accesului</translation>
+        <translation>Accesați opțiunile de recuperare</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="255"/>
@@ -370,7 +370,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
         <source>Force Updates, if found, this button will stay greyed out during the update process.</source>
-        <translation>Forțează actualizările; dacă se găsesc actualizări, acest buton va rămâne dezactivat pe durata procesului de actualizare.</translation>
+        <translation>Forțează Actualizările; dacă se găsesc actualizări, acest buton va rămâne dezactivat pe durata procesului de actualizare.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="54"/>
@@ -385,7 +385,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
         <source>Monero Daemon</source>
-        <translation>Daemonul Monero</translation>
+        <translation>Monero Daemon</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
@@ -426,7 +426,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="76"/>
         <source>RESCAN</source>
-        <translation>RESCANARE</translation>
+        <translation>RESCANEAZĂ</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="102"/>
@@ -471,7 +471,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="180"/>
         <source>On your Light Wallet, enter a URL as Server Address. If your Light Wallet does not support wallet creation requests, manually add it below.</source>
-        <translation>În Light Wallet, introduceți o adresă URL ca adresă de server. Dacă Light Wallet nu acceptă cererile de creare a portofelului, adăugați-o manual mai jos.</translation>
+        <translation>În Light Wallet, introduceți o adresă URL ca adresă de server. Dacă Light Wallet nu acceptă cererile de creare a portofelului, adăugați-l manual mai jos.</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="194"/>
@@ -482,12 +482,12 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="224"/>
         <source>Private View Key</source>
-        <translation>Cheia pentru vizionarea privată</translation>
+        <translation>Cheie pentru Vizualizare Privată</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="265"/>
         <source>Adding wallets is not possible while the Monero Daemon is not synchronized.</source>
-        <translation>Nu se pot adăuga portofele atât timp cât daemonul Monero nu este sincronizat.</translation>
+        <translation>Nu se pot adăuga portofele atât timp cât Monero Daemon nu este sincronizat.</translation>
     </message>
 </context>
 <context>
@@ -508,7 +508,7 @@
     <message>
         <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="68"/>
         <source>REACTIVATE</source>
-        <translation>REACTIVARE</translation>
+        <translation>REACTIVAZA</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="83"/>
@@ -531,7 +531,7 @@
     <message>
         <location filename="../qml/MoneroLWSMainScreen.qml" line="102"/>
         <source>INACTIVE</source>
-        <translation>INACTIV</translation>
+        <translation>NEACTIV</translation>
     </message>
 </context>
 <context>
@@ -580,7 +580,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="89"/>
         <source>Not Received</source>
-        <translation>Nu s-a primit</translation>
+        <translation>Nu S-A Primit</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="92"/>
@@ -595,7 +595,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="189"/>
         <source>CLEAR PAYMENT</source>
-        <translation>PLATĂ COMPLETĂ</translation>
+        <translation>PLATĂ CLARĂ</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="203"/>
@@ -610,7 +610,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="228"/>
         <source>Timestamp</source>
-        <translation>Marcaj temporal</translation>
+        <translation>Timestamp</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="160"/>
@@ -633,7 +633,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="105"/>
         <source>Timestamp</source>
-        <translation>Marcaj temporal</translation>
+        <translation>Timestamp</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="116"/>
@@ -666,7 +666,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="102"/>
         <source>Timestamp</source>
-        <translation>Marcaj temporal</translation>
+        <translation>Timestamp</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="122"/>
@@ -725,7 +725,7 @@
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="207"/>
         <source>0 Confirmations</source>
-        <translation>0 confirmări</translation>
+        <translation>0 Confirmări</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="227"/>
@@ -748,7 +748,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="154"/>
         <source>SET ADDRESS</source>
-        <translation>SETARE ADRESĂ</translation>
+        <translation>SET ADRESĂ</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="176"/>
@@ -758,7 +758,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="183"/>
         <source>RESET</source>
-        <translation>RESETARE</translation>
+        <translation>RESETA</translation>
     </message>
     <message>
         <source>Reset</source>
@@ -811,12 +811,12 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="301"/>
         <source>Download Speed</source>
-        <translation>Viteza de descărcare</translation>
+        <translation>Viteza de Descărcare</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="406"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Daemonul Monero se va reporni pentru a aplica modificările.</translation>
+        <translation>Monero Daemon se va reporni pentru a aplica modificările.</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="252"/>
@@ -830,7 +830,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="41"/>
         <source>NODE IP BANLIST</source>
-        <translation>LISTA DE BLOCARE A ADRESELOR IP ALE NODURILOR</translation>
+        <translation>LISTA BLOCARE IP NODO</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="71"/>
@@ -860,7 +860,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="184"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Daemonul Monero se va reporni pentru a aplica modificările.</translation>
+        <translation>Monero Daemon se va reporni pentru a aplica modificările.</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="199"/>
@@ -870,12 +870,11 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>Monero Research Lab (MRL) a decis să recomande tuturor operatorilor de noduri Monero să activeze o listă de interdicție care să conțină adresele IP ale nodurilor suspectate de spionaj. Nodurile de spionaj pot afecta confidențialitatea utilizatorilor Monero.
+        <translation>Monero Research Lab (MRL) a decis să recomande tuturor operatorilor de Noduri Monero să activeze o listă de interdicție care conține adresele IP ale Nodurilor suspectate de spionaj. Nodurile de spionaj pot afecta confidențialitatea utilizatorilor Monero.
 
-Blocarea adreselor IP în mod implicit este posibilă din punct de vedere tehnic, dar ar crea un precedent de blocare a adreselor IP printr-un proces decizional care nu este descentralizat. MRL a decis să solicite operatorilor de noduri să blocheze aceste adrese IP în mod voluntar, în loc să o facă în mod implicit. Recomandăm activarea tuturor listelor de interdicție până când se va găsi o soluție mai permanentă.
+Blocarea adreselor IP în mod implicit este posibilă din punct de vedere tehnic, dar ar crea un precedent de blocare a adreselor IP printr-un proces decizional care nu este descentralizat. MRL a decis să solicite operatorilor de Noduri să blocheze aceste adrese IP în mod voluntar, în loc să o facă în mod implicit. Recomandăm activarea tuturor listelor de interdicție până când se va găsi o soluție mai permanentă.
 
-Mai multe informații despre această problemă și întrebări frecvente pot fi găsite pe repo-ul oficial al Monero:
-https://github.com/monero-project/meta/issues/1124</translation>
+Mai multe informații despre această problemă și întrebări frecvente pot fi găsite pe repo-ul oficial al Monero: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -893,7 +892,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>Activați opțiunea „RPC ascuns” cu setarea „NODE &gt; TOR &gt; Redirecționați totul prin Tor”, pentru a asigura anonimatul complet al daemonului Monero.</translation>
+        <translation>Activați opțiunea „RPC ascuns” cu setarea NODO &gt; TOR &gt; „Redirecționează totul prin Tor”, pentru a asigura anonimatul complet al Monero Daemon.</translation>
     </message>
 </context>
 <context>
@@ -934,7 +933,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeMainScreen.qml" line="60"/>
         <source>BANDWIDTH</source>
-        <translation>LĂȚIME DE BANDĂ</translation>
+        <translation>LĂŢIME DE BANDĂ</translation>
     </message>
     <message>
         <location filename="../qml/NodeMainScreen.qml" line="70"/>
@@ -976,7 +975,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="202"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Daemonul Monero se va reporni pentru a aplica modificările.</translation>
+        <translation>Monero Daemon se va reporni pentru a aplica modificările.</translation>
     </message>
 </context>
 <context>
@@ -994,7 +993,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="156"/>
         <source>Route All Through Tor</source>
-        <translation>Traseu prin Tor</translation>
+        <translation>RUTA TOT PRIN Tor</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
@@ -1281,7 +1280,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="61"/>
         <source>Australian Dollar</source>
-        <translation>Dolarul australian</translation>
+        <translation>Dolarul Australian</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="62"/>
@@ -1291,7 +1290,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="63"/>
         <source>Bangladeshi Taka</source>
-        <translation>Taka din Bangladesh</translation>
+        <translation>Taka Bangladesh</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="64"/>
@@ -1311,12 +1310,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="67"/>
         <source>Canadian Dollar</source>
-        <translation>Dolarul canadian</translation>
+        <translation>Dolarul Canadian</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="68"/>
         <source>Swiss Franc</source>
-        <translation>Franc elvețian</translation>
+        <translation>Franc Elvețian</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="69"/>
@@ -1326,17 +1325,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="70"/>
         <source>Chinese Yuan</source>
-        <translation>Yuanul chinezesc</translation>
+        <translation>Yuanul Chinezesc</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="71"/>
         <source>Czech Koruna</source>
-        <translation>Coroana cehă</translation>
+        <translation>Coroana Cehă</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="72"/>
         <source>Danish Krone</source>
-        <translation>Coroana daneză</translation>
+        <translation>Coroana Daneză</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="73"/>
@@ -1371,12 +1370,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="79"/>
         <source>Indonesian Rupiah</source>
-        <translation>Rupia indoneziană</translation>
+        <translation>Rupia Indoneziană</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="80"/>
         <source>Israeli New Shekel</source>
-        <translation>Noul șechel israelian</translation>
+        <translation>Noul Șechel Israelian</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="81"/>
@@ -1386,7 +1385,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="82"/>
         <source>Japanese Yen</source>
-        <translation>Yenul japonez</translation>
+        <translation>Yenul Japonez</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="83"/>
@@ -1396,7 +1395,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="84"/>
         <source>Kuwaiti Dinar</source>
-        <translation>Dinarul kuweitian</translation>
+        <translation>Dinarul Kuweitian</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="85"/>
@@ -1416,7 +1415,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="88"/>
         <source>Mexican Peso</source>
-        <translation>Peso mexican</translation>
+        <translation>Peso Mexican</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="89"/>
@@ -1431,12 +1430,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="91"/>
         <source>Norwegian Krone</source>
-        <translation>Coroana norvegiană</translation>
+        <translation>Coroana Norvegiană</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="92"/>
         <source>New Zealand Dollar</source>
-        <translation>Dolarul neozeelandez</translation>
+        <translation>Dolarul Neozeelandez</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="93"/>
@@ -1451,7 +1450,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="95"/>
         <source>Polish Zloty</source>
-        <translation>Zlotul polonez</translation>
+        <translation>Zloty polonez</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="96"/>
@@ -1466,7 +1465,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="98"/>
         <source>Swedish Krona</source>
-        <translation>Coroana suedeză</translation>
+        <translation>Coroana Suedeză</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="99"/>
@@ -1481,7 +1480,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="101"/>
         <source>Turkish Lira</source>
-        <translation>Lira turcească</translation>
+        <translation>Lira Turcească</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="102"/>
@@ -1491,12 +1490,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="103"/>
         <source>United States Dollar</source>
-        <translation>Dolarul american</translation>
+        <translation>Dolarul American</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="104"/>
         <source>Ukrainian Hryvnia</source>
-        <translation>Grivna ucraineană</translation>
+        <translation>Hrivna ucraineană</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="105"/>
@@ -1511,12 +1510,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="107"/>
         <source>Silver Ounce</source>
-        <translation>Uncie de argint</translation>
+        <translation>Uncie de Argint</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="108"/>
         <source>Gold Ounce</source>
-        <translation>Uncie de aur</translation>
+        <translation>Uncie de Aur</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="109"/>
@@ -1536,19 +1535,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>Vă rugăm să setați parola de administrator. Parola de administrator trebuie să conțină cel puțin 8 caractere, inclusiv litere majuscule și minuscule, un număr și un caracter special.
-
-Parola de administrator este utilizată pentru conectarea de la distanță la Nodo prin SSH. Aceasta poate fi modificată ulterior din meniul DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</translation>
+        <translation>Vă rugăm să setați Parola de Administrator. Parola de Administrator trebuie să conțină cel puțin 8 caractere, inclusiv litere majuscule și minuscule, un număr și un caracter special. Parola de Administrator este utilizată pentru conectarea de la distanță la Nodo prin SSH. Aceasta poate fi modificată ulterior din meniul DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
         <source>New Admin Password</source>
-        <translation>Noua parolă de administrator</translation>
+        <translation>Parolă Nouă pentru Administrator</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="207"/>
         <source>Re-enter Admin Password</source>
-        <translation>Introduceți din nou parola de administrator</translation>
+        <translation>Introduceți din nou Parola de Administrator</translation>
     </message>
 </context>
 <context>
@@ -1556,7 +1553,7 @@ Parola de administrator este utilizată pentru conectarea de la distanță la No
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="31"/>
         <source>Enable All Banlists</source>
-        <translation>Activează toate listele de interdicții</translation>
+        <translation>Activează Toate Listele De Interdicții</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="54"/>
@@ -1576,12 +1573,11 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>Monero Research Lab (MRL) a decis să recomande tuturor operatorilor de noduri Monero să activeze o listă de interdicție care să conțină adresele IP ale nodurilor suspectate de spionaj. Nodurile de spionaj pot afecta confidențialitatea utilizatorilor Monero.
+        <translation>Monero Research Lab (MRL) a decis să recomande tuturor operatorilor de Noduri Monero să activeze o listă de interdicție care conține adresele IP ale Nodurilor suspectate de spionaj. Nodurile de spionaj pot afecta confidențialitatea utilizatorilor Monero.
 
 Blocarea adreselor IP în mod implicit este posibilă din punct de vedere tehnic, dar ar crea un precedent de blocare a adreselor IP printr-un proces decizional care nu este descentralizat. MRL a decis să solicite operatorilor de noduri să blocheze aceste adrese IP în mod voluntar, în loc să o facă în mod implicit. Recomandăm activarea tuturor listelor de interdicție până când se va găsi o soluție mai permanentă.
 
-Mai multe informații despre această problemă și întrebări frecvente pot fi găsite pe repo-ul oficial al Monero:
-https://github.com/monero-project/meta/issues/1124</translation>
+Mai multe informații despre această problemă și întrebări frecvente pot fi găsite pe repo-ul oficial al Monero: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -1591,14 +1587,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>Vă rugăm să setați codul PIN de blocare din 6 cifre. Codul PIN de blocare este utilizat pentru a debloca dispozitivul.
-
-Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂRI PIN.</translation>
+        <translation>Vă rugăm să setați codul PIN de blocare format din 6 cifre. Codul PIN de blocare este utilizat pentru a debloca dispozitivul. Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂRI PIN.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
         <source>New Lock PIN</source>
-        <translation>Cod PIN nou pentru încuietoare</translation>
+        <translation>Cod PIN nou pentru blocare</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="105"/>
@@ -1629,7 +1623,7 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="153"/>
         <source>MONEROPAY</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="139"/>
@@ -1647,7 +1641,7 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="66"/>
         <source>Lock with PIN</source>
-        <translation>Blocare cu cod PIN</translation>
+        <translation>Blocare cu PIN</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="109"/>
@@ -1667,7 +1661,7 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="171"/>
         <source>New Lock PIN</source>
-        <translation>Cod PIN nou pentru încuietoare</translation>
+        <translation>Cod PIN nou pentru blocare</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="212"/>
@@ -1677,7 +1671,7 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="194"/>
         <source>Re-enter New PIN</source>
-        <translation>Introduceți din nou noul cod PIN</translation>
+        <translation>Introduceți din nou Noul Cod PIN</translation>
     </message>
 </context>
 <context>
@@ -1730,17 +1724,17 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoMessages.qml" line="57"/>
         <source>APPLY PORT</source>
-        <translation>APLICĂ PORTUL</translation>
+        <translation>APLICARE PORT</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="58"/>
         <source>FORGET</source>
-        <translation>UITAȚI</translation>
+        <translation>UITĂ</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="61"/>
         <source>DISCONNECT</source>
-        <translation>DECONECTARE</translation>
+        <translation>DISCONECTARE</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="62"/>
@@ -1796,7 +1790,7 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoMessages.qml" line="72"/>
         <source>Device Speed</source>
-        <translation>Viteza dispozitivului</translation>
+        <translation>Viteza Dispozitivului</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="73"/>
@@ -1826,7 +1820,7 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoMessages.qml" line="78"/>
         <source>Available Networks</source>
-        <translation>Rețele disponibile</translation>
+        <translation>Rețele Disponibile</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="79"/>
@@ -1857,7 +1851,7 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoMessages.qml" line="87"/>
         <source>Failed to change password</source>
-        <translation>Nu s-a putut schimba parola</translation>
+        <translation>Nu s-a reușit schimbarea parolei</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="88"/>
@@ -1877,12 +1871,12 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoMessages.qml" line="93"/>
         <source>Old password is incorrect!</source>
-        <translation>Vechea parolă este incorectă!</translation>
+        <translation>Parola Veche este Incorrectă!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="122"/>
         <source>New PIN is set.</source>
-        <translation>S-a setat un nou cod PIN.</translation>
+        <translation>S-A SETAT UN NOU COD PIN.</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="123"/>
@@ -1897,13 +1891,13 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoMessages.qml" line="152"/>
         <source>Stopping</source>
-        <translation>Oprirea</translation>
+        <translation>OPRIREA</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="80"/>
         <location filename="../qml/NodoMessages.qml" line="119"/>
         <source>No network device found!</source>
-        <translation>Nu s-a găsit niciun dispozitiv de rețea!</translation>
+        <translation>Nu s-a găsit niciun Dispozitiv de rețea!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="83"/>
@@ -1913,12 +1907,12 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoMessages.qml" line="91"/>
         <source>Blockchain storage not found!</source>
-        <translation>Nu s-a găsit spațiul de stocare blockchain!</translation>
+        <translation>Nu s-a găsit Spațiul de Stocare Blockchain!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="92"/>
         <source>New blockchain storage found!</source>
-        <translation>S-a descoperit un nou spațiu de stocare pe blockchain!</translation>
+        <translation>Descoperit un nou spațiu de stocare pe blockchain!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="113"/>
@@ -1948,7 +1942,7 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoMessages.qml" line="118"/>
         <source>IP couldn't be read!</source>
-        <translation>Nu s-a putut citi adresa IP!</translation>
+        <translation>IP nu a putut fi citit!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="121"/>
@@ -1973,7 +1967,7 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoMessages.qml" line="137"/>
         <source>No Internet</source>
-        <translation>Nu există conexiune la internet</translation>
+        <translation>Fără Internet</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="138"/>
@@ -2149,7 +2143,7 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="481"/>
         <source>Temperature</source>
-        <translation>Temperatura</translation>
+        <translation>Temperatură</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="493"/>
@@ -2171,7 +2165,7 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoTimezones.qml" line="5"/>
         <source>(UTC +00:00) Coordinated Universal Time (UTC)</source>
-        <translation>(UTC +00:00) Timpul universal coordonat (UTC)</translation>
+        <translation>(UTC +00:00) Timpul Universal Coordonat (UTC)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="6"/>
@@ -2191,17 +2185,17 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoTimezones.qml" line="9"/>
         <source>(UTC +03:00) Moscow Standard Time (MSK)</source>
-        <translation>(UTC +03:00) Ora standard a Moscovei (MSK)</translation>
+        <translation>(UTC +03:00) Ora Standard a Moscovei (MSK)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="10"/>
         <source>(UTC +03:30) Iran Standard Time (IRST)</source>
-        <translation>(UTC +03:30) Ora standard a Iranului (IRST)</translation>
+        <translation>(UTC +03:30) Ora Standardă a Iranului (IRST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="11"/>
         <source>(UTC +04:00) Gulf Standard Time (GST)</source>
-        <translation>(UTC +04:00) Ora standard a Golfului (GST)</translation>
+        <translation>(UTC +04:00) Ora Standard a Golfului (GST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="12"/>
@@ -2211,12 +2205,12 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoTimezones.qml" line="13"/>
         <source>(UTC +05:00) Pakistan Standard Time (PKT)</source>
-        <translation>(UTC +05:00) Ora standard a Pakistanului (PKT)</translation>
+        <translation>(UTC +05:00) Ora Standardă a Pakistanului (PKT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="14"/>
         <source>(UTC +05:30) Indian Standard Time (IST)</source>
-        <translation>(UTC +05:30) Ora standard a Indiei (IST)</translation>
+        <translation>(UTC +05:30) Ora Standardă a Indiei (IST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="15"/>
@@ -2226,7 +2220,7 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoTimezones.qml" line="16"/>
         <source>(UTC +06:00) Bangladesh Standard Time (BST)</source>
-        <translation>(UTC +06:00) Ora standard din Bangladesh (BST)</translation>
+        <translation>(UTC +06:00) Ora Standard din Bangladesh (BST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="17"/>
@@ -2241,32 +2235,32 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoTimezones.qml" line="19"/>
         <source>(UTC +08:00) China Standard Time (CST)</source>
-        <translation>(UTC +08:00) Ora standard a Chinei (CST)</translation>
+        <translation>(UTC +08:00) Ora Standardă a Chinei (CST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="20"/>
         <source>(UTC +08:45) Australian Central Western Standard Time (ACWST)</source>
-        <translation>(UTC +08:45) Ora standard din vestul central al Australiei (ACWST)</translation>
+        <translation>(UTC +08:45) Ora Standard din Vestul Central al Australiei (ACWST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="21"/>
         <source>(UTC +09:00) Japan Standard Time (JST)</source>
-        <translation>(UTC +09:00) Ora standard a Japoniei (JST)</translation>
+        <translation>(UTC +09:00) Ora Standardă a Japoniei (JST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="22"/>
         <source>(UTC +09:30) Australian Central Standard Time (ACST)</source>
-        <translation>(UTC +09:30) Ora standard centrală australiană (ACST)</translation>
+        <translation>(UTC +09:30) Ora Standard Centrală Australiană (ACST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="23"/>
         <source>(UTC +10:00) Australian Eastern Standard Time (AEST)</source>
-        <translation>(UTC +10:00) Ora standard a Australiei de Est (AEST)</translation>
+        <translation>(UTC +10:00) Ora Standardă a Australiei de Est (AEST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="24"/>
         <source>(UTC +10:30) Lord Howe Standard Time (LHST)</source>
-        <translation>(UTC +10:30) Ora standard a Insulei Lord Howe (LHST)</translation>
+        <translation>(UTC +10:30) Ora Standard Insulei Lord Howe (LHST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="25"/>
@@ -2276,17 +2270,17 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoTimezones.qml" line="26"/>
         <source>(UTC +11:30) Norfolk Time (NFT)</source>
-        <translation>(UTC +11:30) Ora Norfolk (NFT)</translation>
+        <translation>(UTC +11:30) Ora din Norfolk (NFT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="27"/>
         <source>(UTC +12:00) New Zealand Standard Time (NZST)</source>
-        <translation>(UTC +12:00) Ora standard a Noii Zeelande (NZST)</translation>
+        <translation>(UTC +12:00) Ora Standardă a Noii Zeelande (NZST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="28"/>
         <source>(UTC +12:45) Chatham Standard Time (CHAST)</source>
-        <translation>(UTC +12:45) Ora standard din Chatham (CHAST)</translation>
+        <translation>(UTC +12:45) Ora Standardă Chatham (CHAST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="29"/>
@@ -2311,57 +2305,57 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
     <message>
         <location filename="../qml/NodoTimezones.qml" line="33"/>
         <source>(UTC -03:00) Amazon Standard Time (AMT)</source>
-        <translation>(UTC -03:00) Ora standard a Amazonului (AMT)</translation>
+        <translation>(UTC -03:00) Ora Standard Amazon (AMT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="34"/>
         <source>(UTC -03:30) Newfoundland Standard Time (NST)</source>
-        <translation>(UTC -03:30) Ora standard din Newfoundland (NST)</translation>
+        <translation>(UTC -03:30) Ora Standard din Newfoundland (NST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="35"/>
         <source>(UTC -04:00) Atlantic Standard Time (AST)</source>
-        <translation>(UTC -04:00) Ora standard a Atlanticului (AST)</translation>
+        <translation>(UTC -04:00) Ora Standard Atlantic (AST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="36"/>
         <source>(UTC -04:30) Venezuelan Standard Time (VET)</source>
-        <translation>(UTC -04:30) Ora standard a Venezuelei (VET)</translation>
+        <translation>(UTC -04:30) Ora Standard a Venezuelei (VET)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="37"/>
         <source>(UTC -05:00) Eastern Standard Time (EST)</source>
-        <translation>(UTC -05:00) Ora standard a Estului (EST)</translation>
+        <translation>(UTC -05:00) Ora Standardă de Est (EST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="38"/>
         <source>(UTC -06:00) Central Standard Time (CST)</source>
-        <translation>(UTC -06:00) Ora standard centrală (CST)</translation>
+        <translation>(UTC -06:00) Ora Standard Centrală (CST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="39"/>
         <source>(UTC -07:00) Mountain Standard Time (MST)</source>
-        <translation>(UTC -07:00) Ora standard a Munților (MST)</translation>
+        <translation>(UTC -07:00) Ora Standard a Munților (MST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="40"/>
         <source>(UTC -08:00) Pacific Standard Time (PST)</source>
-        <translation>(UTC -08:00) Ora standard a Pacificului (PST)</translation>
+        <translation>(UTC -08:00) Ora Standard a Pacificului (PST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="41"/>
         <source>(UTC -09:00) Alaska Standard Time (AKST)</source>
-        <translation>(UTC -09:00) Ora standard din Alaska (AKST)</translation>
+        <translation>(UTC -09:00) Ora Standard din Alaska (AKST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="42"/>
         <source>(UTC -10:00) Hawaii-Aleutian Standard Time (HAST)</source>
-        <translation>(UTC -10:00) Ora standard din Hawaii și Insulele Aleutine (HAST)</translation>
+        <translation>(UTC -10:00) Ora Standard din Hawaii și Insulele Aleutine (HAST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="43"/>
         <source>(UTC -11:00) Samoa Standard Time (SST)</source>
-        <translation>(UTC -11:00) Ora standard din Samoa (SST)</translation>
+        <translation>(UTC -11:00) Ora Standard din Samoa (SST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="44"/>
@@ -2385,8 +2379,7 @@ Acesta poate fi modificat ulterior din meniu: DISPOZITIV &gt; SISTEM &gt; SETĂR
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>Oprire în 5 secunde.
-Eliberați butonul pentru a anula.</translation>
+        <translation>Oprire în 5 secunde. Eliberați butonul pentru a anula.</translation>
     </message>
 </context>
 </TS>

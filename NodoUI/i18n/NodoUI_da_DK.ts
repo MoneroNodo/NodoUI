@@ -24,17 +24,17 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Digital Clock</source>
-        <translation>Digitalt ur</translation>
+        <translation>Digitalt Ur</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="105"/>
         <source>Flip Display</source>
-        <translation>Flip-skærm</translation>
+        <translation>Vend skærmen</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="175"/>
         <source>Sync Dot</source>
-        <translation>Synkroniseringspunkt</translation>
+        <translation>Sync Dot</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -58,7 +58,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Classic</source>
-        <translation>Analogt ur – klassisk udgave</translation>
+        <translation>Analogt Ur – Klassisk Udgave</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -66,7 +66,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Modern</source>
-        <translation>Moderne analogt ur</translation>
+        <translation>Moderne Analogt Ur</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -74,7 +74,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Display Off</source>
-        <translation>Skærm slukket</translation>
+        <translation>SKÆRM SLUKKET</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -92,7 +92,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="289"/>
         <source>minutes</source>
-        <translation>minutter</translation>
+        <translation>Minutter</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="314"/>
@@ -192,7 +192,7 @@
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="68"/>
         <source>DISPLAY</source>
-        <translation>DISPLAY</translation>
+        <translation>VIS</translation>
     </message>
 </context>
 <context>
@@ -228,7 +228,7 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="226"/>
         <source>New Password</source>
-        <translation>Ny adgangskode</translation>
+        <translation>Ny Adgangskode</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="265"/>
@@ -249,7 +249,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
-        <translation>Sikker nedlukning</translation>
+        <translation>Sikker Nedlukning</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="28"/>
@@ -269,7 +269,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="72"/>
         <source>Change Admin Password and toggle SSH</source>
-        <translation>Skift administratoradgangskode og aktiver/deaktiver SSH</translation>
+        <translation>Skift Admin Adgangskode og aktiver/deaktiver SSH</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
@@ -283,7 +283,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
         <source>View Logs for Monero, NodoUI, LWS and Kernel</source>
-        <translation>Vis logfiler for Monero, NodoUI, LWS og Kernel</translation>
+        <translation>Vis Logfiler for Monero, NodoUI, LWS og Kernel</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="105"/>
@@ -293,7 +293,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="127"/>
         <source>Safe Restart</source>
-        <translation>Sikker genstart</translation>
+        <translation>Sikker Genstart</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="135"/>
@@ -309,7 +309,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="187"/>
         <source>Access recovery options</source>
-        <translation>Få adgang til gendannelsesmulighederne</translation>
+        <translation>FÅ ADGANG TIL GENDANNELSESMULIGHEDERNE</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="255"/>
@@ -329,7 +329,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="343"/>
         <source>Reset all settings to Factory defaults.</source>
-        <translation>Nulstil alle indstillinger til fabriksindstillingerne.</translation>
+        <translation>Nulstil alle indstillinger til Fabriksindstillingerne.</translation>
     </message>
     <message>
         <source>Attempts to fix filesystem errors without deleting data.</source>
@@ -338,7 +338,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
-        <translation>Slet og synkroniser blockchainen igen</translation>
+        <translation>Slet og synkroniser Blockchain igen</translation>
     </message>
     <message>
         <source>Also deletes all LWS data.</source>
@@ -370,7 +370,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
         <source>Force Updates, if found, this button will stay greyed out during the update process.</source>
-        <translation>Tving opdateringer – hvis der findes opdateringer, vil denne knap forblive nedtonet under opdateringsprocessen.</translation>
+        <translation>Tving Opdateringer – Hvis der findes opdateringer, vil denne knap forblive nedtonet under opdateringsprocessen.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="54"/>
@@ -385,7 +385,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
         <source>Monero Daemon</source>
-        <translation>Monero-daemon</translation>
+        <translation>Monero Daemon</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
@@ -426,7 +426,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="76"/>
         <source>RESCAN</source>
-        <translation>GENSCAN</translation>
+        <translation>GENSKANN</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="102"/>
@@ -436,7 +436,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="66"/>
         <source>Rescan Height</source>
-        <translation>Højde ved gentagen scanning</translation>
+        <translation>Højde ved genscanning</translation>
     </message>
 </context>
 <context>
@@ -471,7 +471,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="180"/>
         <source>On your Light Wallet, enter a URL as Server Address. If your Light Wallet does not support wallet creation requests, manually add it below.</source>
-        <translation>Indtast en URL som serveradresse i din Light Wallet. Hvis din Light Wallet ikke understøtter anmodninger om oprettelse af tegnebøger, skal du tilføje den manuelt nedenfor.</translation>
+        <translation>Indtast en URL som Serveradresse i din Light Wallet. Hvis din Light Wallet ikke understøtter anmodninger om oprettelse af tegnebøger, skal du tilføje den manuelt nedenfor.</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="194"/>
@@ -482,12 +482,12 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="224"/>
         <source>Private View Key</source>
-        <translation>Nøgle til privat fremvisning</translation>
+        <translation>Privat View Nøgle</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="265"/>
         <source>Adding wallets is not possible while the Monero Daemon is not synchronized.</source>
-        <translation>Det er ikke muligt at tilføje tegnebøger, så længe Monero-daemonen ikke er synkroniseret.</translation>
+        <translation>Det er ikke muligt at tilføje tegnebøger, så længe Monero Daemonen ikke er synkroniseret.</translation>
     </message>
 </context>
 <context>
@@ -580,7 +580,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="89"/>
         <source>Not Received</source>
-        <translation>Ikke modtaget</translation>
+        <translation>Ikke Modtaget</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="92"/>
@@ -725,7 +725,7 @@
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="207"/>
         <source>0 Confirmations</source>
-        <translation>0 bekræftelser</translation>
+        <translation>0 Bekræftelser</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="227"/>
@@ -738,7 +738,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="120"/>
         <source>MONEROPAY DEPOSIT ADDRESS</source>
-        <translation>MONEROPAY-INBETALINGSADRESSE</translation>
+        <translation>MoneroPay-INBETALINGSADRESSE</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="132"/>
@@ -748,7 +748,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="154"/>
         <source>SET ADDRESS</source>
-        <translation>INDSTIL ADRESSE</translation>
+        <translation>SET ADRESSE</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="176"/>
@@ -775,7 +775,7 @@
     <message>
         <location filename="../qml/NewsMainScreen.qml" line="56"/>
         <source>No feeds available</source>
-        <translation>Der er ingen feeds tilgængelige</translation>
+        <translation>Der er ingen Feeds tilgængelige</translation>
     </message>
 </context>
 <context>
@@ -816,7 +816,7 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="406"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Monero-daemonen genstarter for at gennemføre ændringerne.</translation>
+        <translation>Monero Daemon genstarter for at gennemføre ændringerne.</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="252"/>
@@ -830,7 +830,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="41"/>
         <source>NODE IP BANLIST</source>
-        <translation>NODE-IP-BLOKERINGSLISTE</translation>
+        <translation>NODO IP BLOKERINGSLISTE</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="71"/>
@@ -845,7 +845,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="133"/>
         <source>DNS Banlist</source>
-        <translation>DNS-blokkeringsliste</translation>
+        <translation>DNS-BLOKKLISTE</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="145"/>
@@ -860,7 +860,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="184"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Monero-daemonen genstarter for at gennemføre ændringerne.</translation>
+        <translation>Monero Daemon genstarter for at gennemføre ændringerne.</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="199"/>
@@ -870,12 +870,11 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>Monero Research Lab (MRL) har besluttet at anbefale, at alle Monero-nodeoperatører aktiverer en blokeringsliste over IP-adresser tilhørende mistænkte spionnoder. Spionnoderne kan forringe Monero-brugernes privatliv.
+        <translation>Monero Research Lab (MRL) har besluttet at anbefale, at alle Monero-Nodooperatører aktiverer en blokeringsliste over IP-adresser til mistænkte spionnoder. Spionnoderne kan forringe Monero-brugernes privatliv.
 
 Det er teknisk muligt at blokere IP-adresserne som standard, men det ville skabe en præcedens for blokering af IP-adresser gennem en beslutningsproces, der ikke er decentraliseret. MRL har besluttet at bede nodeoperatører om at blokere disse IP-adresser frivilligt i stedet for som standard. Vi anbefaler, at alle blokeringslister aktiveres, indtil der kan findes en mere permanent løsning.
 
-Yderligere oplysninger om dette emne samt ofte stillede spørgsmål findes på Moneros officielle repo:
-https://github.com/monero-project/meta/issues/1124</translation>
+Yderligere oplysninger om dette emne samt ofte stillede spørgsmål findes på Moneros officielle repo: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -888,12 +887,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="159"/>
         <source>Allow wallets to connect only through Tor and I2P, enable on untrusted networks.</source>
-        <translation>Tillad, at tegnebøger kun opretter forbindelse via Tor og I2P; aktiver denne indstilling på netværk, der ikke er pålidelige.</translation>
+        <translation>Tillad tegnebøger kun at oprette forbindelse via Tor og I2P; aktiver på upålidelige netværk.</translation>
     </message>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>Aktivér »Hidden RPC« med indstillingen »NODE &gt; TOR &gt; Route All Through Tor« for at gøre Monero-daemonen fuldstændig anonym.</translation>
+        <translation>Aktivér »Hidden RPC« med indstillingen »NODE &gt; TOR &gt; Route All Through Tor« for at gøre Monero Daemonen fuldstændig anonym.</translation>
     </message>
 </context>
 <context>
@@ -906,7 +905,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeI2PScreen.qml" line="140"/>
         <source>Broadcast and receive transactions through I2P.</source>
-        <translation>Send og modtag transaktioner via I2P.</translation>
+        <translation>Sender og modtager transaktioner via I2P.</translation>
     </message>
     <message>
         <location filename="../qml/NodeI2PScreen.qml" line="155"/>
@@ -952,7 +951,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="79"/>
         <source>Private Node</source>
-        <translation>Privat node</translation>
+        <translation>Privat Nodo</translation>
     </message>
     <message>
         <source>Require wallets to enter a username and password to use this node.</source>
@@ -961,7 +960,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password.</source>
-        <translation>Kræv, at brugere indtaster et brugernavn og en adgangskode for at få adgang.</translation>
+        <translation>Kræv brugernavn og adgangskode.</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="146"/>
@@ -976,7 +975,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="202"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Monero-daemonen genstarter for at gennemføre ændringerne.</translation>
+        <translation>Monero Daemon genstarter for at gennemføre ændringerne.</translation>
     </message>
 </context>
 <context>
@@ -994,12 +993,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="156"/>
         <source>Route All Through Tor</source>
-        <translation>Ruten går hele vejen gennem Tor</translation>
+        <translation>Rute Alt Gennem Tor</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
         <source>Route all data including blockchain sync through Tor.</source>
-        <translation>Omdiriger alle data, herunder blockchain-synkronisering, via Tor.</translation>
+        <translation>Omdiriger Alle Data, herunder Blockchain-synkronisering, via Tor.</translation>
     </message>
     <message>
         <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
@@ -1271,17 +1270,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="59"/>
         <source>United Arab Emirates Dirham</source>
-        <translation>Dirham i De Forenede Arabiske Emirater</translation>
+        <translation>De Forenede Arabiske Emiraters Dirham</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="60"/>
         <source>Argentine Peso</source>
-        <translation>Argentinsk peso</translation>
+        <translation>Argentinsk Peso</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="61"/>
         <source>Australian Dollar</source>
-        <translation>Australsk dollar</translation>
+        <translation>Australsk Dollar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="62"/>
@@ -1291,17 +1290,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="63"/>
         <source>Bangladeshi Taka</source>
-        <translation>Bangladeshisk taka</translation>
+        <translation>Bangladeshi Taka</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="64"/>
         <source>Bahraini Dinar</source>
-        <translation>Bahrainsk dinar</translation>
+        <translation>Bahrainsk Dinar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="65"/>
         <source>Brazilian Real</source>
-        <translation>brasiliansk real</translation>
+        <translation>Brasiliansk Real</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="66"/>
@@ -1316,27 +1315,27 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="68"/>
         <source>Swiss Franc</source>
-        <translation>Schweizisk franc</translation>
+        <translation>Schweizisk Franc</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="69"/>
         <source>Chilean Peso</source>
-        <translation>chilensk peso</translation>
+        <translation>Chilensk Peso</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="70"/>
         <source>Chinese Yuan</source>
-        <translation>Kinesisk yuan</translation>
+        <translation>Kinesisk Yuan</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="71"/>
         <source>Czech Koruna</source>
-        <translation>Tjekkisk koruna</translation>
+        <translation>Tjekkisk Koruna</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="72"/>
         <source>Danish Krone</source>
-        <translation>Dansk krone</translation>
+        <translation>Dansk Krone</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="73"/>
@@ -1351,12 +1350,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="75"/>
         <source>British Pound Sterling</source>
-        <translation>Britisk pund sterling</translation>
+        <translation>Det britiske pund sterling</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="76"/>
         <source>Georgian Lari</source>
-        <translation>Georgisk lari</translation>
+        <translation>Georgisk Lari</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="77"/>
@@ -1366,37 +1365,37 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="78"/>
         <source>Hungarian Forint</source>
-        <translation>Ungarsk forint</translation>
+        <translation>Ungarsk Forint</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="79"/>
         <source>Indonesian Rupiah</source>
-        <translation>Indonesisk rupiah</translation>
+        <translation>Indonesisk Rupiah</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="80"/>
         <source>Israeli New Shekel</source>
-        <translation>Israelsk ny shekel</translation>
+        <translation>Den Israelske Nye Shekel</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="81"/>
         <source>Indian Rupee</source>
-        <translation>Indisk rupee</translation>
+        <translation>Indisk Rupee</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="82"/>
         <source>Japanese Yen</source>
-        <translation>Japansk yen</translation>
+        <translation>Japansk Yen</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="83"/>
         <source>South Korean Won</source>
-        <translation>Sydkoreansk won</translation>
+        <translation>Sydkoreansk Won</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="84"/>
         <source>Kuwaiti Dinar</source>
-        <translation>Kuwaitisk dinar</translation>
+        <translation>Kuwaitisk Dinar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="85"/>
@@ -1406,7 +1405,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="86"/>
         <source>Sri Lankan Rupee</source>
-        <translation>Sri Lankas rupee</translation>
+        <translation>Sri Lankas Rupee</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="87"/>
@@ -1416,22 +1415,22 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="88"/>
         <source>Mexican Peso</source>
-        <translation>Mexicansk peso</translation>
+        <translation>Mexicansk Peso</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="89"/>
         <source>Malaysian Ringgit</source>
-        <translation>Malaysisk ringgit</translation>
+        <translation>Malaysisk Ringgit</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="90"/>
         <source>Nigerian Naira</source>
-        <translation>Nigeriansk naira</translation>
+        <translation>Nigeriansk Naira</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="91"/>
         <source>Norwegian Krone</source>
-        <translation>Norsk krone</translation>
+        <translation>Norsk Krone</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="92"/>
@@ -1441,22 +1440,22 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="93"/>
         <source>Philippine Peso</source>
-        <translation>Filippinsk peso</translation>
+        <translation>Filippinsk Peso</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="94"/>
         <source>Pakistani Rupee</source>
-        <translation>Pakistansk rupee</translation>
+        <translation>Pakistansk Rupee</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="95"/>
         <source>Polish Zloty</source>
-        <translation>Polsk zloty</translation>
+        <translation>Polsk Zloty</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="96"/>
         <source>Russian Ruble</source>
-        <translation>Russisk rubel</translation>
+        <translation>Russisk Rubel</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="97"/>
@@ -1466,7 +1465,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="98"/>
         <source>Swedish Krona</source>
-        <translation>Svensk krone</translation>
+        <translation>Svensk Krone</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="99"/>
@@ -1476,37 +1475,37 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="100"/>
         <source>Thai Baht</source>
-        <translation>Thailandske baht</translation>
+        <translation>Thai Baht</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="101"/>
         <source>Turkish Lira</source>
-        <translation>Tyrkisk lira</translation>
+        <translation>Tyrkisk Lira</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="102"/>
         <source>New Taiwan Dollar</source>
-        <translation>Ny taiwansk dollar</translation>
+        <translation>Ny Taiwansk Dollar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="103"/>
         <source>United States Dollar</source>
-        <translation>Amerikansk dollar</translation>
+        <translation>Amerikansk Dollar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="104"/>
         <source>Ukrainian Hryvnia</source>
-        <translation>Ukrainsk hryvnia</translation>
+        <translation>Ukrainsk Hryvnia</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="105"/>
         <source>Venezuelan Bolívar</source>
-        <translation>Venezuelansk bolívar</translation>
+        <translation>Venezuelansk Bolívar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="106"/>
         <source>Vietnamese Dong</source>
-        <translation>Vietnamesisk dong</translation>
+        <translation>Vietnamesisk Dong</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="107"/>
@@ -1521,7 +1520,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="109"/>
         <source>South African Rand</source>
-        <translation>Sydafrikansk rand</translation>
+        <translation>Sydafrikansk Rand</translation>
     </message>
 </context>
 <context>
@@ -1536,14 +1535,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>Indtast venligst din administratoradgangskode. Administratoradgangskoden skal bestå af mindst 8 tegn, herunder store og små bogstaver, et tal og et specialtegn.
-
-Administratoradgangskoden bruges til at oprette fjernforbindelse til Nodo via SSH. Den kan ændres senere under ENHED &gt; SYSTEM &gt; ADMIN &amp; SSH.</translation>
+        <translation>Indtast venligst din administratoradgangskode. Administratoradgangskoden skal bestå af mindst 8 tegn, herunder store og små bogstaver, et tal og et specialtegn. Administratoradgangskoden bruges til at oprette fjernforbindelse til Nodo via SSH. Den kan ændres senere under ENHED &gt; SYSTEM &gt; ADMIN &amp; SSH.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
         <source>New Admin Password</source>
-        <translation>Nyt administratoradgangskode</translation>
+        <translation>Ny Admin Adgangskode</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="207"/>
@@ -1556,12 +1553,12 @@ Administratoradgangskoden bruges til at oprette fjernforbindelse til Nodo via SS
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="31"/>
         <source>Enable All Banlists</source>
-        <translation>Aktivér alle forbudslister</translation>
+        <translation>Aktivér Alle Forbudslister</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="54"/>
         <source>Boog900, gui.xmr.pm, DNS Banlist</source>
-        <translation>Boog900, gui.xmr.pm, DNS-blokkeringsliste</translation>
+        <translation>Boog900, gui.xmr.pm, DNS-BLOKKERINGSLISTE</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="66"/>
@@ -1576,12 +1573,11 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>Monero Research Lab (MRL) har besluttet at anbefale, at alle Monero-nodeoperatører aktiverer en blokeringsliste over IP-adresser tilhørende mistænkte spionnoder. Spionnoderne kan forringe Monero-brugernes privatliv.
+        <translation>Monero Research Lab (MRL) har besluttet at anbefale, at alle Monero-Nodooperatører aktiverer en blokeringsliste over IP-adresser tilhørende mistænkte spionnoder. Spionnoderne kan forringe Monero-brugernes privatliv.
 
 Det er teknisk muligt at blokere IP-adresserne som standard, men det ville skabe en præcedens for blokering af IP-adresser gennem en beslutningsproces, der ikke er decentraliseret. MRL har besluttet at bede nodeoperatører om at blokere disse IP-adresser frivilligt i stedet for som standard. Vi anbefaler, at alle blokeringslister aktiveres, indtil der kan findes en mere permanent løsning.
 
-Yderligere oplysninger om dette emne samt ofte stillede spørgsmål findes på Moneros officielle repo:
-https://github.com/monero-project/meta/issues/1124</translation>
+Yderligere oplysninger om dette emne samt ofte stillede spørgsmål findes på Moneros officielle repo: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -1591,14 +1587,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>Indtast venligst din 6-cifrede låsekode. Låsekoden bruges til at låse enheden op.
-
-Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translation>
+        <translation>Indtast venligst din 6-cifrede låsekode. Låsekoden bruges til at låse enheden op. Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
         <source>New Lock PIN</source>
-        <translation>Ny låsekode</translation>
+        <translation>Ny PIN-kode til låsen</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="105"/>
@@ -1624,12 +1618,12 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="126"/>
         <source>NODE</source>
-        <translation>NODE</translation>
+        <translation>NODO</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="153"/>
         <source>MONEROPAY</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="139"/>
@@ -1657,7 +1651,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="138"/>
         <source>minutes</source>
-        <translation>minutter</translation>
+        <translation>Minutter</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="158"/>
@@ -1667,7 +1661,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="171"/>
         <source>New Lock PIN</source>
-        <translation>Ny låsekode</translation>
+        <translation>Ny PIN-kode til låsen</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="212"/>
@@ -1690,7 +1684,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="27"/>
         <source>Enter PIN</source>
-        <translation>Indtast PIN-kode</translation>
+        <translation>Indtast PIN</translation>
     </message>
 </context>
 <context>
@@ -1714,7 +1708,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
         <location filename="../qml/NodoMessages.qml" line="54"/>
         <location filename="../qml/NodoMessages.qml" line="59"/>
         <source>CONNECT</source>
-        <translation>CONNECT</translation>
+        <translation>FORBIND</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="55"/>
@@ -1730,7 +1724,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoMessages.qml" line="57"/>
         <source>APPLY PORT</source>
-        <translation>ANVEND PORT</translation>
+        <translation>VÆLG PORT</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="58"/>
@@ -1796,7 +1790,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoMessages.qml" line="72"/>
         <source>Device Speed</source>
-        <translation>Enhedens hastighed</translation>
+        <translation>Enhedens Hastighed</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="73"/>
@@ -1826,7 +1820,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoMessages.qml" line="78"/>
         <source>Available Networks</source>
-        <translation>Tilgængelige netværk</translation>
+        <translation>TILGÆNGELIGE NETVÆRK</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="79"/>
@@ -1847,7 +1841,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoMessages.qml" line="85"/>
         <source>New PIN is set</source>
-        <translation>Den nye PIN-kode er indstillet</translation>
+        <translation>Ny PIN er indstillet</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="86"/>
@@ -1857,17 +1851,17 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoMessages.qml" line="87"/>
         <source>Failed to change password</source>
-        <translation>Det lykkedes ikke at ændre adgangskoden</translation>
+        <translation>Lykkedes ikke at ændre adgangskoden</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="88"/>
         <source>Password changed successfully</source>
-        <translation>Adgangskoden er blevet ændret</translation>
+        <translation>Adgangskoden er ændret</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="89"/>
         <source>Input field can't be empty!</source>
-        <translation>Indtastningsfeltet må ikke være tomt!</translation>
+        <translation>Indtastningsfeltet MÅ ikke være tomt!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="90"/>
@@ -1877,7 +1871,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoMessages.qml" line="93"/>
         <source>Old password is incorrect!</source>
-        <translation>Den gamle adgangskode er forkert!</translation>
+        <translation>Den Gamle Adgangskode Er Forkert!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="122"/>
@@ -1897,13 +1891,13 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoMessages.qml" line="152"/>
         <source>Stopping</source>
-        <translation>At stoppe</translation>
+        <translation>Stop</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="80"/>
         <location filename="../qml/NodoMessages.qml" line="119"/>
         <source>No network device found!</source>
-        <translation>Der blev ikke fundet nogen netværksenhed!</translation>
+        <translation>Ingen netværksenhed fundet!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="83"/>
@@ -1918,7 +1912,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoMessages.qml" line="92"/>
         <source>New blockchain storage found!</source>
-        <translation>Der er fundet en ny blockchain-lagringsplads!</translation>
+        <translation>Ny blockchain-lagring fundet!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="113"/>
@@ -1928,12 +1922,12 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoMessages.qml" line="114"/>
         <source>Restarting tor service failed!</source>
-        <translation>Det lykkedes ikke at genstarte tor-tjenesten!</translation>
+        <translation>Genstart af Tor-tjenesten mislykkedes!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="115"/>
         <source>Restarting monerod service failed!</source>
-        <translation>Det lykkedes ikke at genstarte monerod-tjenesten!</translation>
+        <translation>Genstart af monerod-tjenesten mislykkedes!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="116"/>
@@ -1943,7 +1937,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoMessages.qml" line="117"/>
         <source>Connection to Nodonm service failed!</source>
-        <translation>Der opstod en fejl ved oprettelsen af forbindelsen til Nodonm-tjenesten!</translation>
+        <translation>Forbindelsen til Nodonm-tjenesten mislykkedes!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="118"/>
@@ -1953,7 +1947,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoMessages.qml" line="121"/>
         <source>Something is wrong!</source>
-        <translation>Der er noget galt!</translation>
+        <translation>Der Er Noget Galt!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="124"/>
@@ -1973,7 +1967,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoMessages.qml" line="137"/>
         <source>No Internet</source>
-        <translation>Intet internet</translation>
+        <translation>Intet Internet</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="138"/>
@@ -1996,7 +1990,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoPopup.qml" line="17"/>
         <source>Are you sure?</source>
-        <translation>Er du sikker?</translation>
+        <translation>Er du Sikker?</translation>
     </message>
 </context>
 <context>
@@ -2015,7 +2009,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
         <location filename="../qml/NodoStatusScreen.qml" line="96"/>
         <location filename="../qml/NodoStatusScreen.qml" line="319"/>
         <source>Update available</source>
-        <translation>Der er en opdatering tilgængelig</translation>
+        <translation>Opdatering tilgængelig</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="258"/>
@@ -2036,7 +2030,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="219"/>
         <source>MONERO DAEMON</source>
-        <translation>MONERO-DAEMON</translation>
+        <translation>MONERO DAEMON</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="246"/>
@@ -2134,7 +2128,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="117"/>
         <source>NOT SYNCHRONIZING</source>
-        <translation>SYNKRONISERER IKKE</translation>
+        <translation>SYNKRONISERES IKKE</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="121"/>
@@ -2171,7 +2165,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoTimezones.qml" line="5"/>
         <source>(UTC +00:00) Coordinated Universal Time (UTC)</source>
-        <translation>(UTC +00:00) Koordinert universaltid (UTC)</translation>
+        <translation>(UTC +00:00) Koordineret Universeltid (UTC)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="6"/>
@@ -2181,12 +2175,12 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoTimezones.qml" line="7"/>
         <source>(UTC +01:00) Central European Time (CET)</source>
-        <translation>(UTC +01:00) Centraleuropæisk tid (CET)</translation>
+        <translation>(UTC +01:00) Centraleuropæisk Tid (CET)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="8"/>
         <source>(UTC +02:00) Eastern European Time (EET)</source>
-        <translation>(UTC +02:00) Østeuropæisk tid (EET)</translation>
+        <translation>(UTC +02:00) Østeuropæisk Tid (EET)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="9"/>
@@ -2196,12 +2190,12 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoTimezones.qml" line="10"/>
         <source>(UTC +03:30) Iran Standard Time (IRST)</source>
-        <translation>(UTC +03:30) Iransk standardtid (IRST)</translation>
+        <translation>(UTC +03:30) Iransk Standardtid (IRST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="11"/>
         <source>(UTC +04:00) Gulf Standard Time (GST)</source>
-        <translation>(UTC +04:00) Gulf Standard Time (GST)</translation>
+        <translation>(UTC +04:00) Golf Standardtid (GST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="12"/>
@@ -2211,12 +2205,12 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoTimezones.qml" line="13"/>
         <source>(UTC +05:00) Pakistan Standard Time (PKT)</source>
-        <translation>(UTC +05:00) Pakistansk standardtid (PKT)</translation>
+        <translation>(UTC +05:00) Pakistansk Standardtid (PKT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="14"/>
         <source>(UTC +05:30) Indian Standard Time (IST)</source>
-        <translation>(UTC +05:30) Indisk standardtid (IST)</translation>
+        <translation>(UTC +05:30) Indisk Standardtid (IST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="15"/>
@@ -2226,7 +2220,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoTimezones.qml" line="16"/>
         <source>(UTC +06:00) Bangladesh Standard Time (BST)</source>
-        <translation>(UTC +06:00) Bangladesh-standardtid (BST)</translation>
+        <translation>(UTC +06:00) Bangladesh Standardtid (BST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="17"/>
@@ -2241,37 +2235,37 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoTimezones.qml" line="19"/>
         <source>(UTC +08:00) China Standard Time (CST)</source>
-        <translation>(UTC +08:00) Kinesisk standardtid (CST)</translation>
+        <translation>(UTC +08:00) Kinesisk Standardtid (CST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="20"/>
         <source>(UTC +08:45) Australian Central Western Standard Time (ACWST)</source>
-        <translation>(UTC +08:45) Australsk central-vestlig standardtid (ACWST)</translation>
+        <translation>(UTC +08:45) Australsk Centralvestlig Standardtid (ACWST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="21"/>
         <source>(UTC +09:00) Japan Standard Time (JST)</source>
-        <translation>(UTC +09:00) Japansk standardtid (JST)</translation>
+        <translation>(UTC +09:00) Japansk Standardtid (JST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="22"/>
         <source>(UTC +09:30) Australian Central Standard Time (ACST)</source>
-        <translation>(UTC +09:30) Australsk central standardtid (ACST)</translation>
+        <translation>(UTC +09:30) Australsk Central Standardtid (ACST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="23"/>
         <source>(UTC +10:00) Australian Eastern Standard Time (AEST)</source>
-        <translation>(UTC +10:00) Australsk østlig standardtid (AEST)</translation>
+        <translation>(UTC +10:00) Australsk Østlig Standardtid (AEST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="24"/>
         <source>(UTC +10:30) Lord Howe Standard Time (LHST)</source>
-        <translation>(UTC +10:30) Lord Howe-standardtid (LHST)</translation>
+        <translation>(UTC +10:30) Lord Howe Standardtid (LHST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="25"/>
         <source>(UTC +11:00) Solomon Islands Time (SBT)</source>
-        <translation>(UTC +11:00) Salomonøernes tid (SBT)</translation>
+        <translation>(UTC +11:00) Salomonøernes Tid (SBT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="26"/>
@@ -2296,7 +2290,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoTimezones.qml" line="30"/>
         <source>(UTC +14:00) Line Islands Time (LINT)</source>
-        <translation>(UTC +14:00) Lineøernes tid (LINT)</translation>
+        <translation>(UTC +14:00) Lineøernes Tid (LINT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="31"/>
@@ -2316,7 +2310,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoTimezones.qml" line="34"/>
         <source>(UTC -03:30) Newfoundland Standard Time (NST)</source>
-        <translation>(UTC -03:30) Newfoundland Standardtid (NST)</translation>
+        <translation>(UTC -03:30) Newfoundland-standardtid (NST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="35"/>
@@ -2326,7 +2320,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoTimezones.qml" line="36"/>
         <source>(UTC -04:30) Venezuelan Standard Time (VET)</source>
-        <translation>(UTC -04:30) Venezuelansk standardtid (VET)</translation>
+        <translation>(UTC -04:30) Venezuelansk Standardtid (VET)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="37"/>
@@ -2351,7 +2345,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoTimezones.qml" line="41"/>
         <source>(UTC -09:00) Alaska Standard Time (AKST)</source>
-        <translation>(UTC -09:00) Alaska Standardtid (AKST)</translation>
+        <translation>(UTC -09:00) Alaska Standard Time (AKST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="42"/>
@@ -2361,7 +2355,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
     <message>
         <location filename="../qml/NodoTimezones.qml" line="43"/>
         <source>(UTC -11:00) Samoa Standard Time (SST)</source>
-        <translation>(UTC -11:00) Samoas standardtid (SST)</translation>
+        <translation>(UTC -11:00) Samoas Standardtid (SST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="44"/>
@@ -2385,8 +2379,7 @@ Den kan ændres senere under ENHED &gt; SYSTEM &gt; PIN-INDSTILLINGER.</translat
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>Nedlukning om 5 sekunder.
-Slip for at afbryde.</translation>
+        <translation>Nedlukning om 5 sekunder. Slip for at afbryde.</translation>
     </message>
 </context>
 </TS>

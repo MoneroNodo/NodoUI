@@ -24,7 +24,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Digital Clock</source>
-        <translation>Digitální hodiny</translation>
+        <translation>Digitální Hodiny</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="105"/>
@@ -50,7 +50,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="444"/>
         <source>Price Ticker</source>
-        <translation>Cenový ticker</translation>
+        <translation>Cenový Ticker</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -58,7 +58,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Classic</source>
-        <translation>Analogové hodiny Classic</translation>
+        <translation>Analogové Hodiny Classic</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -66,7 +66,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Modern</source>
-        <translation>Moderní analogové hodiny</translation>
+        <translation>Moderní Analogové Hodiny</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -87,12 +87,12 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="270"/>
         <source>Start after</source>
-        <translation>Začít po</translation>
+        <translation>Začněte po</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="289"/>
         <source>minutes</source>
-        <translation>minuty</translation>
+        <translation>Minuty</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="314"/>
@@ -107,7 +107,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="380"/>
         <source>24-Hour Time</source>
-        <translation>24hodinový časový formát</translation>
+        <translation>24HODINOVÝ ČAS</translation>
     </message>
     <message>
         <source>24h Time</source>
@@ -223,12 +223,12 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="292"/>
         <source>Confirm with PIN to change the password</source>
-        <translation>Pro změnu hesla potvrďte zadáním PINu</translation>
+        <translation>Pro změnu hesla potvrďte zadáním PIN kódu</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="226"/>
         <source>New Password</source>
-        <translation>Nové heslo</translation>
+        <translation>Nové Heslo</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="265"/>
@@ -249,7 +249,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
-        <translation>Bezpečné vypnutí</translation>
+        <translation>Bezpečné Vypnutí</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="28"/>
@@ -259,7 +259,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="46"/>
         <source>Change PIN and toggle device lock PIN</source>
-        <translation>Změnit PIN a zapnout/vypnout PIN pro uzamčení zařízení</translation>
+        <translation>Změnit PIN a zapnout/vypnout zámek zařízení pomocí PINu</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
@@ -269,7 +269,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="72"/>
         <source>Change Admin Password and toggle SSH</source>
-        <translation>Změnit heslo správce a zapnout/vypnout SSH</translation>
+        <translation>Změnit Heslo Správce a zapnout/vypnout SSH</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
@@ -293,7 +293,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="127"/>
         <source>Safe Restart</source>
-        <translation>Bezpečné restartování</translation>
+        <translation>Bezpečný Restart</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="135"/>
@@ -309,7 +309,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="187"/>
         <source>Access recovery options</source>
-        <translation>Možnosti obnovení přístupu</translation>
+        <translation>Options pro obnovení přístupu</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="255"/>
@@ -338,7 +338,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
-        <translation>Odstranit a znovu synchronizovat blockchain</translation>
+        <translation>Odstranit a znovu synchronizovat Blockchain</translation>
     </message>
     <message>
         <source>Also deletes all LWS data.</source>
@@ -370,7 +370,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
         <source>Force Updates, if found, this button will stay greyed out during the update process.</source>
-        <translation>Vynutit aktualizace – pokud budou nalezeny, zůstane toto tlačítko během procesu aktualizace šedé.</translation>
+        <translation>Vynutit Aktualizace – pokud budou nalezeny, zůstane toto tlačítko během procesu aktualizace šedé.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="54"/>
@@ -385,7 +385,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="112"/>
         <source>Monero Daemon</source>
-        <translation>Démon Monero</translation>
+        <translation>Monero Daemon</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
@@ -405,7 +405,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="263"/>
         <source>Updates will still run for Monero, LWS and MoneroPay.</source>
-        <translation>Aktualizace budou i nadále probíhat pro Monero, LWS a MoneroPay.</translation>
+        <translation>Aktualizace pro Monero, LWS a MoneroPay budou i nadále probíhat.</translation>
     </message>
 </context>
 <context>
@@ -482,12 +482,12 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="224"/>
         <source>Private View Key</source>
-        <translation>Klíč k soukromé prohlídce</translation>
+        <translation>Soukromý prohlídkový klíč</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="265"/>
         <source>Adding wallets is not possible while the Monero Daemon is not synchronized.</source>
-        <translation>Přidávání peněženek není možné, dokud není démon Monero synchronizován.</translation>
+        <translation>Přidávání peněženek není možné, dokud není Monero Daemon synchronizován.</translation>
     </message>
 </context>
 <context>
@@ -513,7 +513,7 @@
     <message>
         <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="83"/>
         <source>DELETE</source>
-        <translation>VYMAZAT</translation>
+        <translation>ODSTRANIT</translation>
     </message>
 </context>
 <context>
@@ -580,7 +580,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="89"/>
         <source>Not Received</source>
-        <translation>Nebylo doručeno</translation>
+        <translation>NEDORUČENO</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="92"/>
@@ -725,7 +725,7 @@
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="207"/>
         <source>0 Confirmations</source>
-        <translation>0 potvrzení</translation>
+        <translation>0 Potvrzení</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="227"/>
@@ -767,7 +767,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
         <source>Received transactions will periodically be sent to this address.</source>
-        <translation>Přijaté transakce budou na tuto adresu pravidelně odesílány.</translation>
+        <translation>Na tuto adresu budou pravidelně zasílány přijaté transakce.</translation>
     </message>
 </context>
 <context>
@@ -775,7 +775,7 @@
     <message>
         <location filename="../qml/NewsMainScreen.qml" line="56"/>
         <source>No feeds available</source>
-        <translation>Nejsou k dispozici žádné kanály</translation>
+        <translation>Žádné kanály nejsou k dispozici</translation>
     </message>
 </context>
 <context>
@@ -816,7 +816,7 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="406"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Démon Monero se restartuje, aby se změny projevily.</translation>
+        <translation>Monero Daemon se restartuje, aby se změny projevily.</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="252"/>
@@ -860,7 +860,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="184"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Démon Monero se restartuje, aby se změny projevily.</translation>
+        <translation>Monero Daemon se restartuje, aby se změny projevily.</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="199"/>
@@ -870,12 +870,11 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>Monero Research Lab (MRL) se rozhodlo doporučit všem provozovatelům uzlů Monero, aby aktivovali seznam IP adres podezřelých ze špionážních uzlů. Tyto špionážní uzly mohou ohrozit soukromí uživatelů Monera.
+        <translation>Monero Research Lab (MRL) se rozhodlo doporučit všem provozovatelům uzlů Monero, aby aktivovali seznam IP adres podezřelých špionážních uzlů. Tyto špionážní uzly mohou ohrozit soukromí uživatelů Monera.
 
 Blokování těchto IP adres ve výchozím nastavení je technicky možné, ale vytvořilo by to precedens blokování IP adres na základě rozhodovacího procesu, který není decentralizovaný. MRL se proto rozhodlo požádat provozovatele uzlů, aby tyto IP adresy blokovali dobrovolně, nikoli ve výchozím nastavení. Doporučujeme aktivovat všechny seznamy zakázaných adres, dokud nebude nalezeno trvalejší řešení.
 
-Více informací k tomuto tématu a často kladené otázky najdete v oficiálním repozitáři Monera:
-https://github.com/monero-project/meta/issues/1124</translation>
+Více informací k tomuto tématu a často kladené otázky najdete v oficiálním repozitáři Monera: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -893,7 +892,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>Povolte skrytý RPC pomocí nastavení NODE &gt; TOR &gt; Směřovat vše přes Tor, abyste zajistili úplnou anonymitu démona Monero.</translation>
+        <translation>Zapněte skrytý RPC pomocí NODE &gt; TOR &gt; Směřovat vše přes Tor, abyste zajistili úplnou anonymitu Monero Daemon.</translation>
     </message>
 </context>
 <context>
@@ -934,7 +933,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeMainScreen.qml" line="60"/>
         <source>BANDWIDTH</source>
-        <translation>ŠÍŘKA PÁSMA</translation>
+        <translation>ŠÍŘKA PÁSMU</translation>
     </message>
     <message>
         <location filename="../qml/NodeMainScreen.qml" line="70"/>
@@ -952,7 +951,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="79"/>
         <source>Private Node</source>
-        <translation>Soukromý uzel</translation>
+        <translation>Soukromý Nodo</translation>
     </message>
     <message>
         <source>Require wallets to enter a username and password to use this node.</source>
@@ -961,7 +960,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password.</source>
-        <translation>Nastavte, aby bylo při otevření peněženky nutné zadat uživatelské jméno a heslo.</translation>
+        <translation>Požadujte při otevření peněženky uživatelské jméno a heslo.</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="146"/>
@@ -976,7 +975,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="202"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Démon Monero se restartuje, aby se změny projevily.</translation>
+        <translation>Monero Daemon se restartuje, aby se změny projevily.</translation>
     </message>
 </context>
 <context>
@@ -989,12 +988,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="139"/>
         <source>Broadcast and receive transactions through Tor.</source>
-        <translation>Odesílat a přijímat transakce prostřednictvím sítě Tor.</translation>
+        <translation>Odesílat a přijímat transakce prostřednictvím Tor.</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="156"/>
         <source>Route All Through Tor</source>
-        <translation>Trasa vedoucí celým Torem</translation>
+        <translation>Trasa Celým Torem</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
@@ -1271,17 +1270,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="59"/>
         <source>United Arab Emirates Dirham</source>
-        <translation>Dirham Spojených arabských emirátů</translation>
+        <translation>Dirham Spojených Arabských Emirátů</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="60"/>
         <source>Argentine Peso</source>
-        <translation>argentinské peso</translation>
+        <translation>Argentinské Peso</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="61"/>
         <source>Australian Dollar</source>
-        <translation>australský dolar</translation>
+        <translation>Australský dolar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="62"/>
@@ -1291,7 +1290,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="63"/>
         <source>Bangladeshi Taka</source>
-        <translation>bangladéšská taka</translation>
+        <translation>Bangladeshi Taka</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="64"/>
@@ -1301,7 +1300,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="65"/>
         <source>Brazilian Real</source>
-        <translation>brazilský real</translation>
+        <translation>Brazilský Real</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="66"/>
@@ -1311,32 +1310,32 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="67"/>
         <source>Canadian Dollar</source>
-        <translation>kanadský dolar</translation>
+        <translation>Kanadský dolar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="68"/>
         <source>Swiss Franc</source>
-        <translation>švýcarský frank</translation>
+        <translation>Švýcarský Frank</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="69"/>
         <source>Chilean Peso</source>
-        <translation>chilské peso</translation>
+        <translation>Chilské Peso</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="70"/>
         <source>Chinese Yuan</source>
-        <translation>čínský jüan</translation>
+        <translation>Čínský Jüan</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="71"/>
         <source>Czech Koruna</source>
-        <translation>česká koruna</translation>
+        <translation>Česká Koruna</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="72"/>
         <source>Danish Krone</source>
-        <translation>dánská koruna</translation>
+        <translation>Dánská koruna</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="73"/>
@@ -1351,47 +1350,47 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="75"/>
         <source>British Pound Sterling</source>
-        <translation>britská libra šterlinků</translation>
+        <translation>Britská libra šterlinků</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="76"/>
         <source>Georgian Lari</source>
-        <translation>gruzínský lari</translation>
+        <translation>Gruzínský Lari</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="77"/>
         <source>Hong Kong Dollar</source>
-        <translation>hongkongský dolar</translation>
+        <translation>Hongkongský dolar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="78"/>
         <source>Hungarian Forint</source>
-        <translation>Maďarský forint</translation>
+        <translation>Maďarský Forint</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="79"/>
         <source>Indonesian Rupiah</source>
-        <translation>indonéská rupie</translation>
+        <translation>Indonéská Rupie</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="80"/>
         <source>Israeli New Shekel</source>
-        <translation>Izraelský nový šekel</translation>
+        <translation>Izraelský Nový Šekel</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="81"/>
         <source>Indian Rupee</source>
-        <translation>indická rupie</translation>
+        <translation>Indická Rupie</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="82"/>
         <source>Japanese Yen</source>
-        <translation>japonský jen</translation>
+        <translation>Japonský Jen</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="83"/>
         <source>South Korean Won</source>
-        <translation>jihokorejský won</translation>
+        <translation>Jihokorejský Won</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="84"/>
@@ -1406,52 +1405,52 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="86"/>
         <source>Sri Lankan Rupee</source>
-        <translation>Srílanská rupie</translation>
+        <translation>Srí Lanská Rupie</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="87"/>
         <source>Myanmar Kyat</source>
-        <translation>myanmarský kyat</translation>
+        <translation>Myanmarský kyat</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="88"/>
         <source>Mexican Peso</source>
-        <translation>mexické peso</translation>
+        <translation>Mexické Peso</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="89"/>
         <source>Malaysian Ringgit</source>
-        <translation>malajský ringgit</translation>
+        <translation>Malajský Ringgit</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="90"/>
         <source>Nigerian Naira</source>
-        <translation>nigerijská naira</translation>
+        <translation>Nigerijská naira</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="91"/>
         <source>Norwegian Krone</source>
-        <translation>norská koruna</translation>
+        <translation>Norská koruna</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="92"/>
         <source>New Zealand Dollar</source>
-        <translation>novozélandský dolar</translation>
+        <translation>NZD</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="93"/>
         <source>Philippine Peso</source>
-        <translation>Filipínské peso</translation>
+        <translation>Filipínské Peso</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="94"/>
         <source>Pakistani Rupee</source>
-        <translation>pákistánská rupie</translation>
+        <translation>Pákistánská Rupie</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="95"/>
         <source>Polish Zloty</source>
-        <translation>polský zlotý</translation>
+        <translation>Polský Zlotý</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="96"/>
@@ -1466,37 +1465,37 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="98"/>
         <source>Swedish Krona</source>
-        <translation>Švédská koruna</translation>
+        <translation>Švédská Koruna</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="99"/>
         <source>Singapore Dollar</source>
-        <translation>singapurský dolar</translation>
+        <translation>Singapurský dolar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="100"/>
         <source>Thai Baht</source>
-        <translation>thajský baht</translation>
+        <translation>Thajský Baht</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="101"/>
         <source>Turkish Lira</source>
-        <translation>turecká lira</translation>
+        <translation>Turecká lira</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="102"/>
         <source>New Taiwan Dollar</source>
-        <translation>nový tchajwanský dolar</translation>
+        <translation>Novy Tchajwansky Dolar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="103"/>
         <source>United States Dollar</source>
-        <translation>americký dolar</translation>
+        <translation>Americký Dolar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="104"/>
         <source>Ukrainian Hryvnia</source>
-        <translation>Ukrajinská hřivna</translation>
+        <translation>Ukrajinská Hřivna</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="105"/>
@@ -1506,22 +1505,22 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="106"/>
         <source>Vietnamese Dong</source>
-        <translation>vietnamský dong</translation>
+        <translation>Vietnamský Dong</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="107"/>
         <source>Silver Ounce</source>
-        <translation>Stříbrná unce</translation>
+        <translation>Stříbrná Unce</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="108"/>
         <source>Gold Ounce</source>
-        <translation>Zlatá unce</translation>
+        <translation>Zlatá Unce</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="109"/>
         <source>South African Rand</source>
-        <translation>jihoafrický rand</translation>
+        <translation>Jihoafrický Rand</translation>
     </message>
 </context>
 <context>
@@ -1536,19 +1535,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>Nastavte prosím své administrátorské heslo. Administrátorské heslo by mělo mít alespoň 8 znaků a obsahovat velká i malá písmena, číslici a speciální znak.
-
-Administrátorské heslo se používá pro vzdálené připojení k zařízení Nodo přes SSH. Později jej lze změnit v části DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</translation>
+        <translation>Nastavte prosím své administrátorské heslo. Administrátorské heslo by mělo mít alespoň 8 znaků a mělo by obsahovat velká i malá písmena, číslici a speciální znak. Administrátorské heslo se používá pro vzdálené připojení k zařízení Nodo přes SSH. Později jej lze změnit v nabídce DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
         <source>New Admin Password</source>
-        <translation>Nové heslo správce</translation>
+        <translation>Nové Heslo Správce</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="207"/>
         <source>Re-enter Admin Password</source>
-        <translation>Zadejte znovu heslo správce</translation>
+        <translation>Zadejte znovu Heslo Správce</translation>
     </message>
 </context>
 <context>
@@ -1556,12 +1553,12 @@ Administrátorské heslo se používá pro vzdálené připojení k zařízení 
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="31"/>
         <source>Enable All Banlists</source>
-        <translation>Povolit všechny seznamy zakázaných hráčů</translation>
+        <translation>Povolit všechny seznamy zakázaných her</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="54"/>
         <source>Boog900, gui.xmr.pm, DNS Banlist</source>
-        <translation>Boog900, gui.xmr.pm, Seznam blokovaných adres DNS</translation>
+        <translation>Boog900, gui.xmr.pm, Seznam zablokovaných adres DNS</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="66"/>
@@ -1576,12 +1573,11 @@ Blocking the IP addresses by default is technically possible, but it would set a
 
 More info on this issue and FAQs can be found on Monero's Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>Monero Research Lab (MRL) se rozhodlo doporučit všem provozovatelům uzlů Monero, aby aktivovali seznam IP adres podezřelých ze špionážních uzlů. Tyto špionážní uzly mohou ohrozit soukromí uživatelů Monera.
+        <translation>Monero Research Lab (MRL) se rozhodlo doporučit všem provozovatelům uzlů Monero, aby aktivovali seznam IP adres podezřelých špionážních uzlů. Tyto špionážní uzly mohou ohrozit soukromí uživatelů Monera.
 
 Blokování těchto IP adres ve výchozím nastavení je technicky možné, ale vytvořilo by to precedens blokování IP adres na základě rozhodovacího procesu, který není decentralizovaný. MRL se proto rozhodlo požádat provozovatele uzlů, aby tyto IP adresy blokovali dobrovolně, nikoli ve výchozím nastavení. Doporučujeme aktivovat všechny seznamy zakázaných adres, dokud nebude nalezeno trvalejší řešení.
 
-Více informací k tomuto tématu a často kladené otázky najdete v oficiálním repozitáři Monera:
-https://github.com/monero-project/meta/issues/1124</translation>
+Více informací k tomuto tématu a často kladené otázky najdete v oficiálním repozitáři Monera: https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -1591,9 +1587,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>Nastavte prosím svůj šestimístný PIN k uzamčení. PIN k uzamčení slouží k odemknutí zařízení.
-
-Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PINU.</translation>
+        <translation>Nastavte prosím svůj šestimístný PIN k uzamčení. PIN k uzamčení slouží k odemknutí zařízení. Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PINU.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
@@ -1624,12 +1618,12 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="126"/>
         <source>NODE</source>
-        <translation>NODE</translation>
+        <translation>NODO</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="153"/>
         <source>MONEROPAY</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="139"/>
@@ -1647,7 +1641,7 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="66"/>
         <source>Lock with PIN</source>
-        <translation>Zamknout pomocí PINu</translation>
+        <translation>Zamknout pomocí PIN kódu</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="109"/>
@@ -1657,12 +1651,12 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="138"/>
         <source>minutes</source>
-        <translation>minuty</translation>
+        <translation>Minuty</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="158"/>
         <source>CHANGE LOCK PIN</source>
-        <translation>VÝMĚNA ZÁMKOVÉHO ČEPU</translation>
+        <translation>ZMĚNA ZÁMEČNÍHO KÓDU</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="171"/>
@@ -1735,7 +1729,7 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
     <message>
         <location filename="../qml/NodoMessages.qml" line="58"/>
         <source>FORGET</source>
-        <translation>ZAPOMENOUT</translation>
+        <translation>ZAPOMEŇ</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="61"/>
@@ -1826,7 +1820,7 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
     <message>
         <location filename="../qml/NodoMessages.qml" line="78"/>
         <source>Available Networks</source>
-        <translation>Dostupné sítě</translation>
+        <translation>Dostupné Sítě</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="79"/>
@@ -1837,7 +1831,7 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
         <location filename="../qml/NodoMessages.qml" line="81"/>
         <location filename="../qml/NodoMessages.qml" line="120"/>
         <source>Ethernet cable disconnected!</source>
-        <translation>Ethernetový kabel je odpojen!</translation>
+        <translation>Ethernetový kabel odpojen!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="84"/>
@@ -1908,12 +1902,12 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
     <message>
         <location filename="../qml/NodoMessages.qml" line="83"/>
         <source>Port</source>
-        <translation>Přístav</translation>
+        <translation>Port</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="91"/>
         <source>Blockchain storage not found!</source>
-        <translation>Úložiště blockchainu nebylo nalezeno!</translation>
+        <translation>Úložiště Blockchainu nebylo nalezeno!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="92"/>
@@ -1928,17 +1922,17 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
     <message>
         <location filename="../qml/NodoMessages.qml" line="114"/>
         <source>Restarting tor service failed!</source>
-        <translation>Restartování služby Tor se nezdařilo!</translation>
+        <translation>Restartování služby Tor selhalo!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="115"/>
         <source>Restarting monerod service failed!</source>
-        <translation>Restartování služby monerod se nezdařilo!</translation>
+        <translation>Restartování služby monerod selhalo!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="116"/>
         <source>Connection to Network Manager service failed!</source>
-        <translation>Připojení ke službě Network Manager se nezdařilo!</translation>
+        <translation>Připojení ke službě Network Manager selhalo!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="117"/>
@@ -1973,7 +1967,7 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
     <message>
         <location filename="../qml/NodoMessages.qml" line="137"/>
         <source>No Internet</source>
-        <translation>Žádný internet</translation>
+        <translation>ŽÁDNÝ internet</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="138"/>
@@ -2015,7 +2009,7 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
         <location filename="../qml/NodoStatusScreen.qml" line="96"/>
         <location filename="../qml/NodoStatusScreen.qml" line="319"/>
         <source>Update available</source>
-        <translation>K dispozici je aktualizace</translation>
+        <translation>Aktualizace k dispozici</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="258"/>
@@ -2051,7 +2045,7 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="282"/>
         <source>Peers</source>
-        <translation>Spolužáci</translation>
+        <translation>Rovnocenní partneři</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="330"/>
@@ -2066,7 +2060,7 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="375"/>
         <source>Daemon</source>
-        <translation>Démon</translation>
+        <translation>Daemon</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="387"/>
@@ -2181,12 +2175,12 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
     <message>
         <location filename="../qml/NodoTimezones.qml" line="7"/>
         <source>(UTC +01:00) Central European Time (CET)</source>
-        <translation>(UTC +01:00) středoevropský čas (CET)</translation>
+        <translation>(UTC +01:00) Středoevropský čas (CET)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="8"/>
         <source>(UTC +02:00) Eastern European Time (EET)</source>
-        <translation>(UTC +02:00) východoevropský čas (EET)</translation>
+        <translation>(UTC +02:00) Východoevropský čas (EET)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="9"/>
@@ -2196,7 +2190,7 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
     <message>
         <location filename="../qml/NodoTimezones.qml" line="10"/>
         <source>(UTC +03:30) Iran Standard Time (IRST)</source>
-        <translation>(UTC +03:30) Íránský standardní čas (IRST)</translation>
+        <translation>(UTC +03:30) Íránský Standardní Čas (IRST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="11"/>
@@ -2211,12 +2205,12 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
     <message>
         <location filename="../qml/NodoTimezones.qml" line="13"/>
         <source>(UTC +05:00) Pakistan Standard Time (PKT)</source>
-        <translation>(UTC +05:00) Pákistánský standardní čas (PKT)</translation>
+        <translation>(UTC +05:00) Pákistánský Standardní Čas (PKT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="14"/>
         <source>(UTC +05:30) Indian Standard Time (IST)</source>
-        <translation>(UTC +05:30) Indický standardní čas (IST)</translation>
+        <translation>(UTC +05:30) Indický Standardní Čas (IST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="15"/>
@@ -2231,12 +2225,12 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
     <message>
         <location filename="../qml/NodoTimezones.qml" line="17"/>
         <source>(UTC +06:30) Myanmar Time (MMT)</source>
-        <translation>(UTC +06:30) myanmarský čas (MMT)</translation>
+        <translation>(UTC +06:30) Myanmar Time (MMT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="18"/>
         <source>(UTC +07:00) Indochina Time (ICT)</source>
-        <translation>(UTC +07:00) indočínský čas (ICT)</translation>
+        <translation>(UTC +07:00) Indočína Time (ICT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="19"/>
@@ -2251,7 +2245,7 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
     <message>
         <location filename="../qml/NodoTimezones.qml" line="21"/>
         <source>(UTC +09:00) Japan Standard Time (JST)</source>
-        <translation>(UTC +09:00) Japonský standardní čas (JST)</translation>
+        <translation>(UTC +09:00) Japonský Standardní Čas (JST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="22"/>
@@ -2266,7 +2260,7 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
     <message>
         <location filename="../qml/NodoTimezones.qml" line="24"/>
         <source>(UTC +10:30) Lord Howe Standard Time (LHST)</source>
-        <translation>(UTC +10:30) Standardní čas na ostrově Lord Howe (LHST)</translation>
+        <translation>(UTC +10:30) Standardní Čas Lord Howe (LHST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="25"/>
@@ -2281,17 +2275,17 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
     <message>
         <location filename="../qml/NodoTimezones.qml" line="27"/>
         <source>(UTC +12:00) New Zealand Standard Time (NZST)</source>
-        <translation>(UTC +12:00) Novozélandský standardní čas (NZST)</translation>
+        <translation>(UTC +12:00) Novozélandský Standardní Čas (NZST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="28"/>
         <source>(UTC +12:45) Chatham Standard Time (CHAST)</source>
-        <translation>(UTC +12:45) Chathamský standardní čas (CHAST)</translation>
+        <translation>(UTC +12:45) Chatham Standard Time (CHAST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="29"/>
         <source>(UTC +13:00) Tonga Time (TOT)</source>
-        <translation>(UTC +13:00) tongský čas (TOT)</translation>
+        <translation>(UTC +13:00) Tonga Time (TOT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="30"/>
@@ -2316,17 +2310,17 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
     <message>
         <location filename="../qml/NodoTimezones.qml" line="34"/>
         <source>(UTC -03:30) Newfoundland Standard Time (NST)</source>
-        <translation>(UTC -03:30) Novofundlandský standardní čas (NST)</translation>
+        <translation>(UTC -03:30) Novofundlandský Standardní Čas (NST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="35"/>
         <source>(UTC -04:00) Atlantic Standard Time (AST)</source>
-        <translation>(UTC -04:00) Atlantický standardní čas (AST)</translation>
+        <translation>(UTC -04:00) Atlantický Standardní Čas (AST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="36"/>
         <source>(UTC -04:30) Venezuelan Standard Time (VET)</source>
-        <translation>(UTC -04:30) venezuelský standardní čas (VET)</translation>
+        <translation>(UTC -04:30) Venezuelan Standard Time (VET)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="37"/>
@@ -2341,17 +2335,17 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
     <message>
         <location filename="../qml/NodoTimezones.qml" line="39"/>
         <source>(UTC -07:00) Mountain Standard Time (MST)</source>
-        <translation>(UTC -07:00) horský standardní čas (MST)</translation>
+        <translation>(UTC -07:00) Horský Standardní Čas (MST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="40"/>
         <source>(UTC -08:00) Pacific Standard Time (PST)</source>
-        <translation>(UTC -08:00) Pacifický standardní čas (PST)</translation>
+        <translation>(UTC -08:00) Pacifický Standardní Čas (PST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="41"/>
         <source>(UTC -09:00) Alaska Standard Time (AKST)</source>
-        <translation>(UTC -09:00) Aljašský standardní čas (AKST)</translation>
+        <translation>(UTC -09:00) Aljašský Standardní Čas (AKST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="42"/>
@@ -2361,7 +2355,7 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
     <message>
         <location filename="../qml/NodoTimezones.qml" line="43"/>
         <source>(UTC -11:00) Samoa Standard Time (SST)</source>
-        <translation>(UTC -11:00) Samoanský standardní čas (SST)</translation>
+        <translation>(UTC -11:00) Samoanský Standardní Čas (SST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="44"/>
@@ -2371,7 +2365,7 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
     <message>
         <location filename="../qml/NodoTimezones.qml" line="45"/>
         <source>(UTC -13:00) Niue Time (NUT)</source>
-        <translation>(UTC -13:00) Niue čas (NUT)</translation>
+        <translation>(UTC -13:00) Niue Čas (NUT)</translation>
     </message>
 </context>
 <context>
@@ -2385,8 +2379,7 @@ Později jej lze změnit v nabídce ZAŘÍZENÍ &gt; SYSTÉM &gt; NASTAVENÍ PIN
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>Vypnutí za 5 sekund.
-Uvolněte tlačítko pro zrušení.</translation>
+        <translation>Vypnutí za 5 sekund. Uvolněte tlačítko pro zrušení.</translation>
     </message>
 </context>
 </TS>
