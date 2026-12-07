@@ -13,7 +13,6 @@ Item {
     property bool isEthernetEnabled
     property int networkDelegateItemHeight: NodoSystem.nodoItemHeight
 
-    property int buttonSize: 380
     property int defaultHeight: NodoSystem.nodoItemHeight + (NodoSystem.nodoTopMargin*2)
     property int spacing: 1
 
@@ -101,7 +100,7 @@ Item {
         {
             if(ethernetNetworkScreen.state === "")
             {
-                width = buttonWidth
+                width = NodoSystem.buttonWidth
                 addEthernetConnectionButton.text = systemMessages.messages[NodoMessages.Message.Cancel]
                 ethernetNetworkScreen.state = "createNewConnectionRect"
             }
@@ -281,7 +280,7 @@ Item {
                 anchors.top: createEthernetConnectionRect.top
                 anchors.left: createEthernetConnectionRect.left
                 height: createEthernetConnectionRect.height
-                width: buttonSize
+                width: NodoSystem.buttonSize
                 font.pixelSize: NodoSystem.buttonTextFontSize
                 text: systemMessages.messages[NodoMessages.Message.Add] //qsTr("CONNECT")
                 visible: createNewConnectionRect.visible

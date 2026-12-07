@@ -141,7 +141,7 @@ Item {
         anchors.topMargin: NodoSystem.nodoTopMargin -2
         height: NodoSystem.nodoItemHeight
         font.pixelSize: NodoSystem.buttonTextFontSize
-        width: NodoSystem.buttonWidth
+        width: NodoSystem.buttonWidth - 60
         text: qsTr("APPLY")
         isActive: false
         onClicked: {
@@ -159,7 +159,7 @@ Item {
         anchors.top: applyBanlistButton.top
         anchors.leftMargin: 25
         height: NodoSystem.nodoItemHeight
-        width: NodoSystem.buttonWidth
+        width: NodoSystem.buttonWidth - 60
         font.pixelSize: NodoSystem.buttonTextFontSize
         text: qsTr("CLEAR")
         onClicked: {

@@ -122,7 +122,7 @@ Item {
             anchors.topMargin: NodoSystem.nodoTopMargin
             text: systemMessages.messages[NodoMessages.Message.Apply]
             height: NodoSystem.nodoItemHeight
-            width: 380
+            width: NodoSystem.buttonWidth
             font.pixelSize: NodoSystem.buttonTextFontSize
             isActive: (lockPINField.valueText.length >= 6) && (lockPINReenterField.valueText === lockPINField.valueText) ? true : false
             onClicked: {

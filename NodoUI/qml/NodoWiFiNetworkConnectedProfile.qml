@@ -9,8 +9,8 @@ NodoCanvas {
     id: mainRect
 
     property int networkDelegateItemHeight: NodoSystem.nodoItemHeight
-    property int labelSize: 380
-    property int buttonSize: 380 
+    property int labelSize: NodoSystem.buttonWidth
+    property int buttonSize: NodoSystem.buttonWidth 
     property int defaultHeight: NodoSystem.nodoItemHeight + (NodoSystem.cardTopMargin*2)
 
     property string ssidName

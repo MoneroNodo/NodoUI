@@ -11,7 +11,7 @@ Item {
 
     property int labelSize: 0
     property int checkBoxMargin: 0
-    property int buttonWidth: 380
+    property int buttonWidth: NodoSystem.buttonWidth
 
     signal openNextScreen(int screenID)
 

@@ -10,7 +10,7 @@ NodoCanvas {
     width: parent.width
     height: parent.height
 
-    property int labelSize: 380
+    property int labelSize: NodoSystem.buttonWidth
 
     property bool isScanComplete: false
     property bool isConnectedWifiAvailable: false

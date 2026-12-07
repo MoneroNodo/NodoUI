@@ -171,7 +171,7 @@ Item {
         anchors.topMargin: NodoSystem.nodoTopMargin
         text: systemMessages.messages[NodoMessages.Message.Apply]
         height: NodoSystem.nodoItemHeight
-        width: labelSize
+        width: NodoSystem.buttonWidth
         font.pixelSize: NodoSystem.buttonTextFontSize
         isActive: false
         onPressed:

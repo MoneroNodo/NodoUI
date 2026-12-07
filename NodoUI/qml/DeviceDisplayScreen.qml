@@ -265,7 +265,7 @@ Item {
             anchors.left: screenSaverStartAfterRect.left
             anchors.top: screenSaverStartAfterRect.top
             height: NodoSystem.nodoItemHeight
-            width: itemSize + deviceDisplayNightModeSwitch.width
+            width: itemSize + (deviceDisplayNightModeSwitch.width /2)
             itemSize: labelSize + 10
             itemText: qsTr("Start after")
             textFlag: Qt.ImhDigitsOnly
@@ -342,7 +342,7 @@ Item {
             height: keyboardLayoutRect.height
             anchors.top: keyboardLayoutRect.top
             anchors.left: keyboardLayoutRect.left
-            width: labelSize + 65
+            width: labelSize
             text: qsTr("Keyboard")
         }
 
@@ -352,7 +352,7 @@ Item {
             anchors.leftMargin: NodoSystem.padding
             anchors.top: keyboardLayoutRect.top
             height: keyboardLayoutRect.height
-            width: 325
+            width: 320
             currentIndex: nodoControl.getKeyboardLayoutType()
             model: [qsTr("QWERTY"), qsTr("QWERTZ"), qsTr("AZERTY")]
             onCurrentIndexChanged: {
