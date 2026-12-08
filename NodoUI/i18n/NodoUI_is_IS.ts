@@ -2052,8 +2052,8 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>
-        <source>Uptime</source>
-        <translation>Virkunartími</translation>
+        <source>Time</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>

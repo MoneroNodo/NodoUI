@@ -2052,8 +2052,8 @@ Može se promijeniti kasnije na UREĐAJ &gt; SISTEM &gt; POSTAVKE PIN-a.</transl
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>
-        <source>Uptime</source>
-        <translation>Vrijeme neprekidnog rada</translation>
+        <source>Time</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>

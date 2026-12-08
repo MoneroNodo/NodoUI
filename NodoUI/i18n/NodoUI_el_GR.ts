@@ -2046,8 +2046,8 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>
-        <source>Uptime</source>
-        <translation>Χρόνος Λειτουργίας</translation>
+        <source>Time</source>
+        <translation>Ώρα</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>

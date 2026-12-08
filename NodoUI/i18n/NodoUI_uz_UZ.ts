@@ -2052,8 +2052,8 @@ Uni keyinchalik DEVICE &gt; SYSTEM &gt; PIN SETTINGS bo'limida o'zgartirishingiz
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>
-        <source>Uptime</source>
-        <translation>Ish vaqti</translation>
+        <source>Time</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>
