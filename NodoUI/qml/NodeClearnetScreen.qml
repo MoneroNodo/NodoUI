@@ -181,7 +181,7 @@ Item {
         anchors.top: hiddenRPCSwitchDescription2.bottom
         anchors.topMargin: (NodoSystem.nodoTopMargin*3) + 5
         anchors.leftMargin: NodoSystem.padding
-        width: labelSize + 360
+        width: labelSize + 450
         height: NodoSystem.nodoItemHeight
         itemSize: labelSize
         valueFontSize: NodoSystem.monospaceInfoFontSize
