@@ -55,7 +55,7 @@ Item {
             id: namelabel
             width: namelabel.paintedWidth
             height: root.height
-            color: (readOnlyFlag === true) ? NodoSystem.buttonDisabledColor : nodoControl.appTheme ? NodoSystem.dataFieldTextColorNightModeOn : NodoSystem.dataFieldTextColorNightModeOff
+            color: nodoControl.appTheme ? NodoSystem.dataFieldTextColorNightModeOn : NodoSystem.dataFieldTextColorNightModeOff
             text: itemText
             leftPadding: textLeftPadding
             rightPadding: textRightPadding
