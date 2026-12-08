@@ -9,7 +9,7 @@ import NodoCanvas 1.0
 Item {
     id: ethernetNetworkScreen
     anchors.fill: parent
-    property int labelSize: 380
+    property int labelSize: NodoSystem.buttonWidth
     property bool isEthernetEnabled
     property int networkDelegateItemHeight: NodoSystem.nodoItemHeight
 
@@ -136,9 +136,11 @@ Item {
                 anchors.top: createNewConnectionRect.top
                 anchors.left: createNewConnectionRect.left
                 anchors.topMargin: NodoSystem.cardTopMargin
-                width: createNewConnectionRect.width
+                width: 1880//createNewConnectionRect.width
                 height: networkDelegateItemHeight
                 itemSize: labelSize
+                valueFontSize: NodoSystem.monospaceInfoFontSize
+                fontFamily: NodoSystem.fontJetBrainsMono.name
                 itemText: systemMessages.messages[NodoMessages.Message.ConnectionName]
                 valueText: ""
                 onTextEditFinished: {
@@ -201,9 +203,11 @@ Item {
                     anchors.top: advancedSettingsRect.top
                     anchors.left: advancedSettingsRect.left
                     anchors.topMargin: ethernetNetworkScreen.spacing
-                    width: 700//advancedSettingsRect.width
+                    width: labelSize + 450//advancedSettingsRect.width
                     height: networkDelegateItemHeight
                     itemSize: labelSize
+                    valueFontSize: NodoSystem.monospaceInfoFontSize
+                    fontFamily: NodoSystem.fontJetBrainsMono.name
                     itemText: systemMessages.messages[NodoMessages.Message.IPAddress]
                     valueText: ""
                     textFlag: Qt.ImhDigitsOnly
@@ -218,9 +222,11 @@ Item {
                     anchors.top: ethIPAddressField.bottom
                     anchors.left: advancedSettingsRect.left
                     anchors.topMargin: ethernetNetworkScreen.spacing
-                    width: 700//advancedSettingsRect.width
+                    width: labelSize + 450//advancedSettingsRect.width
                     height: networkDelegateItemHeight
                     itemSize: labelSize
+                    valueFontSize: NodoSystem.monospaceInfoFontSize
+                    fontFamily: NodoSystem.fontJetBrainsMono.name
                     itemText: systemMessages.messages[NodoMessages.Message.SubnetMask]
                     valueText: ""
                     textFlag: Qt.ImhDigitsOnly
@@ -235,9 +241,11 @@ Item {
                     anchors.top: ethSubnetMaskField.bottom
                     anchors.left: advancedSettingsRect.left
                     anchors.topMargin: ethernetNetworkScreen.spacing
-                    width: 700//advancedSettingsRect.width
+                    width: labelSize + 450//advancedSettingsRect.width
                     height: networkDelegateItemHeight
                     itemSize: labelSize
+                    valueFontSize: NodoSystem.monospaceInfoFontSize
+                    fontFamily: NodoSystem.fontJetBrainsMono.name
                     itemText: systemMessages.messages[NodoMessages.Message.Router]
                     valueText: ""
                     textFlag: Qt.ImhDigitsOnly
@@ -252,9 +260,11 @@ Item {
                     anchors.top: ethRouterField.bottom
                     anchors.left: advancedSettingsRect.left
                     anchors.topMargin: ethernetNetworkScreen.spacing
-                    width: 700//advancedSettingsRect.width
+                    width: labelSize + 450//advancedSettingsRect.width
                     height: networkDelegateItemHeight
                     itemSize: labelSize
+                    valueFontSize: NodoSystem.monospaceInfoFontSize
+                    fontFamily: NodoSystem.fontJetBrainsMono.name
                     itemText: systemMessages.messages[NodoMessages.Message.DNS]
                     valueText: ""
                     textFlag: Qt.ImhDigitsOnly

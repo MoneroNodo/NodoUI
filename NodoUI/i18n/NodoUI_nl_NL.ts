@@ -455,7 +455,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
         <source>MoneroPay</source>
-        <translation>MoneroPay</translation>
+        <translation>MONEROPAY</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
@@ -1948,7 +1948,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="153"/>
         <source>MONEROPAY</source>
-        <translation>MoneroPay</translation>
+        <translation>MONEROPAY</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="139"/>
@@ -2638,7 +2638,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>
         <source>MoneroPay</source>
-        <translation>MoneroPay</translation>
+        <translation>MONEROPAY</translation>
     </message>
     <message>
         <source>System</source>

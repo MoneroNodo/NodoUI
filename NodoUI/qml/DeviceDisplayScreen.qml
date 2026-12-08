@@ -266,7 +266,7 @@ Item {
             anchors.top: screenSaverStartAfterRect.top
             height: NodoSystem.nodoItemHeight
             width: itemSize + (deviceDisplayNightModeSwitch.width /2)
-            itemSize: labelSize + 10
+            itemSize: labelSize
             itemText: qsTr("Start after")
             textFlag: Qt.ImhDigitsOnly
             validator: IntValidator { bottom: 1; top: 60; }

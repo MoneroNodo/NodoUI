@@ -99,7 +99,7 @@ Item {
         anchors.left: moneroPayReceivePaymentPreviewScreen.left
         anchors.topMargin: NodoSystem.nodoTopMargin
         height: NodoSystem.nodoItemHeight
-        itemSize: 420
+        itemSize: sendPaymentLabel.paintedWidth + 1
         width: 865
         visible: true
         itemText: qsTr("Timestamp")
@@ -112,7 +112,7 @@ Item {
         anchors.left: currenciesRect.left
         anchors.topMargin: NodoSystem.nodoTopMargin
         horizontalAlignment: Text.AlignHCenter
-        width: 420
+        width: sendPaymentLabel.paintedWidth + 1
         text: qsTr("AWAITING PAYMENT")
         height: NodoSystem.nodoItemHeight
         font.pixelSize: NodoSystem.buttonTextFontSize
@@ -126,7 +126,7 @@ Item {
         anchors.leftMargin: 25
         text: qsTr("NEW PAYMENT")
         height: NodoSystem.nodoItemHeight
-        width: 420
+        width: newPaymentButton.paintedWidth
         font.pixelSize: NodoSystem.buttonTextFontSize
         isActive: true
         onClicked: {
@@ -165,7 +165,7 @@ Item {
         anchors.topMargin: NodoSystem.nodoTopMargin
         anchors.left: moneroPayReceivePaymentPreviewScreen.left
         width: parent.width - NodoSystem.subMenuLeftMargin
-        itemSize: labelSize - 60
+        itemSize: 210
         itemText: qsTr("Address")
         height: NodoSystem.nodoItemHeight
         valueFontSize: NodoSystem.monospaceAddressFontSize

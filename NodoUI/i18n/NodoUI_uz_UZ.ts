@@ -395,7 +395,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
         <source>MoneroPay</source>
-        <translation>MoneroPay</translation>
+        <translation>MONEROPAY</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
@@ -2114,7 +2114,7 @@ Uni keyinchalik DEVICE &gt; SYSTEM &gt; PIN SETTINGS bo'limida o'zgartirishingiz
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>
         <source>MoneroPay</source>
-        <translation>MoneroPay</translation>
+        <translation>MONEROPAY</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="102"/>

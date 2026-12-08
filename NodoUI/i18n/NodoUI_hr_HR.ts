@@ -395,7 +395,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
         <source>MoneroPay</source>
-        <translation>MoneroPay</translation>
+        <translation>MONEROPAY</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
@@ -2114,7 +2114,7 @@ Može se promijeniti kasnije na UREĐAJ &gt; SISTEM &gt; POSTAVKE PIN-a.</transl
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>
         <source>MoneroPay</source>
-        <translation>MoneroPay</translation>
+        <translation>MONEROPAY</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="102"/>

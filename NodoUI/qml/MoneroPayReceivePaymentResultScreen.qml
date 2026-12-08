@@ -96,7 +96,7 @@ Item {
         anchors.left: moneroPayReceivePaymentResultScreen.left
         anchors.topMargin: NodoSystem.nodoTopMargin
         height: NodoSystem.nodoItemHeight
-        itemSize: 420
+        itemSize: paymentSuccessLabel.paintedWidth + 1
         width: 865
         visible: true
         itemText: qsTr("Timestamp")
@@ -118,7 +118,7 @@ Item {
             anchors.top: tmpRect.top
             anchors.left: tmpRect.left
             horizontalAlignment: Text.AlignHCenter
-            width: 420
+            width: paymentSuccessLabel.paintedWidth + 1
             text: qsTr("PAYMENT RECEIVED")
             height: NodoSystem.nodoItemHeight
             font.pixelSize: NodoSystem.buttonTextFontSize
@@ -130,7 +130,7 @@ Item {
             anchors.left: paymentSuccessLabel.right
             anchors.leftMargin: 25
             height: NodoSystem.nodoItemHeight
-            width: 420
+            width: gotoNewPaymentButton.paintedWidth
             text: qsTr("NEW PAYMENT")
             font.pixelSize: NodoSystem.buttonTextFontSize
             isActive: true
@@ -147,7 +147,7 @@ Item {
             anchors.left: gotoNewPaymentButton.right
             anchors.leftMargin: 25
             height: NodoSystem.nodoItemHeight
-            width: 380
+            width: gotoViewPaymentsButton.paintedWidth
             text: qsTr("VIEW PAYMENTS")
             font.pixelSize: NodoSystem.buttonTextFontSize
             isActive: true
@@ -182,7 +182,7 @@ Item {
         anchors.left: moneroPayReceivePaymentResultScreen.left
         anchors.topMargin: NodoSystem.nodoTopMargin
         height: NodoSystem.nodoItemHeight
-        itemSize: labelSize - 60
+        itemSize: 210
         width: parent.width - NodoSystem.subMenuLeftMargin
         itemText: qsTr("Address")
         valueText: ""

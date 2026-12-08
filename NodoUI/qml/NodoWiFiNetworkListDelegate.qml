@@ -83,7 +83,6 @@ NodoCanvas {
         visible: true
         isActive: true
         fitMinimal: true
-
         onClicked: {
             if(networkManager.isWiFiConnectedBefore(ssidIndex))
             {
@@ -338,9 +337,11 @@ NodoCanvas {
                 anchors.top: advancedSettingsRect.top
                 anchors.left: advancedSettingsRect.left
                 //anchors.topMargin: mainRect.spacing
-                width: 700//advancedSettingsRect.width
+                width: labelSize + 450//advancedSettingsRect.width
                 height: networkDelegateItemHeight
                 itemSize: labelSize
+                valueFontSize: NodoSystem.monospaceInfoFontSize
+                fontFamily: NodoSystem.fontJetBrainsMono.name
                 itemText: systemMessages.messages[NodoMessages.Message.IPAddress]
                 valueText: ""
                 textFlag: Qt.ImhDigitsOnly
@@ -355,9 +356,11 @@ NodoCanvas {
                 anchors.top: wifiIPAddressField.bottom
                 anchors.left: advancedSettingsRect.left
                 anchors.topMargin: mainRect.spacing
-                width: 700//advancedSettingsRect.width
+                width: labelSize + 450//advancedSettingsRect.width
                 height: networkDelegateItemHeight
                 itemSize: labelSize
+                valueFontSize: NodoSystem.monospaceInfoFontSize
+                fontFamily: NodoSystem.fontJetBrainsMono.name
                 itemText: systemMessages.messages[NodoMessages.Message.SubnetMask]
                 valueText: ""
                 textFlag: Qt.ImhDigitsOnly
@@ -372,9 +375,11 @@ NodoCanvas {
                 anchors.top: wifiSubnetMaskField.bottom
                 anchors.left: advancedSettingsRect.left
                 anchors.topMargin: mainRect.spacing
-                width: 700//advancedSettingsRect.width
+                width: labelSize + 450//advancedSettingsRect.width
                 height: networkDelegateItemHeight
                 itemSize: labelSize
+                valueFontSize: NodoSystem.monospaceInfoFontSize
+                fontFamily: NodoSystem.fontJetBrainsMono.name
                 itemText: systemMessages.messages[NodoMessages.Message.Router]
                 valueText: ""
                 textFlag: Qt.ImhDigitsOnly
@@ -389,8 +394,10 @@ NodoCanvas {
                 anchors.top: wifiRouterField.bottom
                 anchors.left: advancedSettingsRect.left
                 anchors.topMargin: mainRect.spacing
-                width: 700//advancedSettingsRect.width
+                width: labelSize + 450//advancedSettingsRect.width
                 height: networkDelegateItemHeight
+                valueFontSize: NodoSystem.monospaceInfoFontSize
+                fontFamily: NodoSystem.fontJetBrainsMono.name
                 itemSize: labelSize
                 itemText: systemMessages.messages[NodoMessages.Message.DNS]
                 valueText: ""

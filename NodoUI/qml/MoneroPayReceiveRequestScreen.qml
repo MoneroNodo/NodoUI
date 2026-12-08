@@ -148,7 +148,7 @@ Item {
         anchors.topMargin: 3*(NodoSystem.nodoTopMargin)
         width: addressFieldWidth
         height: NodoSystem.nodoItemHeight
-        itemSize: 420
+        itemSize: NodoSystem.buttonWidth
         itemText: qsTr("Note (optional)")
         valueText: ""
     }
@@ -167,7 +167,7 @@ Item {
             anchors.left: blockConfirmationsRect.left
             anchors.top: blockConfirmationsRect.top
             height: blockConfirmationsRect.height
-            itemSize: 420
+            itemSize: NodoSystem.buttonWidth
             width: labelSize + 200
             itemText: qsTr("Block Confirmations")
             valueText: "1"
@@ -203,7 +203,7 @@ Item {
                 height: zeroConfirmationSwitchRect.height
                 anchors.left: zeroConfirmationSwitchRect.left
                 anchors.top: zeroConfirmationSwitchRect.top
-                itemSize: 420
+                itemSize: NodoSystem.buttonWidth
                 text: qsTr("0 Confirmations")
             }
 
@@ -226,7 +226,7 @@ Item {
         anchors.topMargin: 2*(NodoSystem.nodoTopMargin)
         text: qsTr("RECEIVE")
         height: NodoSystem.nodoItemHeight
-        width: 420
+        width: NodoSystem.buttonWidth
         font.pixelSize: NodoSystem.buttonTextFontSize
         isActive: xmrAmount === 0 ? false : true
         onClicked: {
