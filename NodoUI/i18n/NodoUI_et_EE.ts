@@ -110,10 +110,6 @@
         <translation>24-TUNNINE AEG</translation>
     </message>
     <message>
-        <source>24h Time</source>
-        <translation type="vanished">24 tundi</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
         <source>Time Zone</source>
         <translation>Ajavöönd</translation>
@@ -239,14 +235,6 @@
 <context>
     <name>DeviceSystemScreen</name>
     <message>
-        <source>Change PIN and toggle device lock using PIN</source>
-        <translation type="vanished">PIN-koodi muutmine ja seadme lukustamise sisselülitamine PIN-koodi abil</translation>
-    </message>
-    <message>
-        <source>Change Admin Password and toggle SSH for remote access</source>
-        <translation type="vanished">Haldaja parooli muutmine ja SSH-ühenduse lubamine kaugjuurdepääsuks</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
         <translation>Turvaline Väljalülitamine</translation>
@@ -275,10 +263,6 @@
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
         <translation>LOGI</translation>
-    </message>
-    <message>
-        <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
-        <translation type="vanished">Vaata Monero daemoni, NodoUI, LWS ja tuuma logifaile</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
@@ -332,26 +316,14 @@
         <translation>Taasta kõik seaded tehase vaikimisi seadetele.</translation>
     </message>
     <message>
-        <source>Attempts to fix filesystem errors without deleting data.</source>
-        <translation type="vanished">Püüab parandada failisüsteemi vigu andmeid kustutamata.</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
         <translation>Kustuta ja sünkroniseeri Plokiahel uuesti</translation>
     </message>
     <message>
-        <source>Also deletes all LWS data.</source>
-        <translation type="vanished">Samuti kustutatakse kõik LWS-andmed.</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
         <source>Factory Reset</source>
         <translation>Tehase Seadete Taastamine</translation>
-    </message>
-    <message>
-        <source>Reset all settings back to Factory defaults.</source>
-        <translation type="vanished">Taasta kõik seaded tehase vaikimisi seadetele.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="353"/>
@@ -761,10 +733,6 @@
         <translation>RESET</translation>
     </message>
     <message>
-        <source>Reset</source>
-        <translation type="vanished">Taasta</translation>
-    </message>
-    <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
         <source>Received transactions will periodically be sent to this address.</source>
         <translation>Saadud tehingud saadetakse perioodiliselt sellele aadressile.</translation>
@@ -784,14 +752,6 @@
         <location filename="../qml/NodeBandwidthScreen.qml" line="19"/>
         <source>kB/s</source>
         <translation>kB/s</translation>
-    </message>
-    <message>
-        <source>Outgoing Peers</source>
-        <translation type="vanished">Lahkuvad liikmed</translation>
-    </message>
-    <message>
-        <source>Incoming Peers</source>
-        <translation type="vanished">Saabuvad võrdväärsed</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
@@ -954,10 +914,6 @@ Lisateavet selle teema kohta ja KKK-d leiate Monero ametlikust repositooriumist:
         <translation>Private Nodo</translation>
     </message>
     <message>
-        <source>Require wallets to enter a username and password to use this node.</source>
-        <translation type="vanished">Nõua, et rahakotid sisestaksid selle sõlme kasutamiseks kasutajanime ja parooli.</translation>
-    </message>
-    <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password.</source>
         <translation>Nõua, et rahakottides sisestataks kasutajanimi ja parool.</translation>
@@ -999,10 +955,6 @@ Lisateavet selle teema kohta ja KKK-d leiate Monero ametlikust repositooriumist:
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
         <source>Route all data including blockchain sync through Tor.</source>
         <translation>Suuna kõik andmed, sealhulgas plokiahela sünkroniseerimine, Tor-võrgu kaudu.</translation>
-    </message>
-    <message>
-        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
-        <translation type="vanished">Blockchaini sünkroniseerimine Tor-võrgu kaudu, sealhulgas uuendused, hinnakursid ja uudised.</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="204"/>
@@ -2091,14 +2043,6 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/NodoStatusScreen.qml" line="517"/>
         <source>eMMC</source>
         <translation>eMMC</translation>
-    </message>
-    <message>
-        <source>Blockchain</source>
-        <translation type="vanished">Plokikahel</translation>
-    </message>
-    <message>
-        <source>Storage</source>
-        <translation type="vanished">Ladustamine</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>

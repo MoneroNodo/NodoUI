@@ -110,10 +110,6 @@
         <translation>24小时制</translation>
     </message>
     <message>
-        <source>24h Time</source>
-        <translation type="vanished">24小时制</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
         <source>Time Zone</source>
         <translation>时区</translation>
@@ -239,14 +235,6 @@
 <context>
     <name>DeviceSystemScreen</name>
     <message>
-        <source>Change PIN and toggle device lock using PIN</source>
-        <translation type="vanished">更改 PIN 码并使用 PIN 码开启或关闭设备锁定</translation>
-    </message>
-    <message>
-        <source>Change Admin Password and toggle SSH for remote access</source>
-        <translation type="vanished">更改管理员密码并启用/禁用 SSH 以实现远程访问</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
         <translation>安全关机</translation>
@@ -275,10 +263,6 @@
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
         <translation>LOGS</translation>
-    </message>
-    <message>
-        <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
-        <translation type="vanished">查看门罗币守护进程、NodoUI、LWS 和内核的日志</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
@@ -332,26 +316,14 @@
         <translation>将所有设置重置为出厂默认值。</translation>
     </message>
     <message>
-        <source>Attempts to fix filesystem errors without deleting data.</source>
-        <translation type="vanished">尝试在不删除数据的情况下修复文件系统错误。</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
         <translation>删除并重新同步区块链</translation>
     </message>
     <message>
-        <source>Also deletes all LWS data.</source>
-        <translation type="vanished">同时还会删除所有 LWS 数据。</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
         <source>Factory Reset</source>
         <translation>恢复出厂设置</translation>
-    </message>
-    <message>
-        <source>Reset all settings back to Factory defaults.</source>
-        <translation type="vanished">将所有设置重置为出厂默认值。</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="353"/>
@@ -761,10 +733,6 @@
         <translation>重置</translation>
     </message>
     <message>
-        <source>Reset</source>
-        <translation type="vanished">重置</translation>
-    </message>
-    <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
         <source>Received transactions will periodically be sent to this address.</source>
         <translation>收到的交易将定期发送到该地址。</translation>
@@ -784,14 +752,6 @@
         <location filename="../qml/NodeBandwidthScreen.qml" line="19"/>
         <source>kB/s</source>
         <translation>KB/s</translation>
-    </message>
-    <message>
-        <source>Outgoing Peers</source>
-        <translation type="vanished">出站对等节点</translation>
-    </message>
-    <message>
-        <source>Incoming Peers</source>
-        <translation type="vanished">即将加入的同侪</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
@@ -954,10 +914,6 @@ https://github.com/monero-project/meta/issues/1124</source>
         <translation>私有Nodo</translation>
     </message>
     <message>
-        <source>Require wallets to enter a username and password to use this node.</source>
-        <translation type="vanished">要求钱包输入用户名和密码才能使用此节点。</translation>
-    </message>
-    <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password.</source>
         <translation>要求钱包输入用户名和密码。</translation>
@@ -999,10 +955,6 @@ https://github.com/monero-project/meta/issues/1124</source>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
         <source>Route all data including blockchain sync through Tor.</source>
         <translation>通过Tor传输所有数据（含区块链同步）。</translation>
-    </message>
-    <message>
-        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
-        <translation type="vanished">通过Tor进行区块链同步，包括更新、行情 ticker 和新闻。</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="204"/>
@@ -2091,14 +2043,6 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/NodoStatusScreen.qml" line="517"/>
         <source>eMMC</source>
         <translation>eMMC</translation>
-    </message>
-    <message>
-        <source>Blockchain</source>
-        <translation type="vanished">区块链</translation>
-    </message>
-    <message>
-        <source>Storage</source>
-        <translation type="vanished">存储</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>

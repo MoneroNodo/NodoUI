@@ -110,10 +110,6 @@
         <translation>24ΩΡΗ ΧΡΟΝΙΚΗ ΚΛΙΜΑΚΑ</translation>
     </message>
     <message>
-        <source>24h Time</source>
-        <translation type="vanished">24 ώρες</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
         <source>Time Zone</source>
         <translation>Ζώνη Ωρας</translation>
@@ -239,14 +235,6 @@
 <context>
     <name>DeviceSystemScreen</name>
     <message>
-        <source>Change PIN and toggle device lock using PIN</source>
-        <translation type="vanished">Αλλαγή κωδικού PIN και ενεργοποίηση/απενεργοποίηση κλειδώματος συσκευής με χρήση του κωδικού PIN</translation>
-    </message>
-    <message>
-        <source>Change Admin Password and toggle SSH for remote access</source>
-        <translation type="vanished">Αλλαγή κωδικού πρόσβασης διαχειριστή και ενεργοποίηση/απενεργοποίηση SSH για απομακρυσμένη πρόσβαση</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
         <translation>Ασφαλής Τερματισμός</translation>
@@ -275,10 +263,6 @@
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
         <translation>ΑΡΧΕΙΑ</translation>
-    </message>
-    <message>
-        <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
-        <translation type="vanished">Προβολή αρχείων καταγραφής για το Monero Daemon, το NodoUI, το LWS και τον πυρήνα</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
@@ -332,26 +316,14 @@
         <translation>Επαναφορά όλων των ρυθμίσεων στις εργοστασιακές προεπιλογές.</translation>
     </message>
     <message>
-        <source>Attempts to fix filesystem errors without deleting data.</source>
-        <translation type="vanished">Προσπάθειες διόρθωσης σφαλμάτων του συστήματος αρχείων χωρίς διαγραφή δεδομένων.</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
         <translation>Διαγραφή και εκ νέου συγχρονισμός της αλυσίδας μπλοκ</translation>
     </message>
     <message>
-        <source>Also deletes all LWS data.</source>
-        <translation type="vanished">Διαγράφει επίσης όλα τα δεδομένα LWS.</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
         <source>Factory Reset</source>
         <translation>Επαναφορά Εργοστασιακών Ρυθμίσεων</translation>
-    </message>
-    <message>
-        <source>Reset all settings back to Factory defaults.</source>
-        <translation type="vanished">Επαναφορά όλων των ρυθμίσεων στις εργοστασιακές προεπιλογές.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="353"/>
@@ -761,10 +733,6 @@
         <translation>ΕΠΑΝΑΦΟΡΑ</translation>
     </message>
     <message>
-        <source>Reset</source>
-        <translation type="vanished">Επαναφορά</translation>
-    </message>
-    <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
         <source>Received transactions will periodically be sent to this address.</source>
         <translation>Οι συναλλαγές που θα λαμβάνονται θα αποστέλλονται περιοδικά σε αυτή τη διεύθυνση.</translation>
@@ -784,14 +752,6 @@
         <location filename="../qml/NodeBandwidthScreen.qml" line="19"/>
         <source>kB/s</source>
         <translation>kB/s</translation>
-    </message>
-    <message>
-        <source>Outgoing Peers</source>
-        <translation type="vanished">Αποχωρούντες ομότιμοι</translation>
-    </message>
-    <message>
-        <source>Incoming Peers</source>
-        <translation type="vanished">Νέοι ομότιμοι</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
@@ -954,10 +914,6 @@ https://github.com/monero-project/meta/issues/1124</source>
         <translation>Ιδιωτικός Nodo</translation>
     </message>
     <message>
-        <source>Require wallets to enter a username and password to use this node.</source>
-        <translation type="vanished">Απαιτείται η εισαγωγή ονόματος χρήστη και κωδικού πρόσβασης από τα πορτοφόλια για τη χρήση αυτού του κόμβου.</translation>
-    </message>
-    <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password.</source>
         <translation>Απαιτήστε από τα πορτοφόλια να εισάγουν όνομα χρήστη και κωδικό πρόσβασης.</translation>
@@ -999,10 +955,6 @@ https://github.com/monero-project/meta/issues/1124</source>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
         <source>Route all data including blockchain sync through Tor.</source>
         <translation>Να δρομολογούνται όλα τα δεδομένα, συμπεριλαμβανομένου του συγχρονισμού της αλυσίδας μπλοκ, μέσω του Tor.</translation>
-    </message>
-    <message>
-        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
-        <translation type="vanished">Συγχρονισμός blockchain μέσω Tor, που περιλαμβάνει ενημερώσεις, πίνακα τιμών και ειδήσεις.</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="204"/>
@@ -2091,14 +2043,6 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/NodoStatusScreen.qml" line="517"/>
         <source>eMMC</source>
         <translation>eMMC</translation>
-    </message>
-    <message>
-        <source>Blockchain</source>
-        <translation type="vanished">Blockchain</translation>
-    </message>
-    <message>
-        <source>Storage</source>
-        <translation type="vanished">Αποθήκευση</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>

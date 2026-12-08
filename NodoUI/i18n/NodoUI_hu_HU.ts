@@ -110,10 +110,6 @@
         <translation>24 ÓRÁS IDŐSZÁMÍTÁS</translation>
     </message>
     <message>
-        <source>24h Time</source>
-        <translation type="vanished">24 órás idő</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
         <source>Time Zone</source>
         <translation>Időzóna</translation>
@@ -239,14 +235,6 @@
 <context>
     <name>DeviceSystemScreen</name>
     <message>
-        <source>Change PIN and toggle device lock using PIN</source>
-        <translation type="vanished">A PIN-kód módosítása és az eszközzár PIN-kóddal történő be- és kikapcsolása</translation>
-    </message>
-    <message>
-        <source>Change Admin Password and toggle SSH for remote access</source>
-        <translation type="vanished">Az adminisztrátori jelszó módosítása és az SSH engedélyezése a távoli hozzáféréshez</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
         <translation>Biztonságos Leállítás</translation>
@@ -275,10 +263,6 @@
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
         <translation>NAPLÓK</translation>
-    </message>
-    <message>
-        <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
-        <translation type="vanished">A Monero Daemon, a NodoUI, az LWS és a Kernel naplófájljainak megtekintése</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
@@ -332,26 +316,14 @@
         <translation>Az összes beállítást állítsa vissza a gyári alapértékekre.</translation>
     </message>
     <message>
-        <source>Attempts to fix filesystem errors without deleting data.</source>
-        <translation type="vanished">Megpróbálja kijavítani a fájlrendszer hibáit az adatok törlése nélkül.</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
         <translation>Blokklánc Törlése és Újraszinkronizálása</translation>
     </message>
     <message>
-        <source>Also deletes all LWS data.</source>
-        <translation type="vanished">Ezenkívül az összes LWS-adatot is törli.</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
         <source>Factory Reset</source>
         <translation>Gyári Beállítások Visszaállítása</translation>
-    </message>
-    <message>
-        <source>Reset all settings back to Factory defaults.</source>
-        <translation type="vanished">Az összes beállítást állítsa vissza a gyári alapértékekre.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="353"/>
@@ -761,10 +733,6 @@
         <translation>RESET</translation>
     </message>
     <message>
-        <source>Reset</source>
-        <translation type="vanished">Visszaállítás</translation>
-    </message>
-    <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
         <source>Received transactions will periodically be sent to this address.</source>
         <translation>A beérkező tranzakciókat rendszeresen erre a címre továbbítjuk.</translation>
@@ -784,14 +752,6 @@
         <location filename="../qml/NodeBandwidthScreen.qml" line="19"/>
         <source>kB/s</source>
         <translation>kB/s</translation>
-    </message>
-    <message>
-        <source>Outgoing Peers</source>
-        <translation type="vanished">Kilépő társak</translation>
-    </message>
-    <message>
-        <source>Incoming Peers</source>
-        <translation type="vanished">Új tagok</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
@@ -954,10 +914,6 @@ További információk erről a kérdésről és a gyakran feltett kérdések a 
         <translation>Magán Nodo</translation>
     </message>
     <message>
-        <source>Require wallets to enter a username and password to use this node.</source>
-        <translation type="vanished">A csomagok számára kötelezővé kell tenni a felhasználónév és a jelszó megadását a csomópont használatához.</translation>
-    </message>
-    <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password.</source>
         <translation>A pénztárcák használatához felhasználónév és jelszó megadását kell előírni.</translation>
@@ -999,10 +955,6 @@ További információk erről a kérdésről és a gyakran feltett kérdések a 
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
         <source>Route all data including blockchain sync through Tor.</source>
         <translation>Az összes adatot – beleértve a blokklánc-szinkronizálást is – a Tor-on keresztül irányítsa.</translation>
-    </message>
-    <message>
-        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
-        <translation type="vanished">Blockchain-szinkronizálás a Tor hálózaton keresztül, frissítésekkel, árfolyam-kijelzővel és hírekkel.</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="204"/>
@@ -2091,14 +2043,6 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/NodoStatusScreen.qml" line="517"/>
         <source>eMMC</source>
         <translation>eMMC</translation>
-    </message>
-    <message>
-        <source>Blockchain</source>
-        <translation type="vanished">Blockchain</translation>
-    </message>
-    <message>
-        <source>Storage</source>
-        <translation type="vanished">Tárolás</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>

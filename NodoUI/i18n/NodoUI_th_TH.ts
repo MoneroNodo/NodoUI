@@ -110,10 +110,6 @@
         <translation>ระบบเวลา 24 ชั่วโมง</translation>
     </message>
     <message>
-        <source>24h Time</source>
-        <translation type="vanished">เวลา 24 ชั่วโมง</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
         <source>Time Zone</source>
         <translation>เขตเวลา</translation>
@@ -239,14 +235,6 @@
 <context>
     <name>DeviceSystemScreen</name>
     <message>
-        <source>Change PIN and toggle device lock using PIN</source>
-        <translation type="vanished">เปลี่ยนรหัส PIN และเปิด/ปิดการล็อกอุปกรณ์ด้วยรหัส PIN</translation>
-    </message>
-    <message>
-        <source>Change Admin Password and toggle SSH for remote access</source>
-        <translation type="vanished">เปลี่ยนรหัสผ่านผู้ดูแลระบบ และเปิด/ปิด SSH เพื่อเข้าถึงจากระยะไกล</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
         <translation>ปิดระบบอย่างปลอดภัย</translation>
@@ -275,10 +263,6 @@
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
         <translation>บันทึก</translation>
-    </message>
-    <message>
-        <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
-        <translation type="vanished">ดูบันทึกของ Monero Daemon, NodoUI, LWS และ Kernel</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
@@ -332,26 +316,14 @@
         <translation>ตั้งค่าระบบกลับสู่ค่าเริ่มต้นจากโรงงาน</translation>
     </message>
     <message>
-        <source>Attempts to fix filesystem errors without deleting data.</source>
-        <translation type="vanished">พยายามแก้ไขข้อผิดพลาดของระบบไฟล์โดยไม่ลบข้อมูล</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
         <translation>ลบและซิงค์ใหม่บล็อกเชน</translation>
     </message>
     <message>
-        <source>Also deletes all LWS data.</source>
-        <translation type="vanished">นอกจากนี้ยังลบข้อมูล LWS ทั้งหมดด้วย</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
         <source>Factory Reset</source>
         <translation>ตั้งค่ากลับสู่ค่าเริ่มต้นจากโรงงาน</translation>
-    </message>
-    <message>
-        <source>Reset all settings back to Factory defaults.</source>
-        <translation type="vanished">ตั้งค่าทั้งหมดกลับเป็นค่าเริ่มต้นจากโรงงาน</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="353"/>
@@ -761,10 +733,6 @@
         <translation>รีเซ็ต</translation>
     </message>
     <message>
-        <source>Reset</source>
-        <translation type="vanished">ตั้งใหม่</translation>
-    </message>
-    <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
         <source>Received transactions will periodically be sent to this address.</source>
         <translation>ธุรกรรมที่รับมาจะถูกส่งไปยังที่อยู่นี้เป็นระยะๆ</translation>
@@ -784,14 +752,6 @@
         <location filename="../qml/NodeBandwidthScreen.qml" line="19"/>
         <source>kB/s</source>
         <translation>kB/s</translation>
-    </message>
-    <message>
-        <source>Outgoing Peers</source>
-        <translation type="vanished">เพื่อนที่กำลังจะจากไป</translation>
-    </message>
-    <message>
-        <source>Incoming Peers</source>
-        <translation type="vanished">เพื่อนร่วมชั้นใหม่</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
@@ -955,10 +915,6 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <translation>โหนดส่วนตัว</translation>
     </message>
     <message>
-        <source>Require wallets to enter a username and password to use this node.</source>
-        <translation type="vanished">กำหนดให้ผู้ใช้ต้องป้อนชื่อผู้ใช้และรหัสผ่านเพื่อใช้โหนดนี้</translation>
-    </message>
-    <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password.</source>
         <translation>กำหนดให้ผู้ใช้ต้องใส่ชื่อผู้ใช้และรหัสผ่านเมื่อเข้าสู่ระบบ</translation>
@@ -1000,10 +956,6 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
         <source>Route all data including blockchain sync through Tor.</source>
         <translation>ส่งข้อมูลทั้งหมด รวมถึงการซิงค์บล็อกเชน ผ่าน Tor</translation>
-    </message>
-    <message>
-        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
-        <translation type="vanished">การซิงค์ข้อมูลบล็อกเชนผ่าน Tor ซึ่งรวมถึงการอัปเดต ราคาแบบเรียลไทม์ และข่าวสาร</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="204"/>
@@ -2097,14 +2049,6 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/NodoStatusScreen.qml" line="517"/>
         <source>eMMC</source>
         <translation>eMMC</translation>
-    </message>
-    <message>
-        <source>Blockchain</source>
-        <translation type="vanished">บล็อกเชน</translation>
-    </message>
-    <message>
-        <source>Storage</source>
-        <translation type="vanished">พื้นที่จัดเก็บ</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>

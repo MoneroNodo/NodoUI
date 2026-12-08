@@ -110,10 +110,6 @@
         <translation>Czas 24-godzinny</translation>
     </message>
     <message>
-        <source>24h Time</source>
-        <translation type="vanished">Czas 24-godzinny</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
         <source>Time Zone</source>
         <translation>Strefa Czasowa</translation>
@@ -239,14 +235,6 @@
 <context>
     <name>DeviceSystemScreen</name>
     <message>
-        <source>Change PIN and toggle device lock using PIN</source>
-        <translation type="vanished">Zmień kod PIN i włącz/wyłącz blokadę urządzenia za pomocą kodu PIN</translation>
-    </message>
-    <message>
-        <source>Change Admin Password and toggle SSH for remote access</source>
-        <translation type="vanished">Zmień hasło administratora i włącz lub wyłącz dostęp zdalny przez SSH</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
         <translation>Bezpieczne Wyłączanie</translation>
@@ -275,10 +263,6 @@
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
         <translation>DZIENNIKI</translation>
-    </message>
-    <message>
-        <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
-        <translation type="vanished">Wyświetl dzienniki dla demona Monero, NodoUI, LWS i jądra</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
@@ -332,26 +316,14 @@
         <translation>Przywróć WSZYSTKIE ustawienia do wartości domyślnych z fabryki.</translation>
     </message>
     <message>
-        <source>Attempts to fix filesystem errors without deleting data.</source>
-        <translation type="vanished">Próby naprawy błędów systemu plików bez usuwania danych.</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
         <translation>Usuń i zsynchronizuj ponownie łańcuch bloków</translation>
     </message>
     <message>
-        <source>Also deletes all LWS data.</source>
-        <translation type="vanished">Ponadto usuwa wszystkie dane LWS.</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
         <source>Factory Reset</source>
         <translation>Przywrócenie Ustawień Fabrycznych</translation>
-    </message>
-    <message>
-        <source>Reset all settings back to Factory defaults.</source>
-        <translation type="vanished">Przywróć wszystkie ustawienia do wartości domyślnych z fabryki.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="353"/>
@@ -761,10 +733,6 @@
         <translation>RESET</translation>
     </message>
     <message>
-        <source>Reset</source>
-        <translation type="vanished">Resetuj</translation>
-    </message>
-    <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
         <source>Received transactions will periodically be sent to this address.</source>
         <translation>Otrzymane transakcje będą okresowo wysyłane na ten adres.</translation>
@@ -784,14 +752,6 @@
         <location filename="../qml/NodeBandwidthScreen.qml" line="19"/>
         <source>kB/s</source>
         <translation>kB/s</translation>
-    </message>
-    <message>
-        <source>Outgoing Peers</source>
-        <translation type="vanished">Wychodzący węzły równorzędne</translation>
-    </message>
-    <message>
-        <source>Incoming Peers</source>
-        <translation type="vanished">Nowi członkowie</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
@@ -954,10 +914,6 @@ Więcej informacji na ten temat oraz odpowiedzi na najczęściej zadawane pytani
         <translation>Węzeł Prywatny</translation>
     </message>
     <message>
-        <source>Require wallets to enter a username and password to use this node.</source>
-        <translation type="vanished">Wymagaj od portfeli podania nazwy użytkownika i hasła, aby mogły korzystać z tego węzła.</translation>
-    </message>
-    <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password.</source>
         <translation>Wymagaj od użytkowników podania nazwy użytkownika i hasła przy logowaniu.</translation>
@@ -999,10 +955,6 @@ Więcej informacji na ten temat oraz odpowiedzi na najczęściej zadawane pytani
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
         <source>Route all data including blockchain sync through Tor.</source>
         <translation>Przekieruj WSZYSTKIE dane, w tym synchronizację łańcucha bloków, przez sieć Tor.</translation>
-    </message>
-    <message>
-        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
-        <translation type="vanished">Synchronizacja łańcucha bloków przez sieć Tor, obejmująca aktualizacje, notowania cenowe i wiadomości.</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="204"/>
@@ -2091,14 +2043,6 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/NodoStatusScreen.qml" line="517"/>
         <source>eMMC</source>
         <translation>eMMC</translation>
-    </message>
-    <message>
-        <source>Blockchain</source>
-        <translation type="vanished">Blockchain</translation>
-    </message>
-    <message>
-        <source>Storage</source>
-        <translation type="vanished">Przechowywanie</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>

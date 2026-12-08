@@ -110,10 +110,6 @@
         <translation>24-гадзінны час</translation>
     </message>
     <message>
-        <source>24h Time</source>
-        <translation type="vanished">24 гадзіны</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
         <source>Time Zone</source>
         <translation>Часны пояс</translation>
@@ -239,14 +235,6 @@
 <context>
     <name>DeviceSystemScreen</name>
     <message>
-        <source>Change PIN and toggle device lock using PIN</source>
-        <translation type="vanished">Змяніць PIN-код і ўключыць/выключыць блакіроўку прылады з дапамогай PIN-кода</translation>
-    </message>
-    <message>
-        <source>Change Admin Password and toggle SSH for remote access</source>
-        <translation type="vanished">Змяніць адміністратарскі пароль і ўключыць SSH для аддаленага доступу</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
         <translation>Бяспечнае выключэнне</translation>
@@ -275,10 +263,6 @@
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
         <translation>ДЗЕННІКІ</translation>
-    </message>
-    <message>
-        <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
-        <translation type="vanished">Прагледзець логі для Monero Daemon, NodoUI, LWS і ядра</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
@@ -332,26 +316,14 @@
         <translation>Скінуць усе налады да завадскіх.</translation>
     </message>
     <message>
-        <source>Attempts to fix filesystem errors without deleting data.</source>
-        <translation type="vanished">Спробы выправіць памылкі файлавай сістэмы без выдалення даных.</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
         <translation>Выдаліць і сінхранізаваць блокчэйн нанова</translation>
     </message>
     <message>
-        <source>Also deletes all LWS data.</source>
-        <translation type="vanished">Таксама выдаляе ўсе даныя LWS.</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
         <source>Factory Reset</source>
         <translation>Аднаўленне да завадскіх налад</translation>
-    </message>
-    <message>
-        <source>Reset all settings back to Factory defaults.</source>
-        <translation type="vanished">Скінуць усе налады да завадскіх.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="353"/>
@@ -761,10 +733,6 @@
         <translation>СКІНУЦЬ</translation>
     </message>
     <message>
-        <source>Reset</source>
-        <translation type="vanished">Скінуць</translation>
-    </message>
-    <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
         <source>Received transactions will periodically be sent to this address.</source>
         <translation>Атрыманыя транзакцыі будуць перыядычна адпраўляцца на гэты адрас.</translation>
@@ -784,14 +752,6 @@
         <location filename="../qml/NodeBandwidthScreen.qml" line="19"/>
         <source>kB/s</source>
         <translation>кБ/с</translation>
-    </message>
-    <message>
-        <source>Outgoing Peers</source>
-        <translation type="vanished">Выходзячыя п'еры</translation>
-    </message>
-    <message>
-        <source>Incoming Peers</source>
-        <translation type="vanished">Наступныя пэры</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
@@ -955,10 +915,6 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <translation>Прыватны вузел</translation>
     </message>
     <message>
-        <source>Require wallets to enter a username and password to use this node.</source>
-        <translation type="vanished">Патрабаваць ад кашалькоў уводзіць імя карыстальніка і пароль для выкарыстання гэтага вузла.</translation>
-    </message>
-    <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password.</source>
         <translation>Патрабуйце ад кашалькоў уводзіць імя карыстальніка і пароль.</translation>
@@ -1000,10 +956,6 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
         <source>Route all data including blockchain sync through Tor.</source>
         <translation>Накіроўвайце ўсе даныя, уключаючы сінхранізацыю блокчэйна, праз Tor.</translation>
-    </message>
-    <message>
-        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
-        <translation type="vanished">Сінхранізацыя блокчэйна праз Tor, уключае абнаўленні, цэнавы тэхер і навіны.</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="204"/>
@@ -2097,14 +2049,6 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/NodoStatusScreen.qml" line="517"/>
         <source>eMMC</source>
         <translation>eMMC</translation>
-    </message>
-    <message>
-        <source>Blockchain</source>
-        <translation type="vanished">Блокчэйн</translation>
-    </message>
-    <message>
-        <source>Storage</source>
-        <translation type="vanished">Сховішча</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>

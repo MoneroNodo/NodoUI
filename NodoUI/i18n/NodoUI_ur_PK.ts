@@ -110,10 +110,6 @@
         <translation>24 گھنٹے کا وقت</translation>
     </message>
     <message>
-        <source>24h Time</source>
-        <translation type="vanished">24 گھنٹے کا وقت</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
         <source>Time Zone</source>
         <translation>وقت کا زون</translation>
@@ -239,14 +235,6 @@
 <context>
     <name>DeviceSystemScreen</name>
     <message>
-        <source>Change PIN and toggle device lock using PIN</source>
-        <translation type="vanished">پن تبدیل کریں اور پن استعمال کرکے ڈیوائس لاک آن/آف کریں۔</translation>
-    </message>
-    <message>
-        <source>Change Admin Password and toggle SSH for remote access</source>
-        <translation type="vanished">ایڈمن پاس ورڈ تبدیل کریں اور ریموٹ رسائی کے لیے SSH کو آن/آف کریں۔</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
         <translation>محفوظ بندش</translation>
@@ -275,10 +263,6 @@
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
         <translation>لاگز</translation>
-    </message>
-    <message>
-        <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
-        <translation type="vanished">مونرو ڈیمون، NodoUI، LWS اور کرنل کے لاگز دیکھیں</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
@@ -332,26 +316,14 @@
         <translation>تمام ترتیبات کو فیکٹری ڈیفالٹس پر ری سیٹ کریں۔</translation>
     </message>
     <message>
-        <source>Attempts to fix filesystem errors without deleting data.</source>
-        <translation type="vanished">ڈیٹا کو حذف کیے بغیر فائل سسٹم کی غلطیوں کو ٹھیک کرنے کی کوششیں۔</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
         <translation>بلاک چین کو حذف کریں اور دوبارہ ہم آہنگ کریں۔</translation>
     </message>
     <message>
-        <source>Also deletes all LWS data.</source>
-        <translation type="vanished">تمام LWS ڈیٹا بھی حذف کر دیتا ہے۔</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
         <source>Factory Reset</source>
         <translation>فیکٹری ری سیٹ</translation>
-    </message>
-    <message>
-        <source>Reset all settings back to Factory defaults.</source>
-        <translation type="vanished">تمام ترتیبات کو دوبارہ فیکٹری ڈیفالٹس پر ری سیٹ کریں۔</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="353"/>
@@ -761,10 +733,6 @@
         <translation>ری سیٹ</translation>
     </message>
     <message>
-        <source>Reset</source>
-        <translation type="vanished">ری سیٹ</translation>
-    </message>
-    <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
         <source>Received transactions will periodically be sent to this address.</source>
         <translation>موصول شدہ لین دین وقتاً فوقتاً اس پتے پر بھیجے جائیں گے۔</translation>
@@ -784,14 +752,6 @@
         <location filename="../qml/NodeBandwidthScreen.qml" line="19"/>
         <source>kB/s</source>
         <translation>کیلو بائٹس فی سیکنڈ</translation>
-    </message>
-    <message>
-        <source>Outgoing Peers</source>
-        <translation type="vanished">منتقل ہونے والے اراکین</translation>
-    </message>
-    <message>
-        <source>Incoming Peers</source>
-        <translation type="vanished">داخل ہونے والے اراکینِ ایوان</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
@@ -955,10 +915,6 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <translation>نجی نوڈ</translation>
     </message>
     <message>
-        <source>Require wallets to enter a username and password to use this node.</source>
-        <translation type="vanished">اس نوڈ کو استعمال کرنے کے لیے والیٹس سے صارف نام اور پاس ورڈ درج کرنا ضروری ہے۔</translation>
-    </message>
-    <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password.</source>
         <translation>والٹس سے صارف نام اور پاس ورڈ درج کرنے کا تقاضا کریں۔</translation>
@@ -1000,10 +956,6 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
         <source>Route all data including blockchain sync through Tor.</source>
         <translation>تمام ڈیٹا بشمول بلاک چین سنک کو ٹور کے ذریعے بھیجیں۔</translation>
-    </message>
-    <message>
-        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
-        <translation type="vanished">ٹور کے ذریعے بلاک چین ہم آہنگی، جس میں اپ ڈیٹس، پرائس ٹکر اور خبریں شامل ہیں۔</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="204"/>
@@ -2097,14 +2049,6 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/NodoStatusScreen.qml" line="517"/>
         <source>eMMC</source>
         <translation>ای ایم ایم سی</translation>
-    </message>
-    <message>
-        <source>Blockchain</source>
-        <translation type="vanished">بلاک چین</translation>
-    </message>
-    <message>
-        <source>Storage</source>
-        <translation type="vanished">ذخیرہ</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>

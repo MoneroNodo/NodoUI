@@ -110,10 +110,6 @@
         <translation>Thời gian 24 giờ</translation>
     </message>
     <message>
-        <source>24h Time</source>
-        <translation type="vanished">Thời gian 24 giờ</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
         <source>Time Zone</source>
         <translation>Múi Giờ</translation>
@@ -239,14 +235,6 @@
 <context>
     <name>DeviceSystemScreen</name>
     <message>
-        <source>Change PIN and toggle device lock using PIN</source>
-        <translation type="vanished">Thay đổi mã PIN và bật/tắt tính năng khóa thiết bị bằng mã PIN</translation>
-    </message>
-    <message>
-        <source>Change Admin Password and toggle SSH for remote access</source>
-        <translation type="vanished">Thay đổi mật khẩu quản trị viên và bật/tắt SSH để truy cập từ xa</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
         <translation>Tắt Máy An Toàn</translation>
@@ -275,10 +263,6 @@
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
         <translation>NHẬT KÝ</translation>
-    </message>
-    <message>
-        <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
-        <translation type="vanished">Xem nhật ký của Monero Daemon, NodoUI, LWS và Kernel</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
@@ -332,26 +316,14 @@
         <translation>Đặt lại tất cả cài đặt về mặc định ban đầu.</translation>
     </message>
     <message>
-        <source>Attempts to fix filesystem errors without deleting data.</source>
-        <translation type="vanished">Các nỗ lực khắc phục lỗi hệ thống tệp mà không xóa dữ liệu.</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
         <translation>XÓA VÀ ĐỒNG BỘ LẠI BLOCKCHAIN</translation>
     </message>
     <message>
-        <source>Also deletes all LWS data.</source>
-        <translation type="vanished">Ngoài ra, thao tác này còn xóa toàn bộ dữ liệu LWS.</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
         <source>Factory Reset</source>
         <translation>KHÔI PHỤC CÀI ĐẶT GỐC</translation>
-    </message>
-    <message>
-        <source>Reset all settings back to Factory defaults.</source>
-        <translation type="vanished">Đặt lại tất cả các cài đặt về mặc định ban đầu.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="353"/>
@@ -761,10 +733,6 @@
         <translation>ĐẶT LẠI</translation>
     </message>
     <message>
-        <source>Reset</source>
-        <translation type="vanished">Đặt lại</translation>
-    </message>
-    <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
         <source>Received transactions will periodically be sent to this address.</source>
         <translation>Các giao dịch đã nhận sẽ được gửi định kỳ đến địa chỉ này.</translation>
@@ -784,14 +752,6 @@
         <location filename="../qml/NodeBandwidthScreen.qml" line="19"/>
         <source>kB/s</source>
         <translation>kB/s</translation>
-    </message>
-    <message>
-        <source>Outgoing Peers</source>
-        <translation type="vanished">Các máy chủ ngang hàng đang ngắt kết nối</translation>
-    </message>
-    <message>
-        <source>Incoming Peers</source>
-        <translation type="vanished">Các đối tác mới</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
@@ -954,10 +914,6 @@ Thông tin chi tiết về vấn đề này và các câu hỏi thường gặp 
         <translation>Nút riêng</translation>
     </message>
     <message>
-        <source>Require wallets to enter a username and password to use this node.</source>
-        <translation type="vanished">Yêu cầu ví phải nhập tên người dùng và mật khẩu để sử dụng nút này.</translation>
-    </message>
-    <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password.</source>
         <translation>Yêu cầu ví nhập Tên người dùng và Mật khẩu.</translation>
@@ -999,10 +955,6 @@ Thông tin chi tiết về vấn đề này và các câu hỏi thường gặp 
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
         <source>Route all data including blockchain sync through Tor.</source>
         <translation>Chuyển hướng TOÀN BỘ DỮ LIỆU, bao gồm cả quá trình đồng bộ hóa blockchain, qua Tor.</translation>
-    </message>
-    <message>
-        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
-        <translation type="vanished">Đồng bộ hóa blockchain qua Tor, bao gồm các bản cập nhật, bảng giá và tin tức.</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="204"/>
@@ -2091,14 +2043,6 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/NodoStatusScreen.qml" line="517"/>
         <source>eMMC</source>
         <translation>eMMC</translation>
-    </message>
-    <message>
-        <source>Blockchain</source>
-        <translation type="vanished">Blockchain</translation>
-    </message>
-    <message>
-        <source>Storage</source>
-        <translation type="vanished">Lưu trữ</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>

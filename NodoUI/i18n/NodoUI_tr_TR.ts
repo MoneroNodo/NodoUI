@@ -110,10 +110,6 @@
         <translation>24 Saatlik Zaman</translation>
     </message>
     <message>
-        <source>24h Time</source>
-        <translation type="vanished">24 saatlik süre</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
         <source>Time Zone</source>
         <translation>Saat Dilimi</translation>
@@ -239,14 +235,6 @@
 <context>
     <name>DeviceSystemScreen</name>
     <message>
-        <source>Change PIN and toggle device lock using PIN</source>
-        <translation type="vanished">PIN kodunu değiştirin ve PIN kodunu kullanarak cihaz kilidini etkinleştirin/devre dışı bırakın</translation>
-    </message>
-    <message>
-        <source>Change Admin Password and toggle SSH for remote access</source>
-        <translation type="vanished">Yönetici şifresini değiştirin ve uzaktan erişim için SSH özelliğini etkinleştirin veya devre dışı bırakın</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
         <translation>Güvenli Kapatma</translation>
@@ -275,10 +263,6 @@
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
         <translation>LOGS</translation>
-    </message>
-    <message>
-        <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
-        <translation type="vanished">Monero Daemon, NodoUI, LWS ve Çekirdek Günlüklerini Görüntüle</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
@@ -332,26 +316,14 @@
         <translation>Tüm Ayarları Fabrika Ayarlarına Sıfırlayın.</translation>
     </message>
     <message>
-        <source>Attempts to fix filesystem errors without deleting data.</source>
-        <translation type="vanished">Verileri silmeden dosya sistemi hatalarını düzeltmeye çalışır.</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
         <translation>Blok zincirini sil ve yeniden senkronize et</translation>
     </message>
     <message>
-        <source>Also deletes all LWS data.</source>
-        <translation type="vanished">Ayrıca tüm LWS verilerini de siler.</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
         <source>Factory Reset</source>
         <translation>Fabrika Ayarlarına Sıfırlama</translation>
-    </message>
-    <message>
-        <source>Reset all settings back to Factory defaults.</source>
-        <translation type="vanished">Tüm ayarları fabrika ayarlarına sıfırlayın.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="353"/>
@@ -761,10 +733,6 @@
         <translation>SIFIRLA</translation>
     </message>
     <message>
-        <source>Reset</source>
-        <translation type="vanished">Sıfırla</translation>
-    </message>
-    <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
         <source>Received transactions will periodically be sent to this address.</source>
         <translation>Alınan işlemler düzenli aralıklarla bu adrese gönderilecektir.</translation>
@@ -784,14 +752,6 @@
         <location filename="../qml/NodeBandwidthScreen.qml" line="19"/>
         <source>kB/s</source>
         <translation>kB/s</translation>
-    </message>
-    <message>
-        <source>Outgoing Peers</source>
-        <translation type="vanished">Giden Akranlar</translation>
-    </message>
-    <message>
-        <source>Incoming Peers</source>
-        <translation type="vanished">Gelen Akranlar</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
@@ -954,10 +914,6 @@ Bu konuyla ilgili daha fazla bilgi ve SSS’ler Monero’nun Resmi Deposunda bul
         <translation>Özel Nodo</translation>
     </message>
     <message>
-        <source>Require wallets to enter a username and password to use this node.</source>
-        <translation type="vanished">Bu düğümü kullanmak için cüzdanların bir kullanıcı adı ve şifre girmesini zorunlu kılın.</translation>
-    </message>
-    <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password.</source>
         <translation>Cüzdanların KULLANICI ADI ve ŞİFRE girmesini zorunlu kılın.</translation>
@@ -999,10 +955,6 @@ Bu konuyla ilgili daha fazla bilgi ve SSS’ler Monero’nun Resmi Deposunda bul
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
         <source>Route all data including blockchain sync through Tor.</source>
         <translation>Blockchain senkronizasyonu dahil tüm verileri Tor üzerinden yönlendirin.</translation>
-    </message>
-    <message>
-        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
-        <translation type="vanished">Tor üzerinden blok zinciri senkronizasyonu; güncellemeler, fiyat göstergesi ve haberleri içerir.</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="204"/>
@@ -2091,14 +2043,6 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/NodoStatusScreen.qml" line="517"/>
         <source>eMMC</source>
         <translation>eMMC</translation>
-    </message>
-    <message>
-        <source>Blockchain</source>
-        <translation type="vanished">Blok zinciri</translation>
-    </message>
-    <message>
-        <source>Storage</source>
-        <translation type="vanished">Depolama</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>

@@ -110,10 +110,6 @@
         <translation>24-ժամյա ժամանակ</translation>
     </message>
     <message>
-        <source>24h Time</source>
-        <translation type="vanished">24 ժամ</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
         <source>Time Zone</source>
         <translation>Ժամային գոտի</translation>
@@ -239,14 +235,6 @@
 <context>
     <name>DeviceSystemScreen</name>
     <message>
-        <source>Change PIN and toggle device lock using PIN</source>
-        <translation type="vanished">Փոխեք PIN կոդը և PIN կոդով միացրեք կամ անջատեք սարքի կողպումը։</translation>
-    </message>
-    <message>
-        <source>Change Admin Password and toggle SSH for remote access</source>
-        <translation type="vanished">Փոխեք ադմինիստրատորի գաղտնաբառը և միացրեք SSH հեռահար մուտքի համար</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
         <translation>Անվտանգ անջատում</translation>
@@ -275,10 +263,6 @@
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
         <translation>Ցուցակներ</translation>
-    </message>
-    <message>
-        <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
-        <translation type="vanished">Դիտել Monero Daemon-ի, NodoUI-ի, LWS-ի և Kernel-ի լոգերը</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
@@ -332,26 +316,14 @@
         <translation>Վերականգնել բոլոր կարգավորումները գործարանային նախնական արժեքներին։</translation>
     </message>
     <message>
-        <source>Attempts to fix filesystem errors without deleting data.</source>
-        <translation type="vanished">Ֆայլային համակարգի սխալների շտկման փորձեր՝ առանց տվյալները ջնջելու։</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
         <translation>Ստորև նշված հրամանները կատարեք՝ բլոկչեյնը ջնջելու և կրկին համաժամեցնելու համար։</translation>
     </message>
     <message>
-        <source>Also deletes all LWS data.</source>
-        <translation type="vanished">Նաև ջնջում է բոլոր LWS տվյալները։</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
         <source>Factory Reset</source>
         <translation>Գործարանային վերականգնում</translation>
-    </message>
-    <message>
-        <source>Reset all settings back to Factory defaults.</source>
-        <translation type="vanished">Վերականգնել բոլոր կարգավորումները գործարանային նախնական արժեքներին։</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="353"/>
@@ -761,10 +733,6 @@
         <translation>Վերականգնել</translation>
     </message>
     <message>
-        <source>Reset</source>
-        <translation type="vanished">Վերականգնել</translation>
-    </message>
-    <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
         <source>Received transactions will periodically be sent to this address.</source>
         <translation>Ստացված գործարքները պարբերաբար կուղարկվեն այս հասցեին։</translation>
@@ -784,14 +752,6 @@
         <location filename="../qml/NodeBandwidthScreen.qml" line="19"/>
         <source>kB/s</source>
         <translation>կիլոբիթ/վայրկյան</translation>
-    </message>
-    <message>
-        <source>Outgoing Peers</source>
-        <translation type="vanished">Հեռացող պիրեր</translation>
-    </message>
-    <message>
-        <source>Incoming Peers</source>
-        <translation type="vanished">Ներգնա պիրեր</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
@@ -955,10 +915,6 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <translation>Անհատական հանգույց</translation>
     </message>
     <message>
-        <source>Require wallets to enter a username and password to use this node.</source>
-        <translation type="vanished">Պահանջել դրամապանակներից մուտքային անուն և գաղտնաբառ մուտքագրել այս հանգույցը օգտագործելու համար։</translation>
-    </message>
-    <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password.</source>
         <translation>Պահանջեք դրամապանակներից մուտքային անուն և գաղտնաբառ մուտքագրել։</translation>
@@ -1000,10 +956,6 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
         <source>Route all data including blockchain sync through Tor.</source>
         <translation>Ուղարկեք բոլոր տվյալները, ներառյալ բլոկչեյնի սինխրոնացումը, Tor-ի միջոցով։</translation>
-    </message>
-    <message>
-        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
-        <translation type="vanished">Թորի միջոցով բլոկչեյնի սինխրոնացում, ներառյալ թարմացումները, գների տոմսակն ու նորությունները։</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="204"/>
@@ -2097,14 +2049,6 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/NodoStatusScreen.qml" line="517"/>
         <source>eMMC</source>
         <translation>էՄՄՍի</translation>
-    </message>
-    <message>
-        <source>Blockchain</source>
-        <translation type="vanished">Բլոկչեյն</translation>
-    </message>
-    <message>
-        <source>Storage</source>
-        <translation type="vanished">Պահեստավորում</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>

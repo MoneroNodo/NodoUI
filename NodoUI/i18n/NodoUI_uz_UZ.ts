@@ -110,10 +110,6 @@
         <translation>24 soatlik vaqt</translation>
     </message>
     <message>
-        <source>24h Time</source>
-        <translation type="vanished">24 soat vaqt</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
         <source>Time Zone</source>
         <translation>Vaqt zonas</translation>
@@ -239,14 +235,6 @@
 <context>
     <name>DeviceSystemScreen</name>
     <message>
-        <source>Change PIN and toggle device lock using PIN</source>
-        <translation type="vanished">PINni o'zgartiring va PIN yordamida qurilma qulfini yoqib-o'chirish</translation>
-    </message>
-    <message>
-        <source>Change Admin Password and toggle SSH for remote access</source>
-        <translation type="vanished">Ma'mur parolini o'zgartiring va masofaviy kirish uchun SSH-ni yoqing/o'chirib qo'ying</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
         <translation>Xavfsiz o'chirish</translation>
@@ -275,10 +263,6 @@
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
         <translation>Yozuvlar</translation>
-    </message>
-    <message>
-        <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
-        <translation type="vanished">Monero Daemon, NodoUI, LWS va Kernel uchun loglarni ko'ring</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
@@ -332,26 +316,14 @@
         <translation>Barcha sozlamalarni zavod sozlamalariga qayta tiklang.</translation>
     </message>
     <message>
-        <source>Attempts to fix filesystem errors without deleting data.</source>
-        <translation type="vanished">Ma'lumotlarni o'chirmasdan fayl tizimidagi xatolarni tuzatishga urinishlar.</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
         <translation>Blockchainni o'chirib, qayta sinxronlashtiring</translation>
     </message>
     <message>
-        <source>Also deletes all LWS data.</source>
-        <translation type="vanished">Shuningdek, barcha LWS ma'lumotlarini o'chiradi.</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
         <source>Factory Reset</source>
         <translation>Zavod sozlamalariga qaytarish</translation>
-    </message>
-    <message>
-        <source>Reset all settings back to Factory defaults.</source>
-        <translation type="vanished">Barcha sozlamalarni zavod sozlamalariga qayta tiklang.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="353"/>
@@ -761,10 +733,6 @@
         <translation>Qayta tiklash</translation>
     </message>
     <message>
-        <source>Reset</source>
-        <translation type="vanished">Qayta tiklash</translation>
-    </message>
-    <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
         <source>Received transactions will periodically be sent to this address.</source>
         <translation>Qabul qilingan tranzaksiyalar muntazam ravishda ushbu manzilga yuboriladi.</translation>
@@ -784,14 +752,6 @@
         <location filename="../qml/NodeBandwidthScreen.qml" line="19"/>
         <source>kB/s</source>
         <translation>kilobit/soniya</translation>
-    </message>
-    <message>
-        <source>Outgoing Peers</source>
-        <translation type="vanished">Lavozimdan ketayotgan lordlar</translation>
-    </message>
-    <message>
-        <source>Incoming Peers</source>
-        <translation type="vanished">Kiruvchi tengdoshlar</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
@@ -955,10 +915,6 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <translation>Xususiy tugun</translation>
     </message>
     <message>
-        <source>Require wallets to enter a username and password to use this node.</source>
-        <translation type="vanished">Ushbu tugunni ishlatish uchun hamyonlardan foydalanuvchi nomini va parolini kiritishni talab qiling.</translation>
-    </message>
-    <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password.</source>
         <translation>Walletlardan foydalanuvchi nomi va parolni kiritishni talab qiling.</translation>
@@ -1000,10 +956,6 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
         <source>Route all data including blockchain sync through Tor.</source>
         <translation>Barcha ma'lumotlarni, jumladan blokcheyn sinxronizatsiyasini Tor orqali yo'naltiring.</translation>
-    </message>
-    <message>
-        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
-        <translation type="vanished">Tor orqali blokcheyn sinxronizatsiyasi, yangilanishlar, narx indeksi va yangiliklarni o'z ichiga oladi.</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="204"/>
@@ -2097,14 +2049,6 @@ Uni keyinchalik DEVICE &gt; SYSTEM &gt; PIN SETTINGS bo'limida o'zgartirishingiz
         <location filename="../qml/NodoStatusScreen.qml" line="517"/>
         <source>eMMC</source>
         <translation>eMMC</translation>
-    </message>
-    <message>
-        <source>Blockchain</source>
-        <translation type="vanished">Blokcheyn</translation>
-    </message>
-    <message>
-        <source>Storage</source>
-        <translation type="vanished">Saqlash</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>

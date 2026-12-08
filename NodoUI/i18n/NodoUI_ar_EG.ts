@@ -110,10 +110,6 @@
         <translation>التوقيت 24 ساعة</translation>
     </message>
     <message>
-        <source>24h Time</source>
-        <translation type="vanished">24 ساعة</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
         <source>Time Zone</source>
         <translation>المنطقة الزمنية</translation>
@@ -239,14 +235,6 @@
 <context>
     <name>DeviceSystemScreen</name>
     <message>
-        <source>Change PIN and toggle device lock using PIN</source>
-        <translation type="vanished">تغيير رقم التعريف الشخصي (PIN) وتفعيل/إلغاء تفعيل قفل الجهاز باستخدام رقم التعريف الشخصي (PIN)</translation>
-    </message>
-    <message>
-        <source>Change Admin Password and toggle SSH for remote access</source>
-        <translation type="vanished">تغيير كلمة مرور المسؤول وتفعيل/إيقاف SSH للوصول عن بُعد</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
         <translation>إغلاق آمن</translation>
@@ -275,10 +263,6 @@
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
         <translation>سجلات</translation>
-    </message>
-    <message>
-        <source>View Logs for Monero Daemon, NodoUI, LWS and Kernel</source>
-        <translation type="vanished">عرض سجلات برنامج Monero Daemon و NodoUI و LWS و Kernel</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
@@ -332,26 +316,14 @@
         <translation>إعادة ضبط جميع الإعدادات إلى الإعدادات الافتراضية للمصنع.</translation>
     </message>
     <message>
-        <source>Attempts to fix filesystem errors without deleting data.</source>
-        <translation type="vanished">محاولات لإصلاح أخطاء نظام الملفات دون حذف البيانات.</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
         <translation>حذف سلسلة الكتل وإعادة مزامنتها</translation>
     </message>
     <message>
-        <source>Also deletes all LWS data.</source>
-        <translation type="vanished">كما يقوم بحذف جميع بيانات LWS.</translation>
-    </message>
-    <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
         <source>Factory Reset</source>
         <translation>إعادة الضبط إلى إعدادات المصنع</translation>
-    </message>
-    <message>
-        <source>Reset all settings back to Factory defaults.</source>
-        <translation type="vanished">إعادة ضبط جميع الإعدادات إلى الإعدادات الافتراضية للمصنع.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="353"/>
@@ -761,10 +733,6 @@
         <translation>إعادة الضبط</translation>
     </message>
     <message>
-        <source>Reset</source>
-        <translation type="vanished">إعادة الضبط</translation>
-    </message>
-    <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
         <source>Received transactions will periodically be sent to this address.</source>
         <translation>سيتم إرسال المعاملات المستلمة إلى هذا العنوان بشكل دوري.</translation>
@@ -784,14 +752,6 @@
         <location filename="../qml/NodeBandwidthScreen.qml" line="19"/>
         <source>kB/s</source>
         <translation>KB/ث</translation>
-    </message>
-    <message>
-        <source>Outgoing Peers</source>
-        <translation type="vanished">الأقران المغادرون</translation>
-    </message>
-    <message>
-        <source>Incoming Peers</source>
-        <translation type="vanished">الأقران الجدد</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
@@ -954,10 +914,6 @@ https://github.com/monero-project/meta/issues/1124</source>
         <translation>Nodo خاص</translation>
     </message>
     <message>
-        <source>Require wallets to enter a username and password to use this node.</source>
-        <translation type="vanished">اشترط على المحافظ إدخال اسم المستخدم وكلمة المرور لاستخدام هذه العقدة.</translation>
-    </message>
-    <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password.</source>
         <translation>اشترط إدخال اسم المستخدم وكلمة المرور عند استخدام المحافظ.</translation>
@@ -999,10 +955,6 @@ https://github.com/monero-project/meta/issues/1124</source>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
         <source>Route all data including blockchain sync through Tor.</source>
         <translation>توجيه جميع البيانات بما في ذلك مزامنة البلوكشين عبر Tor.</translation>
-    </message>
-    <message>
-        <source>Blockchain sync through Tor, includes Updates, Price Ticker and News.</source>
-        <translation type="vanished">مزامنة سلسلة الكتل عبر شبكة تور، وتشمل التحديثات، ومؤشر الأسعار، والأخبار.</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="204"/>
@@ -2091,14 +2043,6 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/NodoStatusScreen.qml" line="517"/>
         <source>eMMC</source>
         <translation>eMMC</translation>
-    </message>
-    <message>
-        <source>Blockchain</source>
-        <translation type="vanished">بلوكشين</translation>
-    </message>
-    <message>
-        <source>Storage</source>
-        <translation type="vanished">التخزين</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>
