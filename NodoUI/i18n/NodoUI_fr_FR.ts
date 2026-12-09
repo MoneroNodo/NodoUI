@@ -24,7 +24,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Digital Clock</source>
-        <translation>Horloge numérique</translation>
+        <translation>Horloge Numérique</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="105"/>
@@ -50,7 +50,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="444"/>
         <source>Price Ticker</source>
-        <translation>Cotations en temps réel</translation>
+        <translation>Cotations en Temps Réel</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -66,7 +66,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Modern</source>
-        <translation>Horloge analogique moderne</translation>
+        <translation>Horloge Analogique Moderne</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -112,7 +112,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
         <source>Time Zone</source>
-        <translation>Fuseau horaire</translation>
+        <translation>Fuseau Horaire</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="474"/>
@@ -160,7 +160,7 @@
     <message>
         <location filename="../qml/DeviceLogsScreen.qml" line="64"/>
         <source>KERNEL</source>
-        <translation>Noyau</translation>
+        <translation>NOYAU</translation>
     </message>
 </context>
 <context>
@@ -209,7 +209,7 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="151"/>
         <source>Username</source>
-        <translation>Nom d'utilisateur</translation>
+        <translation>Nom d'Utilisateur</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="168"/>
@@ -224,12 +224,12 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="226"/>
         <source>New Password</source>
-        <translation>Nouveau Mot de passe</translation>
+        <translation>Nouveau Mot de Passe</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="265"/>
         <source>Re-enter New Password</source>
-        <translation>Re-Entrez le nouveau mot de passe</translation>
+        <translation>Re-Entrez Nouveau Mot de Passe</translation>
     </message>
 </context>
 <context>
@@ -242,12 +242,12 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="28"/>
         <source>PIN SETTINGS</source>
-        <translation>PARAMÈTRES DU CODE PIN</translation>
+        <translation>PARAMÈTRES DU PIN</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="46"/>
         <source>Change PIN and toggle device lock PIN</source>
-        <translation>Modifier le Code PIN et activer/désactiver le verrouillage de l'appareil par Code PIN</translation>
+        <translation>Modifier le Code PIN et activer/désactiver le verrouillage de l'appareil par PIN</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
@@ -267,7 +267,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
         <source>View Logs for Monero, NodoUI, LWS and Kernel</source>
-        <translation>Afficher les journaux pour Monero, NodoUI, LWS et le noyau</translation>
+        <translation>Afficher les journaux pour Monero, NodoUI, LWS et le Noyau</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="105"/>
@@ -367,7 +367,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
         <source>MoneroPay</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
@@ -408,7 +408,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="66"/>
         <source>Rescan Height</source>
-        <translation>Hauteur de nouvelle numérisation</translation>
+        <translation>Hauteur de Nouvelle Numérisation</translation>
     </message>
 </context>
 <context>
@@ -552,7 +552,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="89"/>
         <source>Not Received</source>
-        <translation>Non reçu</translation>
+        <translation>Non Reçu</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="92"/>
@@ -572,7 +572,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="203"/>
         <source>VIEW QR</source>
-        <translation>AFFICHER LE QR</translation>
+        <translation>AFFICHER QR</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="215"/>
@@ -587,7 +587,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="160"/>
         <source>Transaction ID</source>
-        <translation>ID de transaction</translation>
+        <translation>ID de Transaction</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="180"/>
@@ -658,7 +658,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="201"/>
         <source>Transaction ID</source>
-        <translation>ID de transaction</translation>
+        <translation>ID de Transaction</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="88"/>
@@ -692,7 +692,7 @@
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="172"/>
         <source>Block Confirmations</source>
-        <translation>Confirmations de blocs</translation>
+        <translation>Confirmations de Blocs</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="207"/>
@@ -766,12 +766,12 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="210"/>
         <source>Upload Speed</source>
-        <translation>Vitesse de téléchargement</translation>
+        <translation>Vitesse de Téléchargement</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="301"/>
         <source>Download Speed</source>
-        <translation>Vitesse de téléchargement</translation>
+        <translation>Vitesse de Téléchargement</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="406"/>
@@ -805,7 +805,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="133"/>
         <source>DNS Banlist</source>
-        <translation>Liste noire DNS</translation>
+        <translation>Liste Noire DNS</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="145"/>
@@ -834,7 +834,8 @@ https://github.com/monero-project/meta/issues/1124</source>
 
 Le blocage par défaut de ces adresses IP est techniquement possible, mais cela créerait un précédent consistant à bloquer des adresses IP à l'issue d'un processus décisionnel non décentralisé. Le MRL a donc décidé de demander aux opérateurs de nœuds de bloquer ces adresses IP de manière volontaire plutôt que par défaut. Nous recommandons d'activer toutes les listes de blocage jusqu'à ce qu'une solution plus permanente soit trouvée.
 
-Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt officiel de Monero : https://github.com/monero-project/meta/issues/1124</translation>
+Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt officiel de Monero:
+https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -842,7 +843,7 @@ Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt 
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="126"/>
         <source>Hidden RPC</source>
-        <translation>RPC caché</translation>
+        <translation>RPC Caché</translation>
     </message>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="159"/>
@@ -852,7 +853,7 @@ Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt 
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>Activez le RPC caché via NODE &gt; TOR &gt; « Route All Through Tor » (Tout acheminer via Tor) afin de garantir l'anonymat total du Monero Daemon.</translation>
+        <translation>Activez le RPC caché via NODE &gt; TOR &gt; Itinéraire Tout Via Tor afin de garantir l'anonymat total du Monero Daemon.</translation>
     </message>
 </context>
 <context>
@@ -921,12 +922,12 @@ Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt 
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="146"/>
         <source>Username</source>
-        <translation>Nom d'utilisateur</translation>
+        <translation>Nom d'Utilisateur</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="161"/>
         <source>Password</source>
-        <translation>Mot de passe</translation>
+        <translation>Mot de Passe</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="202"/>
@@ -1222,7 +1223,7 @@ Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="59"/>
         <source>United Arab Emirates Dirham</source>
-        <translation>Dirham des Émirats arabes unis</translation>
+        <translation>Dirham des Émirats Arabes Unis</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="60"/>
@@ -1232,7 +1233,7 @@ Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="61"/>
         <source>Australian Dollar</source>
-        <translation>Dollar australien</translation>
+        <translation>Dollar Australien</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="62"/>
@@ -1242,7 +1243,7 @@ Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="63"/>
         <source>Bangladeshi Taka</source>
-        <translation>Taka bangladais</translation>
+        <translation>Taka Bangladais</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="64"/>
@@ -1252,7 +1253,7 @@ Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="65"/>
         <source>Brazilian Real</source>
-        <translation>Real brésilien</translation>
+        <translation>Real Brésilien</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="66"/>
@@ -1272,7 +1273,7 @@ Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="69"/>
         <source>Chilean Peso</source>
-        <translation>Peso chilien</translation>
+        <translation>Peso Chilien</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="70"/>
@@ -1282,12 +1283,12 @@ Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="71"/>
         <source>Czech Koruna</source>
-        <translation>Couronne tchèque</translation>
+        <translation>Couronne Tchèque</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="72"/>
         <source>Danish Krone</source>
-        <translation>Couronne danoise</translation>
+        <translation>Couronne Danoise</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="73"/>
@@ -1322,7 +1323,7 @@ Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="79"/>
         <source>Indonesian Rupiah</source>
-        <translation>Roupie indonésienne</translation>
+        <translation>Roupie Indonésienne</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="80"/>
@@ -1332,7 +1333,7 @@ Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="81"/>
         <source>Indian Rupee</source>
-        <translation>Roupie indienne</translation>
+        <translation>Roupie Indienne</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="82"/>
@@ -1347,7 +1348,7 @@ Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="84"/>
         <source>Kuwaiti Dinar</source>
-        <translation>Dinar koweïtien</translation>
+        <translation>Dinar Koweïtien</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="85"/>
@@ -1362,7 +1363,7 @@ Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="87"/>
         <source>Myanmar Kyat</source>
-        <translation>Kyat birman</translation>
+        <translation>Kyat Birman</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="88"/>
@@ -1372,22 +1373,22 @@ Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="89"/>
         <source>Malaysian Ringgit</source>
-        <translation>Ringgit malaisien</translation>
+        <translation>Ringgit Malaisien</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="90"/>
         <source>Nigerian Naira</source>
-        <translation>Naira nigérian</translation>
+        <translation>Naira Nigérian</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="91"/>
         <source>Norwegian Krone</source>
-        <translation>Couronne norvégienne</translation>
+        <translation>Couronne Norvégienne</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="92"/>
         <source>New Zealand Dollar</source>
-        <translation>Dollar néo-zélandais</translation>
+        <translation>Dollar Néo-Zélandais</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="93"/>
@@ -1397,17 +1398,17 @@ Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="94"/>
         <source>Pakistani Rupee</source>
-        <translation>Roupie pakistanaise</translation>
+        <translation>Roupie Pakistanaise</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="95"/>
         <source>Polish Zloty</source>
-        <translation>Zloty polonais</translation>
+        <translation>Zloty Polonais</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="96"/>
         <source>Russian Ruble</source>
-        <translation>Rouble russe</translation>
+        <translation>Rouble Russe</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="97"/>
@@ -1417,7 +1418,7 @@ Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="98"/>
         <source>Swedish Krona</source>
-        <translation>Couronne suédoise</translation>
+        <translation>Couronne Suédoise</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="99"/>
@@ -1427,7 +1428,7 @@ Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="100"/>
         <source>Thai Baht</source>
-        <translation>Baht thaïlandais</translation>
+        <translation>Baht Thaïlandais</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="101"/>
@@ -1447,22 +1448,22 @@ Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="104"/>
         <source>Ukrainian Hryvnia</source>
-        <translation>Hryvnia ukrainienne</translation>
+        <translation>Hryvnia Ukrainienne</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="105"/>
         <source>Venezuelan Bolívar</source>
-        <translation>Bolívar vénézuélien</translation>
+        <translation>Bolívar Vénézuélien</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="106"/>
         <source>Vietnamese Dong</source>
-        <translation>Dong vietnamien</translation>
+        <translation>Dong Vietnamien</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="107"/>
         <source>Silver Ounce</source>
-        <translation>Once d'argent</translation>
+        <translation>Once d'Argent</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="108"/>
@@ -1487,7 +1488,9 @@ Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt 
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>Veuillez définir votre mot de passe administrateur. Le mot de passe administrateur doit comporter au moins 8 caractères, dont des lettres majuscules et minuscules, un chiffre et un caractère spécial. Le mot de passe administrateur sert à se connecter à distance à Nodo via SSH. Il peut être modifié ultérieurement dans la section APPAREIL &gt; SYSTÈME &gt; ADMIN &amp; SSH.</translation>
+        <translation>Veuillez définir votre mot de passe administrateur. Le mot de passe administrateur doit comporter au moins 8 caractères, dont des lettres majuscules et minuscules, un chiffre et un caractère spécial.
+        
+Le mot de passe administrateur sert à se connecter à distance à Nodo via SSH. Il peut être modifié ultérieurement dans la section APPAREIL &gt; SYSTÈME &gt; ADMIN &amp; SSH.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
@@ -1497,7 +1500,7 @@ The Admin Password is used to connect to Nodo remotely via SSH. It can be change
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="207"/>
         <source>Re-enter Admin Password</source>
-        <translation>Re-Entrez le Mot de passe administrateur</translation>
+        <translation>Re-Entrez le Mot de Passe Administrateur</translation>
     </message>
 </context>
 <context>
@@ -1510,7 +1513,7 @@ The Admin Password is used to connect to Nodo remotely via SSH. It can be change
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="54"/>
         <source>Boog900, gui.xmr.pm, DNS Banlist</source>
-        <translation>Boog900, gui.xmr.pm, liste noire DNS</translation>
+        <translation>Boog900, gui.xmr.pm, Liste Noire DNS</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="66"/>
@@ -1529,7 +1532,8 @@ https://github.com/monero-project/meta/issues/1124</source>
 
 Le blocage par défaut de ces adresses IP est techniquement possible, mais cela créerait un précédent consistant à bloquer des adresses IP à l'issue d'un processus décisionnel non décentralisé. Le MRL a donc décidé de demander aux opérateurs de nœuds de bloquer ces adresses IP de manière volontaire plutôt que par défaut. Nous recommandons d'activer toutes les listes de blocage jusqu'à ce qu'une solution plus permanente soit trouvée.
 
-Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt officiel de Monero : https://github.com/monero-project/meta/issues/1124</translation>
+Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt officiel de Monero:
+https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -1539,7 +1543,9 @@ Vous trouverez plus d'informations sur ce sujet ainsi qu'une FAQ sur le dépôt 
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>Veuillez définir votre code PIN de verrouillage à 6 chiffres. Le code PIN de verrouillage sert à déverrouiller l'appareil. Vous pourrez le modifier ultérieurement dans APPAREIL &gt; SYSTÈME &gt; PARAMÈTRES DU CODE PIN.</translation>
+        <translation>Veuillez définir votre code PIN de verrouillage à 6 chiffres. Le code PIN de verrouillage sert à déverrouiller l'appareil.
+        
+Vous pourrez le modifier ultérieurement dans APPAREIL &gt; SYSTÈME &gt; PARAMÈTRES DU CODE PIN.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
@@ -1549,7 +1555,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="105"/>
         <source>Re-enter Lock PIN</source>
-        <translation>Saisissez à nouveau le Code PIN de verrouillage</translation>
+        <translation>Saisissez à Nouveau le PIN de Verrouillage</translation>
     </message>
 </context>
 <context>
@@ -1593,7 +1599,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="66"/>
         <source>Lock with PIN</source>
-        <translation>Verrouillage par Code PIN</translation>
+        <translation>Verrouillage par PIN</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="109"/>
@@ -1613,7 +1619,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="171"/>
         <source>New Lock PIN</source>
-        <translation>Nouveau Code PIN de Verrouillage</translation>
+        <translation>Nouveau PIN de Verrouillage</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="212"/>
@@ -1623,7 +1629,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="194"/>
         <source>Re-enter New PIN</source>
-        <translation>Saisissez à nouveau votre nouveau code PIN</translation>
+        <translation>Saisissez à nouveau votre nouveau PIN</translation>
     </message>
 </context>
 <context>
@@ -1631,12 +1637,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="73"/>
         <source>Incorrect PIN</source>
-        <translation>Code PIN incorrect</translation>
+        <translation>PIN incorrect</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="27"/>
         <source>Enter PIN</source>
-        <translation>Saisir le code PIN</translation>
+        <translation>Saisir le PIN</translation>
     </message>
 </context>
 <context>
@@ -1727,7 +1733,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="69"/>
         <source>Subnet Mask</source>
-        <translation>Masque de sous-réseau</translation>
+        <translation>Masque de Sous-Réseau</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="70"/>
@@ -1742,7 +1748,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="72"/>
         <source>Device Speed</source>
-        <translation>Vitesse de l'appareil</translation>
+        <translation>Vitesse de l'Appareil</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="73"/>
@@ -1762,7 +1768,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="76"/>
         <source>Password</source>
-        <translation>Mot de passe</translation>
+        <translation>Mot de Passe</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="77"/>
@@ -1772,7 +1778,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="78"/>
         <source>Available Networks</source>
-        <translation>Réseaux disponibles</translation>
+        <translation>Réseaux Disponibles</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="79"/>
@@ -1942,7 +1948,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoPopup.qml" line="17"/>
         <source>Are you sure?</source>
-        <translation>Tu en es sûr ?</translation>
+        <translation>Tu en es sûr?</translation>
     </message>
 </context>
 <context>
@@ -1971,13 +1977,13 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="318"/>
         <source>Update</source>
-        <translation>Mise à jour</translation>
+        <translation>Mise à Jour</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="96"/>
         <location filename="../qml/NodoStatusScreen.qml" line="319"/>
         <source>Up to date</source>
-        <translation>À JOUR</translation>
+        <translation>À Jour</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="219"/>
@@ -2052,7 +2058,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>
         <source>MoneroPay</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="102"/>
@@ -2062,7 +2068,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="107"/>
         <source>SYNCHRONIZED (100%)</source>
-        <translation>SYNCHRONISÉ (100 %)</translation>
+        <translation>SYNCHRONISÉ (100%)</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="111"/>
@@ -2119,7 +2125,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="7"/>
         <source>(UTC +01:00) Central European Time (CET)</source>
-        <translation>(UTC +01:00) Heure d'Europe centrale (CET)</translation>
+        <translation>(UTC +01:00) Heure d'Europe Centrale (CET)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="8"/>
@@ -2323,7 +2329,8 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>Arrêt dans 5 secondes. Relâchez pour annuler.</translation>
+        <translation>Arrêt dans 5 secondes.
+Relâchez pour annuler.</translation>
     </message>
 </context>
 </TS>
