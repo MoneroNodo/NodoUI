@@ -196,7 +196,7 @@
     <message>
         <location filename="../qml/DevicePinScreen.qml" line="29"/>
         <source>PIN SETTINGS</source>
-        <translation>CONFIGURACIÓN DEL CÓDIGO PIN</translation>
+        <translation>CONFIGURACIÓN DEL PIN</translation>
     </message>
 </context>
 <context>
@@ -229,7 +229,7 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="265"/>
         <source>Re-enter New Password</source>
-        <translation>Vuelve a introducir la Nueva Contraseña</translation>
+        <translation>Vuelve a Introducir la Nueva Contraseña</translation>
     </message>
 </context>
 <context>
@@ -1500,7 +1500,7 @@ La contraseña de administrador se utiliza para conectarse a Nodo de forma remot
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="207"/>
         <source>Re-enter Admin Password</source>
-        <translation>Vuelve a introducir la Contraseña de Administrador</translation>
+        <translation>Vuelve a Introducir la Contraseña de Administrador</translation>
     </message>
 </context>
 <context>
@@ -1555,7 +1555,7 @@ Se puede cambiar más adelante en DISPOSITIVO &gt; SISTEMA &gt; AJUSTES DE PIN.<
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="105"/>
         <source>Re-enter Lock PIN</source>
-        <translation>Vuelve a introducir el PIN de Bloqueo</translation>
+        <translation>Vuelve a Introducir el PIN de Bloqueo</translation>
     </message>
 </context>
 <context>
@@ -1629,7 +1629,7 @@ Se puede cambiar más adelante en DISPOSITIVO &gt; SISTEMA &gt; AJUSTES DE PIN.<
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="194"/>
         <source>Re-enter New PIN</source>
-        <translation>Vuelve a introducir el Nuevo PIN</translation>
+        <translation>Vuelve a Introducir el Nuevo PIN</translation>
     </message>
 </context>
 <context>
