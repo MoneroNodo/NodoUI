@@ -526,7 +526,7 @@ Rectangle {
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
             itemSize: uptimeField.paintedWidth
-            itemText: qsTr("Uptime")
+            itemText: qsTr("Time")
             valueText: systemMessages.messages[NodoMessages.Message.Loading]
         }
 
