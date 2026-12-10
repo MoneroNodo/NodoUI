@@ -242,7 +242,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="28"/>
         <source>PIN SETTINGS</source>
-        <translation>CONFIGURACIÓN DEL CÓDIGO PIN</translation>
+        <translation>PIN CONFIGURACIÓN</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="46"/>
