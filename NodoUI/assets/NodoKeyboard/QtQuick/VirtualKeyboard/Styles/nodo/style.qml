@@ -495,6 +495,9 @@ KeyboardStyle {
         visible: parent.blinkStatus
     }
 
-    fullScreenInputFont.pixelSize: 70 * scaleHint
+    fullScreenInputFont: Qt.font ({
+        family: NodoSystem.fontJetBrainsMono.name
+        pixelSize: 70 * scaleHint
+    })
 }
 
