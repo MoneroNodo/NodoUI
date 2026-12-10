@@ -12,6 +12,7 @@ Item {
     property alias themeMode: deviceDisplayNightModeSwitch
     themeMode.checked: nodoControl.appTheme
     property int labelSize: 400
+
     property int dropdownLength: width - labelSize - NodoSystem.subMenuLeftMargin
 
     Component.onCompleted: {
@@ -324,7 +325,16 @@ Item {
             currentIndex: translator.getLanguageIndex()
             model: translator.languages
             onCurrentIndexChanged: {
+                var currencyIndex = deviceDisplayCurrencyComboBox.currentIndex
+                var screenSaverIndex = screenSaverComboBox.currentIndex
+                var screenSaverAfter = screenSaverStartAfterInput.valueText
+                var timezoneIndex = deviceDisplayTimezoneComboBox.currentIndex
                 translator.setLanguageIndex(currentIndex)
+                deviceDisplayCurrencyComboBox.currentIndex = currencyIndex
+                screenSaverComboBox.currentIndex = screenSaverIndex
+                screenSaverStartAfterInput.valueText = screenSaverAfter
+                deviceDisplayTimezoneComboBox.currentIndex = timezoneIndex
+
             }
         }
     }
@@ -336,7 +346,7 @@ Item {
         anchors.topMargin: NodoSystem.nodoTopMargin
         anchors.leftMargin: 25
         height: NodoSystem.nodoItemHeight
-       
+
         NodoLabel {
             id: keyboardLayoutLabel
             height: keyboardLayoutRect.height

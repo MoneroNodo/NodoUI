@@ -96,4 +96,5 @@ void Translator::setLanguageByCode(const QString &code)
 
     qApp->installTranslator(m_translator);
     m_engine->retranslate();
+    emit currentLanguageChanged();
 }

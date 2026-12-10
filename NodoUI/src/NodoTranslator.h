@@ -12,7 +12,6 @@ class Translator : public QObject
 {
     Q_OBJECT
     Q_PROPERTY(QStringList languages READ languages NOTIFY languagesChanged)
-    // Q_PROPERTY(QString currentLanguage READ currentLanguage /*NOTIFY currentLanguageChanged*/)
 
 public:
     explicit Translator(NodoConfigParser *configParser = Q_NULLPTR, QQmlEngine *engine = Q_NULLPTR);
@@ -25,9 +24,8 @@ public:
 
 
 signals:
-    // void languageChanged();
     void languagesChanged();
-    // void currentLanguageChanged();
+    void currentLanguageChanged();
 
 private:
     const QString extension = ".qm";
