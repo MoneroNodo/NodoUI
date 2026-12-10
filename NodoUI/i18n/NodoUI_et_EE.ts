@@ -50,7 +50,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="444"/>
         <source>Price Ticker</source>
-        <translation>Hinnakursi näidik</translation>
+        <translation>Hinnakursi Näidik</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -58,7 +58,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Classic</source>
-        <translation>Analoogkell „Classic“</translation>
+        <translation>Klassikaline Analoogkell</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -66,7 +66,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Modern</source>
-        <translation>Kaasaegne Analoogkell</translation>
+        <translation>Moodne Analoogkel</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -92,7 +92,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="289"/>
         <source>minutes</source>
-        <translation>Protokollid</translation>
+        <translation>protokollid</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="314"/>
@@ -107,7 +107,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="380"/>
         <source>24-Hour Time</source>
-        <translation>24-TUNNINE AEG</translation>
+        <translation>24-Tunnine Aeg</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
@@ -219,7 +219,7 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="292"/>
         <source>Confirm with PIN to change the password</source>
-        <translation>Kinnita parooli muutmiseks PIN-koodiga</translation>
+        <translation>Kinnita parooli muutmiseks PIN</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="226"/>
@@ -247,7 +247,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="46"/>
         <source>Change PIN and toggle device lock PIN</source>
-        <translation>PIN-koodi muutmine ja seadme lukustamise PIN-koodi sisse- ja väljalülitamine</translation>
+        <translation>PIN-koodi muutmine ja seadme lukustamise PIN sisse- ja väljalülitamine</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
@@ -293,7 +293,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="187"/>
         <source>Access recovery options</source>
-        <translation>Juurdepääs Taastamisvõimalustele</translation>
+        <translation>Juurdepääs taastamisvõimalustele</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="255"/>
@@ -318,7 +318,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
-        <translation>Kustuta ja sünkroniseeri Plokiahel uuesti</translation>
+        <translation>Kustuta ja sünkroniseeri plokiahel uuesti</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
@@ -367,7 +367,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
         <source>MoneroPay</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
@@ -408,7 +408,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="66"/>
         <source>Rescan Height</source>
-        <translation>Kõrguse uuesti skaneerimine</translation>
+        <translation>Kõrguse Uuesti Skaneerimine</translation>
     </message>
 </context>
 <context>
@@ -454,7 +454,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="224"/>
         <source>Private View Key</source>
-        <translation>Private View Key</translation>
+        <translation>Privaatne Vaata Võti</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="265"/>
@@ -552,7 +552,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="89"/>
         <source>Not Received</source>
-        <translation>Ei OLE Kätte Saadud</translation>
+        <translation>Saamata</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="92"/>
@@ -567,12 +567,12 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="189"/>
         <source>CLEAR PAYMENT</source>
-        <translation>Makse KINNITAMINE</translation>
+        <translation>MAKSE KINNITAMINE</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="203"/>
         <source>VIEW QR</source>
-        <translation>VAATA QR-koodi</translation>
+        <translation>VAATA QR</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="215"/>
@@ -582,7 +582,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="228"/>
         <source>Timestamp</source>
-        <translation>Ajaline märge</translation>
+        <translation>Ajaline Märge</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="160"/>
@@ -605,7 +605,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="105"/>
         <source>Timestamp</source>
-        <translation>Ajaline märge</translation>
+        <translation>Ajaline Märge</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="116"/>
@@ -638,7 +638,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="102"/>
         <source>Timestamp</source>
-        <translation>Ajaline märge</translation>
+        <translation>Ajaline Märge</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="122"/>
@@ -692,7 +692,7 @@
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="172"/>
         <source>Block Confirmations</source>
-        <translation>Bloki kinnitused</translation>
+        <translation>Bloki Kinnitused</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="207"/>
@@ -790,7 +790,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="41"/>
         <source>NODE IP BANLIST</source>
-        <translation>NODO IP keelatud nimekiri</translation>
+        <translation>NODO IP KEELATUD NIMEKIRI</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="71"/>
@@ -805,7 +805,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="133"/>
         <source>DNS Banlist</source>
-        <translation>DNS keelatud nimekiri</translation>
+        <translation>DNS Keelatud Nimekiri</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="145"/>
@@ -834,7 +834,8 @@ https://github.com/monero-project/meta/issues/1124</source>
 
 IP-aadresside blokeerimine vaikimisi on tehniliselt võimalik, kuid see loob pretsedendi, kus IP-aadresse blokeeritakse otsustusprotsessi kaudu, mis ei ole detsentraliseeritud. MRL on otsustanud paluda sõlmeoperaatoritel blokeerida need IP-aadressid vabatahtlikult, mitte vaikimisi. Soovitame aktiveerida kõik keelustamisnimekirjad, kuni leitakse püsivam lahendus.
 
-Lisateavet selle teema kohta ja KKK-d leiate Monero ametlikust repositooriumist: https://github.com/monero-project/meta/issues/1124</translation>
+Lisateavet selle teema kohta ja KKK-d leiate Monero ametlikust repositooriumist:
+https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -852,7 +853,7 @@ Lisateavet selle teema kohta ja KKK-d leiate Monero ametlikust repositooriumist:
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>Lülita sisse peidetud RPC valikuga „NODE &gt; TOR &gt; Suuna kõik läbi Tor’i”, et muuta Monero Daemon täielikult anonüümseks.</translation>
+        <translation>Lülita sisse peidetud RPC valikuga NODE &gt; TOR &gt; Suuna kõik läbi Tor’i”, et muuta Monero Daemon täielikult anonüümseks.</translation>
     </message>
 </context>
 <context>
@@ -870,7 +871,7 @@ Lisateavet selle teema kohta ja KKK-d leiate Monero ametlikust repositooriumist:
     <message>
         <location filename="../qml/NodeI2PScreen.qml" line="155"/>
         <source>I2P b32 Address</source>
-        <translation>I2P b32 aadress</translation>
+        <translation>I2P b32 Aadress</translation>
     </message>
 </context>
 <context>
@@ -959,7 +960,7 @@ Lisateavet selle teema kohta ja KKK-d leiate Monero ametlikust repositooriumist:
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="204"/>
         <source>Onion Address</source>
-        <translation>Onion-aadress</translation>
+        <translation>Onion Aadress</translation>
     </message>
 </context>
 <context>
@@ -1222,17 +1223,17 @@ Lisateavet selle teema kohta ja KKK-d leiate Monero ametlikust repositooriumist:
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="59"/>
         <source>United Arab Emirates Dirham</source>
-        <translation>Araabia Ühendemiraatide dirham</translation>
+        <translation>Araabia Ühendemiraatide Dirham</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="60"/>
         <source>Argentine Peso</source>
-        <translation>Argentina peeso</translation>
+        <translation>Argentina Peeso</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="61"/>
         <source>Australian Dollar</source>
-        <translation>Austraalia dollar</translation>
+        <translation>Austraalia Dollar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="62"/>
@@ -1252,7 +1253,7 @@ Lisateavet selle teema kohta ja KKK-d leiate Monero ametlikust repositooriumist:
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="65"/>
         <source>Brazilian Real</source>
-        <translation>Brasiilia real</translation>
+        <translation>Brasiilia Real</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="66"/>
@@ -1262,17 +1263,17 @@ Lisateavet selle teema kohta ja KKK-d leiate Monero ametlikust repositooriumist:
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="67"/>
         <source>Canadian Dollar</source>
-        <translation>Kanada dollar</translation>
+        <translation>Kanada Dollar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="68"/>
         <source>Swiss Franc</source>
-        <translation>Šveitsi frank</translation>
+        <translation>Šveitsi Frank</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="69"/>
         <source>Chilean Peso</source>
-        <translation>Tšiili peeso</translation>
+        <translation>Tšiili Peeso</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="70"/>
@@ -1297,7 +1298,7 @@ Lisateavet selle teema kohta ja KKK-d leiate Monero ametlikust repositooriumist:
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="74"/>
         <source>Euro</source>
-        <translation>EUR</translation>
+        <translation>Euro</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="75"/>
@@ -1312,7 +1313,7 @@ Lisateavet selle teema kohta ja KKK-d leiate Monero ametlikust repositooriumist:
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="77"/>
         <source>Hong Kong Dollar</source>
-        <translation>Hongkongi dollar</translation>
+        <translation>Hongkongi Dollar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="78"/>
@@ -1322,7 +1323,7 @@ Lisateavet selle teema kohta ja KKK-d leiate Monero ametlikust repositooriumist:
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="79"/>
         <source>Indonesian Rupiah</source>
-        <translation>Indoneesia ruupia</translation>
+        <translation>Indoneesia Ruupia</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="80"/>
@@ -1332,12 +1333,12 @@ Lisateavet selle teema kohta ja KKK-d leiate Monero ametlikust repositooriumist:
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="81"/>
         <source>Indian Rupee</source>
-        <translation>India ruupia</translation>
+        <translation>India Ruupia</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="82"/>
         <source>Japanese Yen</source>
-        <translation>Jaapani jeen</translation>
+        <translation>Jaapani Jeen</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="83"/>
@@ -1347,7 +1348,7 @@ Lisateavet selle teema kohta ja KKK-d leiate Monero ametlikust repositooriumist:
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="84"/>
         <source>Kuwaiti Dinar</source>
-        <translation>Kuveidi dinaar</translation>
+        <translation>Kuveidi Dinaar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="85"/>
@@ -1357,27 +1358,27 @@ Lisateavet selle teema kohta ja KKK-d leiate Monero ametlikust repositooriumist:
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="86"/>
         <source>Sri Lankan Rupee</source>
-        <translation>Sri Lanka ruupia</translation>
+        <translation>Sri Lanka Ruupia</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="87"/>
         <source>Myanmar Kyat</source>
-        <translation>Myanmari kyat</translation>
+        <translation>Myanmari Kyat</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="88"/>
         <source>Mexican Peso</source>
-        <translation>Mehhiko peeso</translation>
+        <translation>Mehhiko Peeso</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="89"/>
         <source>Malaysian Ringgit</source>
-        <translation>Malaisia ringgit</translation>
+        <translation>Malaisia Ringgit</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="90"/>
         <source>Nigerian Naira</source>
-        <translation>Nigeeria naira</translation>
+        <translation>Nigeeria Naira</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="91"/>
@@ -1387,17 +1388,17 @@ Lisateavet selle teema kohta ja KKK-d leiate Monero ametlikust repositooriumist:
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="92"/>
         <source>New Zealand Dollar</source>
-        <translation>Uus-Meremaa dollar</translation>
+        <translation>Uus-Meremaa Dollar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="93"/>
         <source>Philippine Peso</source>
-        <translation>Filipiinide peeso</translation>
+        <translation>Filipiinide Peeso</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="94"/>
         <source>Pakistani Rupee</source>
-        <translation>Pakistani ruupia</translation>
+        <translation>Pakistani Ruupia</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="95"/>
@@ -1422,12 +1423,12 @@ Lisateavet selle teema kohta ja KKK-d leiate Monero ametlikust repositooriumist:
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="99"/>
         <source>Singapore Dollar</source>
-        <translation>Singapuri dollar</translation>
+        <translation>Singapuri Dollar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="100"/>
         <source>Thai Baht</source>
-        <translation>Tai baht</translation>
+        <translation>Tai Baht</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="101"/>
@@ -1437,12 +1438,12 @@ Lisateavet selle teema kohta ja KKK-d leiate Monero ametlikust repositooriumist:
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="102"/>
         <source>New Taiwan Dollar</source>
-        <translation>Uus Taiwani dollar</translation>
+        <translation>Uus Taiwani Dollar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="103"/>
         <source>United States Dollar</source>
-        <translation>Ameerika Ühendriikide dollar</translation>
+        <translation>Ameerika Ühendriikide Dollar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="104"/>
@@ -1487,7 +1488,9 @@ Lisateavet selle teema kohta ja KKK-d leiate Monero ametlikust repositooriumist:
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>Palun määrake oma ADMINISTRAATORI PAROOL. ADMINISTRAATORI PAROOL peab olema vähemalt 8 tähemärki pikk ning sisaldama suuri ja väikseid tähti, numbrit ja erimärki. ADMINISTRAATORI PAROOLi kasutatakse Nodo-ga SSH-protokolli kaudu kaugühenduse loomiseks. Seda saab hiljem muuta menüüs „DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH”.</translation>
+        <translation>Palun määrake oma ADMINISTRAATORI PAROOL. ADMINISTRAATORI PAROOL peab olema vähemalt 8 tähemärki pikk ning sisaldama suuri ja väikseid tähti, numbrit ja erimärki.
+        
+Administraatori parooli kasutatakse Nodo-ga SSH-protokolli kaudu kaugühenduse loomiseks. Seda saab hiljem muuta menüüs „DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH”.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
@@ -1497,7 +1500,7 @@ The Admin Password is used to connect to Nodo remotely via SSH. It can be change
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="207"/>
         <source>Re-enter Admin Password</source>
-        <translation>Sisestage ADMIN PAROOL uuesti</translation>
+        <translation>Sisestage Admin Parool Uuesti</translation>
     </message>
 </context>
 <context>
@@ -1505,12 +1508,12 @@ The Admin Password is used to connect to Nodo remotely via SSH. It can be change
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="31"/>
         <source>Enable All Banlists</source>
-        <translation>Luba kõik keelatud nimekirjad</translation>
+        <translation>Luba Kõik Keelatud Nimekirjad</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="54"/>
         <source>Boog900, gui.xmr.pm, DNS Banlist</source>
-        <translation>Boog900, gui.xmr.pm, DNS-keelatud nimekiri</translation>
+        <translation>Boog900, gui.xmr.pm, DNS Keelatud Nimekiri</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="66"/>
@@ -1529,7 +1532,8 @@ https://github.com/monero-project/meta/issues/1124</source>
 
 IP-aadresside blokeerimine vaikimisi on tehniliselt võimalik, kuid see loob pretsedendi, kus IP-aadresse blokeeritakse otsustusprotsessi kaudu, mis ei ole detsentraliseeritud. MRL on otsustanud paluda sõlmeoperaatoritel blokeerida need IP-aadressid vabatahtlikult, mitte vaikimisi. Soovitame aktiveerida kõik keelustamisnimekirjad, kuni leitakse püsivam lahendus.
 
-Lisateavet selle teema kohta ja KKK-d leiate Monero ametlikust repositooriumist: https://github.com/monero-project/meta/issues/1124</translation>
+Lisateavet selle teema kohta ja KKK-d leiate Monero ametlikust repositooriumist:
+https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -1539,7 +1543,9 @@ Lisateavet selle teema kohta ja KKK-d leiate Monero ametlikust repositooriumist:
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>Palun seadistage oma 6-kohaline lukustuskood. Lukustuskoodi kasutatakse seadme lukustuse avamiseks. Seda saab hiljem muuta menüüs SEADE &gt; SÜSTEEM &gt; PIN-SEADED.</translation>
+        <translation>Palun seadistage oma 6-kohaline lukustuskood. Lukustuskoodi kasutatakse seadme lukustuse avamiseks.
+        
+Seda saab hiljem muuta menüüs SEADE &gt; SÜSTEEM &gt; PIN-SEADED.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
@@ -1549,7 +1555,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="105"/>
         <source>Re-enter Lock PIN</source>
-        <translation>Sisesta lukukood uuesti</translation>
+        <translation>Sisesta Lukukood Uuesti</translation>
     </message>
 </context>
 <context>
@@ -1593,7 +1599,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="66"/>
         <source>Lock with PIN</source>
-        <translation>Lukustus PIN-koodiga</translation>
+        <translation>Lukustus PIN</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="109"/>
@@ -1603,12 +1609,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="138"/>
         <source>minutes</source>
-        <translation>Protokollid</translation>
+        <translation>protokollid</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="158"/>
         <source>CHANGE LOCK PIN</source>
-        <translation>LUKU PIN-KOODI MUUTMINE</translation>
+        <translation>LUKU PIN MUUTMINE</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="171"/>
@@ -1623,7 +1629,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="194"/>
         <source>Re-enter New PIN</source>
-        <translation>Sisesta uus PIN-kood uuesti</translation>
+        <translation>Sisesta uus PIN Uuesti</translation>
     </message>
 </context>
 <context>
@@ -1631,7 +1637,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="73"/>
         <source>Incorrect PIN</source>
-        <translation>Vale PIN-kood</translation>
+        <translation>Vale PIN</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="27"/>
@@ -1706,7 +1712,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="65"/>
         <source>Ethernet Name</source>
-        <translation>Etherneti nimi</translation>
+        <translation>Etherneti Nimi</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="66"/>
@@ -1767,12 +1773,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="77"/>
         <source>Current Network</source>
-        <translation>Praegune võrk</translation>
+        <translation>Praegune Võrk</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="78"/>
         <source>Available Networks</source>
-        <translation>Saadaval olevad võrgud</translation>
+        <translation>Saadaval Olevad Võrgud</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="79"/>
@@ -1919,7 +1925,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="137"/>
         <source>No Internet</source>
-        <translation>Internetti pole</translation>
+        <translation>Internetti Pole</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="138"/>
@@ -2052,7 +2058,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>
         <source>MoneroPay</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="102"/>
@@ -2144,7 +2150,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="12"/>
         <source>(UTC +04:30) Afghanistan Time (AFT)</source>
-        <translation>(UTC +04:30) Afganistani aeg (AFT)</translation>
+        <translation>(UTC +04:30) Afganistani Aeg (AFT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="13"/>
@@ -2159,7 +2165,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="15"/>
         <source>(UTC +05:45) Nepal Time (NPT)</source>
-        <translation>(UTC +05:45) Nepali aeg (NPT)</translation>
+        <translation>(UTC +05:45) Nepali Aeg (NPT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="16"/>
@@ -2169,12 +2175,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="17"/>
         <source>(UTC +06:30) Myanmar Time (MMT)</source>
-        <translation>(UTC +06:30) Myanmari aeg (MMT)</translation>
+        <translation>(UTC +06:30) Myanmari Aeg (MMT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="18"/>
         <source>(UTC +07:00) Indochina Time (ICT)</source>
-        <translation>(UTC +07:00) Indohiina aeg (ICT)</translation>
+        <translation>(UTC +07:00) Indohiina Aeg (ICT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="19"/>
@@ -2199,7 +2205,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="23"/>
         <source>(UTC +10:00) Australian Eastern Standard Time (AEST)</source>
-        <translation>(UTC +10:00) Austraalia idapoolne standardaeg (AEST)</translation>
+        <translation>(UTC +10:00) Austraalia Idapoolne Standardaeg (AEST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="24"/>
@@ -2209,12 +2215,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="25"/>
         <source>(UTC +11:00) Solomon Islands Time (SBT)</source>
-        <translation>(UTC +11:00) Saalomoni saarte aeg (SBT)</translation>
+        <translation>(UTC +11:00) Saalomoni Saarte Aeg (SBT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="26"/>
         <source>(UTC +11:30) Norfolk Time (NFT)</source>
-        <translation>(UTC +11:30) Norfolki aeg (NFT)</translation>
+        <translation>(UTC +11:30) Norfolki Aeg (NFT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="27"/>
@@ -2234,17 +2240,17 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="30"/>
         <source>(UTC +14:00) Line Islands Time (LINT)</source>
-        <translation>(UTC +14:00) Line’i saarte aeg (LINT)</translation>
+        <translation>(UTC +14:00) Line’i Saarte Aeg (LINT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="31"/>
         <source>(UTC -01:00) Azores Time (AZOT)</source>
-        <translation>(UTC -01:00) Assooride aeg (AZOT)</translation>
+        <translation>(UTC -01:00) Assooride Aeg (AZOT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="32"/>
         <source>(UTC -02:00) Fernando de Noronha Time (FNT)</source>
-        <translation>(UTC -02:00) Fernando de Noronha aeg (FNT)</translation>
+        <translation>(UTC -02:00) Fernando de Noronha Aeg (FNT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="33"/>
@@ -2304,12 +2310,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="44"/>
         <source>(UTC -12:00) Baker Island Time (BIT)</source>
-        <translation>(UTC -12:00) Baker Islandi aeg (BIT)</translation>
+        <translation>(UTC -12:00) Baker Islandi Aeg (BIT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="45"/>
         <source>(UTC -13:00) Niue Time (NUT)</source>
-        <translation>(UTC -13:00) Niue aeg (NUT)</translation>
+        <translation>(UTC -13:00) Niue Aeg (NUT)</translation>
     </message>
 </context>
 <context>
@@ -2323,7 +2329,8 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>Süsteem lülitub välja 5 sekundi pärast. Vabastage nupp, et tühistada.</translation>
+        <translation>Süsteem lülitub välja 5 sekundi pärast.
+Vabastage nupp, et tühistada.</translation>
     </message>
 </context>
 </TS>
