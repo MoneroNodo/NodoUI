@@ -196,7 +196,7 @@
     <message>
         <location filename="../qml/DevicePinScreen.qml" line="29"/>
         <source>PIN SETTINGS</source>
-        <translation>CONFIGURACIÓN DEL PIN</translation>
+        <translation>PIN CONFIGURACIÓN</translation>
     </message>
 </context>
 <context>
