@@ -1488,7 +1488,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>Palun määrake oma ADMINISTRAATORI PAROOL. ADMINISTRAATORI PAROOL peab olema vähemalt 8 tähemärki pikk ning sisaldama suuri ja väikseid tähti, numbrit ja erimärki.
+        <translation>Palun määrake oma Administraatori parool. Administraatori parool peab olema vähemalt 8 tähemärki pikk ning sisaldama suuri ja väikseid tähti, numbrit ja erimärki.
         
 Administraatori parooli kasutatakse Nodo-ga SSH-protokolli kaudu kaugühenduse loomiseks. Seda saab hiljem muuta menüüs „DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH”.</translation>
     </message>
