@@ -24,17 +24,17 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Digital Clock</source>
-        <translation>Stafrænn klukka</translation>
+        <translation>Stafrænn Klukka</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="105"/>
         <source>Flip Display</source>
-        <translation>Snúðu skjánum við</translation>
+        <translation>Snúa Skjá</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="175"/>
         <source>Sync Dot</source>
-        <translation>Samsvara punkt</translation>
+        <translation>Samsvara Punkt</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -58,7 +58,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Classic</source>
-        <translation>Analog Clock Classic</translation>
+        <translation>Hliðræn Klukka Klassísk</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -66,7 +66,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Modern</source>
-        <translation>Analogskífa nútímaleg</translation>
+        <translation>Hliðræn Klukka Nútímaleg</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -74,7 +74,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Display Off</source>
-        <translation>Sýna af</translation>
+        <translation>Sýna Af</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -107,7 +107,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="380"/>
         <source>24-Hour Time</source>
-        <translation>24 klukkustunda tími</translation>
+        <translation>24-Klukkustunda Tími</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
@@ -160,7 +160,7 @@
     <message>
         <location filename="../qml/DeviceLogsScreen.qml" line="64"/>
         <source>KERNEL</source>
-        <translation>Kjarni</translation>
+        <translation>KJARNI</translation>
     </message>
 </context>
 <context>
@@ -168,12 +168,12 @@
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="29"/>
         <source>WI-FI</source>
-        <translation>Vifí</translation>
+        <translation>VI-FÍ</translation>
     </message>
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="39"/>
         <source>ETHERNET</source>
-        <translation>Ethernet</translation>
+        <translation>ETHERNET</translation>
     </message>
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="49"/>
@@ -183,12 +183,12 @@
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="58"/>
         <source>UPDATES</source>
-        <translation>Uppfærslur</translation>
+        <translation>UPPFÆRSLUR</translation>
     </message>
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="68"/>
         <source>DISPLAY</source>
-        <translation>Sýning</translation>
+        <translation>SKJÁR</translation>
     </message>
 </context>
 <context>
@@ -219,7 +219,7 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="292"/>
         <source>Confirm with PIN to change the password</source>
-        <translation>Staðfestu með PIN-númeri til að breyta lykilorðinu</translation>
+        <translation>Staðfestu með PIN til að breyta lykilorðinu</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="226"/>
@@ -229,7 +229,7 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="265"/>
         <source>Re-enter New Password</source>
-        <translation>Sláðu inn nýtt lykilorð aftur</translation>
+        <translation>Sláðu inn Nýtt Lykilorð Aftur</translation>
     </message>
 </context>
 <context>
@@ -237,7 +237,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="157"/>
         <source>Safe Shutdown</source>
-        <translation>Öruggur niðurrif</translation>
+        <translation>Öruggur Niðurrif</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="28"/>
@@ -247,7 +247,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="46"/>
         <source>Change PIN and toggle device lock PIN</source>
-        <translation>Breyta PIN-númeri og kveikja/slökkva á PIN-lás tækisins</translation>
+        <translation>Breyta PIN og kveikja/slökkva á PIN-lás tækisins</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
@@ -262,7 +262,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
         <source>LOGS</source>
-        <translation>Skýrslur</translation>
+        <translation>SKRÁNINGAR</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
@@ -272,12 +272,12 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="105"/>
         <source>RESTART</source>
-        <translation>Endurræsa</translation>
+        <translation>ENDURRÆSA</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="127"/>
         <source>Safe Restart</source>
-        <translation>Öruggur endurræsing</translation>
+        <translation>Öruggur Endurræsing</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="135"/>
@@ -288,7 +288,7 @@
         <location filename="../qml/DeviceSystemScreen.qml" line="165"/>
         <location filename="../qml/DeviceSystemScreen.qml" line="230"/>
         <source>RECOVERY</source>
-        <translation>Endurheimt</translation>
+        <translation>ENDURHEIMT</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="187"/>
@@ -323,13 +323,13 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
         <source>Factory Reset</source>
-        <translation>Endurstilla verksmiðjuástand</translation>
+        <translation>Endurstilla Verksmiðjuástand</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="353"/>
         <location filename="../qml/DeviceSystemScreen.qml" line="359"/>
         <source>START</source>
-        <translation>Byrja</translation>
+        <translation>BYRJA</translation>
     </message>
 </context>
 <context>
@@ -337,7 +337,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="281"/>
         <source>UPDATE ALL</source>
-        <translation>Uppfæra allt</translation>
+        <translation>UPPFÆRA ALLT</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
@@ -347,7 +347,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="54"/>
         <source>AUTOMATIC UPDATES</source>
-        <translation>Sjálfvirkar uppfærslur</translation>
+        <translation>SJÁLFVIRKAR UPPFÆRSLUR</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="70"/>
@@ -367,12 +367,12 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
         <source>MoneroPay</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
         <source>Linux System</source>
-        <translation>Linux kerfi</translation>
+        <translation>Linux Kerfi</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="263"/>
@@ -385,7 +385,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreen.qml" line="58"/>
         <source>NONE</source>
-        <translation>Enginn</translation>
+        <translation>ENGINN</translation>
     </message>
 </context>
 <context>
@@ -398,7 +398,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="76"/>
         <source>RESCAN</source>
-        <translation>Endurskanna</translation>
+        <translation>ENDURSKANNA</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="102"/>
@@ -408,7 +408,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="66"/>
         <source>Rescan Height</source>
-        <translation>Endurskanna hæð</translation>
+        <translation>Endurskanna Hæð</translation>
     </message>
 </context>
 <context>
@@ -416,19 +416,19 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="78"/>
         <source>LIGHT WALLET SERVER ADDRESS</source>
-        <translation>LIGHT WALLET NETFANG ÞJÓNUSTU</translation>
+        <translation>LIGHT WALLET ÞJÓNN HEIMILISFANG</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="97"/>
         <source>Clearnet</source>
-        <translation>Hreint net</translation>
+        <translation>Clearnet</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="105"/>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="134"/>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="163"/>
         <source>CLOSE</source>
-        <translation>Loka</translation>
+        <translation>LOKA</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="126"/>
@@ -449,12 +449,12 @@
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="194"/>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="242"/>
         <source>ADD WALLET</source>
-        <translation>Bæta veski</translation>
+        <translation>BÆTA VESKI</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="224"/>
         <source>Private View Key</source>
-        <translation>Lykill fyrir einkasýningu</translation>
+        <translation>Einka Útsýni Lykill</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="265"/>
@@ -467,7 +467,7 @@
     <message>
         <location filename="../qml/MoneroLWSInactiveScreen.qml" line="57"/>
         <source>NONE</source>
-        <translation>Enginn</translation>
+        <translation>ENGINN</translation>
     </message>
 </context>
 <context>
@@ -480,12 +480,12 @@
     <message>
         <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="68"/>
         <source>REACTIVATE</source>
-        <translation>Endurvirkja</translation>
+        <translation>ENDURVIRKJA</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="83"/>
         <source>DELETE</source>
-        <translation>Eyða</translation>
+        <translation>EYÐA</translation>
     </message>
 </context>
 <context>
@@ -493,17 +493,17 @@
     <message>
         <location filename="../qml/MoneroLWSMainScreen.qml" line="72"/>
         <source>ADD WALLET</source>
-        <translation>Bæta veski</translation>
+        <translation>BÆTA VESKI</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSMainScreen.qml" line="92"/>
         <source>ACTIVE</source>
-        <translation>Í gangi</translation>
+        <translation>VIRKUR</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSMainScreen.qml" line="102"/>
         <source>INACTIVE</source>
-        <translation>Óvirkur</translation>
+        <translation>ÓVIRKUR</translation>
     </message>
 </context>
 <context>
@@ -511,12 +511,12 @@
     <message>
         <location filename="../qml/MoneroPayMainScreen.qml" line="86"/>
         <source>RECEIVE</source>
-        <translation>Móttaka</translation>
+        <translation>MÓTTAKA</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayMainScreen.qml" line="102"/>
         <source>PAYMENTS</source>
-        <translation>Greiðslur</translation>
+        <translation>GREIÐSLUR</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayMainScreen.qml" line="111"/>
@@ -529,7 +529,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreen.qml" line="67"/>
         <source>CLEAR ALL PAYMENTS</source>
-        <translation>Hreinsa allar greiðslur</translation>
+        <translation>HREINSA ALLAR GREIÐSLUR</translation>
     </message>
 </context>
 <context>
@@ -552,7 +552,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="89"/>
         <source>Not Received</source>
-        <translation>Ekki móttekið</translation>
+        <translation>Ekki Móttekið</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="92"/>
@@ -567,17 +567,17 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="189"/>
         <source>CLEAR PAYMENT</source>
-        <translation>Greiðsla staðfest</translation>
+        <translation>GREIÐSLA STAÐFEST</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="203"/>
         <source>VIEW QR</source>
-        <translation>Skoða QR</translation>
+        <translation>SKOÐA QR</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="215"/>
         <source>CLOSE</source>
-        <translation>Loka</translation>
+        <translation>LOKA</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="228"/>
@@ -643,7 +643,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="122"/>
         <source>PAYMENT RECEIVED</source>
-        <translation>Greiðsla móttekin</translation>
+        <translation>GREIÐSLA MÓTTEKIN</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="134"/>
@@ -653,7 +653,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="151"/>
         <source>VIEW PAYMENTS</source>
-        <translation>Skoða greiðslur</translation>
+        <translation>SKOÐA GREIÐSLUR</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="201"/>
@@ -697,12 +697,12 @@
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="207"/>
         <source>0 Confirmations</source>
-        <translation>0 staðfestingar</translation>
+        <translation>0 Staðfestingar</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="227"/>
         <source>RECEIVE</source>
-        <translation>Móttaka</translation>
+        <translation>MÓTTAKA</translation>
     </message>
 </context>
 <context>
@@ -710,7 +710,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="120"/>
         <source>MONEROPAY DEPOSIT ADDRESS</source>
-        <translation>MoneroPay innborgunarslóð</translation>
+        <translation>MONEROPAY DEPOSIT ADDRESS</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="132"/>
@@ -730,7 +730,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="183"/>
         <source>RESET</source>
-        <translation>Endurstilla</translation>
+        <translation>ENDURSTILLING</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
@@ -751,7 +751,7 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="19"/>
         <source>kB/s</source>
-        <translation>kB á sekúndu</translation>
+        <translation>kB/s</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
@@ -790,7 +790,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="41"/>
         <source>NODE IP BANLIST</source>
-        <translation>NODE IP BANLIST</translation>
+        <translation>HNÚTUR IP BANNALISTI</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="71"/>
@@ -805,17 +805,17 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="133"/>
         <source>DNS Banlist</source>
-        <translation>DNS bannlisti</translation>
+        <translation>DNS Bannlisti</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="145"/>
         <source>APPLY</source>
-        <translation>Sækja um</translation>
+        <translation>SÆKJA UM</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="164"/>
         <source>CLEAR</source>
-        <translation>skýrt</translation>
+        <translation>SKÝRT</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="184"/>
@@ -853,7 +853,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>Kveiktu á falið RPC með NODE &gt; TOR &gt; Route All Through Tor til að gera Monero Daemoninn fullkomlega nafnlausan.</translation>
+        <translation>Kveiktu á Falið RPC með HNÚTUR &gt; TOR &gt; Leiða Allt í Gegnum Tor til að gera Monero Daemoninn fullkomlega nafnlausan.</translation>
     </message>
 </context>
 <context>
@@ -871,7 +871,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeI2PScreen.qml" line="155"/>
         <source>I2P b32 Address</source>
-        <translation>I2P b32-netfang</translation>
+        <translation>I2P b32 Vistfang</translation>
     </message>
 </context>
 <context>
@@ -879,7 +879,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeMainScreen.qml" line="29"/>
         <source>CLEARNET</source>
-        <translation>TÆRNET</translation>
+        <translation>CLEARNET</translation>
     </message>
     <message>
         <location filename="../qml/NodeMainScreen.qml" line="39"/>
@@ -894,17 +894,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeMainScreen.qml" line="60"/>
         <source>BANDWIDTH</source>
-        <translation>Bandbreidd</translation>
+        <translation>BANDBREIDD</translation>
     </message>
     <message>
         <location filename="../qml/NodeMainScreen.qml" line="70"/>
         <source>PRIVATE</source>
-        <translation>Einkavara</translation>
+        <translation>EINKA</translation>
     </message>
     <message>
         <location filename="../qml/NodeMainScreen.qml" line="80"/>
         <source>BANLIST</source>
-        <translation>Bannlisti</translation>
+        <translation>BANNLISTI</translation>
     </message>
 </context>
 <context>
@@ -912,7 +912,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="79"/>
         <source>Private Node</source>
-        <translation>Einkatengill</translation>
+        <translation>Einkahnútur</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
@@ -950,7 +950,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="156"/>
         <source>Route All Through Tor</source>
-        <translation>Leiða allt í gegnum Tor</translation>
+        <translation>Leiða Allt í Gegnum Tor</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
@@ -1223,17 +1223,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="59"/>
         <source>United Arab Emirates Dirham</source>
-        <translation>Sameinuðu arabísku furstadæmunum dirham</translation>
+        <translation>Sameinuðu Arabísku Furstadæmunum Dirham</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="60"/>
         <source>Argentine Peso</source>
-        <translation>Argentínskur peso</translation>
+        <translation>Argentínskur Peso</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="61"/>
         <source>Australian Dollar</source>
-        <translation>Ástralskur dollar</translation>
+        <translation>Ástralskur Dollar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="62"/>
@@ -1243,17 +1243,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="63"/>
         <source>Bangladeshi Taka</source>
-        <translation>Bangladesísk taka</translation>
+        <translation>Bangladesísk Taka</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="64"/>
         <source>Bahraini Dinar</source>
-        <translation>Bahrainíski dínarinn</translation>
+        <translation>Bahrainíski Dínarinn</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="65"/>
         <source>Brazilian Real</source>
-        <translation>Brasilískur real</translation>
+        <translation>Brasilískur Real</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="66"/>
@@ -1263,32 +1263,32 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="67"/>
         <source>Canadian Dollar</source>
-        <translation>Kanadískur dalur</translation>
+        <translation>Kanadískur Dalur</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="68"/>
         <source>Swiss Franc</source>
-        <translation>Svissneskur franki</translation>
+        <translation>Svissneskur Franki</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="69"/>
         <source>Chilean Peso</source>
-        <translation>Chileískt peso</translation>
+        <translation>Chileískt Peso</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="70"/>
         <source>Chinese Yuan</source>
-        <translation>Kínverskur júan</translation>
+        <translation>Kínverskur Júan</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="71"/>
         <source>Czech Koruna</source>
-        <translation>Tékknesk króna</translation>
+        <translation>Tékknesk Króna</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="72"/>
         <source>Danish Krone</source>
-        <translation>Danskur króna</translation>
+        <translation>Danskur Króna</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="73"/>
@@ -1303,47 +1303,47 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="75"/>
         <source>British Pound Sterling</source>
-        <translation>Breskur punda sterlings</translation>
+        <translation>Breskur Punda Sterlings</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="76"/>
         <source>Georgian Lari</source>
-        <translation>Georgíski lari</translation>
+        <translation>Georgíski Lari</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="77"/>
         <source>Hong Kong Dollar</source>
-        <translation>Hong Kong-dallur</translation>
+        <translation>Hong Kong-Dallur</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="78"/>
         <source>Hungarian Forint</source>
-        <translation>Ungverskur forint</translation>
+        <translation>Ungverskur Forint</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="79"/>
         <source>Indonesian Rupiah</source>
-        <translation>Indónesk rúpia</translation>
+        <translation>Indónesk Rúpia</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="80"/>
         <source>Israeli New Shekel</source>
-        <translation>ísraelskur nýr sekk</translation>
+        <translation>ísraelskur Nýr Sekk</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="81"/>
         <source>Indian Rupee</source>
-        <translation>Indverskur rúpíur</translation>
+        <translation>Indverskur Rúpíur</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="82"/>
         <source>Japanese Yen</source>
-        <translation>Japanskur jen</translation>
+        <translation>Japanskur Jen</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="83"/>
         <source>South Korean Won</source>
-        <translation>Suðurkóreskur won</translation>
+        <translation>Suðurkóreskur Won</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="84"/>
@@ -1358,67 +1358,67 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="86"/>
         <source>Sri Lankan Rupee</source>
-        <translation>Srí lankanskur rúpíi</translation>
+        <translation>Srí Lankanskur Rúpíi</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="87"/>
         <source>Myanmar Kyat</source>
-        <translation>Mjanmar-kjat</translation>
+        <translation>Mjanmar-Kjat</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="88"/>
         <source>Mexican Peso</source>
-        <translation>Mexíkóskt pesó</translation>
+        <translation>Mexíkóskt Pesó</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="89"/>
         <source>Malaysian Ringgit</source>
-        <translation>Malasískur ríngít</translation>
+        <translation>Malasískur Ríngít</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="90"/>
         <source>Nigerian Naira</source>
-        <translation>Nígerísk naira</translation>
+        <translation>Nígerísk Naira</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="91"/>
         <source>Norwegian Krone</source>
-        <translation>Norskur króna</translation>
+        <translation>Norskur Króna</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="92"/>
         <source>New Zealand Dollar</source>
-        <translation>Nýsjálenskur dalur</translation>
+        <translation>Nýsjálenskur Dalur</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="93"/>
         <source>Philippine Peso</source>
-        <translation>Filippseyskur pesó</translation>
+        <translation>Filippseyskur Pesó</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="94"/>
         <source>Pakistani Rupee</source>
-        <translation>Pakistönsk rúpía</translation>
+        <translation>Pakistönsk Rúpía</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="95"/>
         <source>Polish Zloty</source>
-        <translation>Pólskur zloty</translation>
+        <translation>Pólskur Zloty</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="96"/>
         <source>Russian Ruble</source>
-        <translation>Rússneskur rúblur</translation>
+        <translation>Rússneskur Rúblur</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="97"/>
         <source>Saudi Riyal</source>
-        <translation>Sádiarabískur ríal</translation>
+        <translation>Sádiarabískur Ríal</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="98"/>
         <source>Swedish Krona</source>
-        <translation>Sænsk króna</translation>
+        <translation>Sænsk Króna</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="99"/>
@@ -1428,17 +1428,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="100"/>
         <source>Thai Baht</source>
-        <translation>Taílenskur bátur</translation>
+        <translation>Taílenskur Bátur</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="101"/>
         <source>Turkish Lira</source>
-        <translation>Tyrknesk líra</translation>
+        <translation>Tyrknesk Líra</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="102"/>
         <source>New Taiwan Dollar</source>
-        <translation>Nýr taívanardollar</translation>
+        <translation>Nýr Taívanardollar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="103"/>
@@ -1448,7 +1448,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="104"/>
         <source>Ukrainian Hryvnia</source>
-        <translation>Úkraínsk hryvna</translation>
+        <translation>Úkraínsk Hryvna</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="105"/>
@@ -1458,22 +1458,22 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="106"/>
         <source>Vietnamese Dong</source>
-        <translation>Víetnamska dongið</translation>
+        <translation>Víetnamska Dongið</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="107"/>
         <source>Silver Ounce</source>
-        <translation>Silfur únsa</translation>
+        <translation>Silfur Únsa</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="108"/>
         <source>Gold Ounce</source>
-        <translation>Gull únsa</translation>
+        <translation>Gull Únsa</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="109"/>
         <source>South African Rand</source>
-        <translation>Suður-afríski randurinn</translation>
+        <translation>Suður-Afríski Randurinn</translation>
     </message>
 </context>
 <context>
@@ -1495,12 +1495,12 @@ Stjórnanda­lykilorðið er notað til að tengjast Nodo fjar­lega í gegnum S
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
         <source>New Admin Password</source>
-        <translation>Nýtt stjórnanda- lykilorð</translation>
+        <translation>Nýtt Stjórnanda Lykilorð</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="207"/>
         <source>Re-enter Admin Password</source>
-        <translation>Sláðu inn stjórnanda­lykilorðið aftur</translation>
+        <translation>Sláðu inn Stjórnanda­lykilorðið Aftur</translation>
     </message>
 </context>
 <context>
@@ -1508,17 +1508,17 @@ Stjórnanda­lykilorðið er notað til að tengjast Nodo fjar­lega í gegnum S
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="31"/>
         <source>Enable All Banlists</source>
-        <translation>Kveikja á öllum bannlistum</translation>
+        <translation>Kveikja á Öllum Bannlistum</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="54"/>
         <source>Boog900, gui.xmr.pm, DNS Banlist</source>
-        <translation>Boog900, gui.xmr.pm, DNS bannlisti</translation>
+        <translation>Boog900, gui.xmr.pm, DNS Bannlisti</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="66"/>
         <source>APPLY</source>
-        <translation>Sækja um</translation>
+        <translation>SÆKJA UM</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="87"/>
@@ -1550,12 +1550,12 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
         <source>New Lock PIN</source>
-        <translation>Ný PIN-kóði fyrir læsingu</translation>
+        <translation>Ný PIN Fyrir Læsingu</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="105"/>
         <source>Re-enter Lock PIN</source>
-        <translation>Sláðu PIN-númerið aftur inn til að læsa.</translation>
+        <translation>Sláðu aftur Inn Lás PIN</translation>
     </message>
 </context>
 <context>
@@ -1571,12 +1571,12 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="112"/>
         <source>DEVICE</source>
-        <translation>Tæki</translation>
+        <translation>TÆKI</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="126"/>
         <source>NODE</source>
-        <translation>Knútur</translation>
+        <translation>HNÚTUR</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="153"/>
@@ -1599,7 +1599,7 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="66"/>
         <source>Lock with PIN</source>
-        <translation>Læsa með PIN-númeri</translation>
+        <translation>Læsa með PIN</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="109"/>
@@ -1619,17 +1619,17 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="171"/>
         <source>New Lock PIN</source>
-        <translation>Ný PIN-kóði fyrir læsingu</translation>
+        <translation>Ný PIN Fyrir Læsingu</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="212"/>
         <source>APPLY</source>
-        <translation>Sækja um</translation>
+        <translation>SÆKJA UM</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="194"/>
         <source>Re-enter New PIN</source>
-        <translation>Sláðu inn nýtt PIN aftur</translation>
+        <translation>Sláðu aftur Inn Nýtt PIN</translation>
     </message>
 </context>
 <context>
@@ -1642,7 +1642,7 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="27"/>
         <source>Enter PIN</source>
-        <translation>Sláðu inn PIN-númerið</translation>
+        <translation>Sláðu inn PIN</translation>
     </message>
 </context>
 <context>
@@ -1650,7 +1650,7 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoMessages.qml" line="51"/>
         <source>CLOSE</source>
-        <translation>Loka</translation>
+        <translation>LOKA</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="52"/>
@@ -1660,44 +1660,44 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoMessages.qml" line="53"/>
         <source>NEW CONNECTION</source>
-        <translation>Ný tenging</translation>
+        <translation>NÝ TENGING</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="54"/>
         <location filename="../qml/NodoMessages.qml" line="59"/>
         <source>CONNECT</source>
-        <translation>Tengjast</translation>
+        <translation>TENGJAST</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="55"/>
         <location filename="../qml/NodoMessages.qml" line="60"/>
         <source>CONNECTING</source>
-        <translation>Tengjast</translation>
+        <translation>TENGIST</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="56"/>
         <source>APPLY</source>
-        <translation>Sækja um</translation>
+        <translation>SÆKJA UM</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="57"/>
         <source>APPLY PORT</source>
-        <translation>Beittu höfn</translation>
+        <translation>VIRKJA GÁTT</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="58"/>
         <source>FORGET</source>
-        <translation>Gleyma</translation>
+        <translation>GLEYMA</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="61"/>
         <source>DISCONNECT</source>
-        <translation>Aftenging</translation>
+        <translation>AFTENGING</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="62"/>
         <source>DISCONNECTING</source>
-        <translation>AÐ SLÍTA TENGSLUM</translation>
+        <translation>AÐ AFTENGJAST</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="63"/>
@@ -1707,12 +1707,12 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoMessages.qml" line="64"/>
         <source>Wi-Fi</source>
-        <translation>Þráðlaust net</translation>
+        <translation>Wi-Fi</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="65"/>
         <source>Ethernet Name</source>
-        <translation>Ethernet-nafn</translation>
+        <translation>Ethernet-Nafn</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="66"/>
@@ -1748,7 +1748,7 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoMessages.qml" line="72"/>
         <source>Device Speed</source>
-        <translation>Hraði tækisins</translation>
+        <translation>Hraði Tækisins</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="73"/>
@@ -1773,12 +1773,12 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoMessages.qml" line="77"/>
         <source>Current Network</source>
-        <translation>Núverandi net</translation>
+        <translation>Núverandi Net</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="78"/>
         <source>Available Networks</source>
-        <translation>Fáanleg net</translation>
+        <translation>Fáanleg Net</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="79"/>
@@ -1799,7 +1799,7 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoMessages.qml" line="85"/>
         <source>New PIN is set</source>
-        <translation>Nýr PIN-kóði hefur verið stilltur</translation>
+        <translation>Nýr PIN hefur verið stilltur</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="86"/>
@@ -1824,7 +1824,7 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoMessages.qml" line="90"/>
         <source>ACCEPT</source>
-        <translation>Samþykkja</translation>
+        <translation>SAMÞYKKJA</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="93"/>
@@ -1834,7 +1834,7 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoMessages.qml" line="122"/>
         <source>New PIN is set.</source>
-        <translation>Nýr PIN-kóði er stilltur.</translation>
+        <translation>Nýr PIN er stilltur.</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="123"/>
@@ -1875,7 +1875,7 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoMessages.qml" line="113"/>
         <source>No Error</source>
-        <translation>Engin villa</translation>
+        <translation>Engin Villa</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="114"/>
@@ -1925,7 +1925,7 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoMessages.qml" line="137"/>
         <source>No Internet</source>
-        <translation>Enginn netaðgangur</translation>
+        <translation>Engin Nettenging</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="138"/>
@@ -1988,7 +1988,7 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="219"/>
         <source>MONERO DAEMON</source>
-        <translation>Monero daemon</translation>
+        <translation>MONERO DAEMON</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="246"/>
@@ -2013,7 +2013,7 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="360"/>
         <source>SERVICES</source>
-        <translation>Þjónusta</translation>
+        <translation>ÞJÓNUSTA</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="375"/>
@@ -2023,7 +2023,7 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="387"/>
         <source>Tor</source>
-        <translation>Tór</translation>
+        <translation>Tor</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="399"/>
@@ -2053,32 +2053,32 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>
         <source>Time</source>
-        <translation type="unfinished"></translation>
+        <translation>Tími</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>
         <source>MoneroPay</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="102"/>
         <source>DISCONNECTED</source>
-        <translation>Aftengdur</translation>
+        <translation>AFTENGT</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="107"/>
         <source>SYNCHRONIZED (100%)</source>
-        <translation>Samstillt (100%)</translation>
+        <translation>SAMSTILLT (100%)</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="111"/>
         <source>SYNCHRONIZING (</source>
-        <translation>Samstilling (</translation>
+        <translation>SAMSTILLING (</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="117"/>
         <source>NOT SYNCHRONIZING</source>
-        <translation>Ekki í samstillingu</translation>
+        <translation>SAMSTILLIST EKKI</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="121"/>
@@ -2115,32 +2115,32 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoTimezones.qml" line="5"/>
         <source>(UTC +00:00) Coordinated Universal Time (UTC)</source>
-        <translation>(UTC +00:00) samræmd alheimstími (UTC)</translation>
+        <translation>(UTC +00:00) Samhæfður Alheimstími (UTC)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="6"/>
         <source>(UTC +00:00) Greenwich Mean Time (GMT)</source>
-        <translation>(UTC +00:00) Greenwich meðaltími (GMT)</translation>
+        <translation>(UTC +00:00) Greenwich Meðaltími (GMT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="7"/>
         <source>(UTC +01:00) Central European Time (CET)</source>
-        <translation>(UTC +01:00) Mið-Evrópskur tími (CET)</translation>
+        <translation>(UTC +01:00) Mið-Evrópskur Tími (CET)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="8"/>
         <source>(UTC +02:00) Eastern European Time (EET)</source>
-        <translation>(UTC +02:00) Austurevrópskur tími (EET)</translation>
+        <translation>(UTC +02:00) Austurevrópskur Tími (EET)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="9"/>
         <source>(UTC +03:00) Moscow Standard Time (MSK)</source>
-        <translation>(UTC +03:00) Moskvu staðartími (MSK)</translation>
+        <translation>(UTC +03:00) Moskvu Staðartími (MSK)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="10"/>
         <source>(UTC +03:30) Iran Standard Time (IRST)</source>
-        <translation>(UTC +03:30) Írönsk staðartími (IRST)</translation>
+        <translation>(UTC +03:30) Írönsk Staðartími (IRST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="11"/>
@@ -2155,27 +2155,27 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoTimezones.qml" line="13"/>
         <source>(UTC +05:00) Pakistan Standard Time (PKT)</source>
-        <translation>(UTC +05:00) Pakistan staðartími (PKT)</translation>
+        <translation>(UTC +05:00) Pakistan Staðartími (PKT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="14"/>
         <source>(UTC +05:30) Indian Standard Time (IST)</source>
-        <translation>(UTC +05:30) indverskur staðartími (IST)</translation>
+        <translation>(UTC +05:30) Indverskur Staðartími (IST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="15"/>
         <source>(UTC +05:45) Nepal Time (NPT)</source>
-        <translation>(UTC +05:45) nepalskt tímabelt (NPT)</translation>
+        <translation>(UTC +05:45) Nepalskt Tímabelt (NPT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="16"/>
         <source>(UTC +06:00) Bangladesh Standard Time (BST)</source>
-        <translation>(UTC +06:00) staðartími Bangladess (BST)</translation>
+        <translation>(UTC +06:00) Staðartími Bangladess (BST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="17"/>
         <source>(UTC +06:30) Myanmar Time (MMT)</source>
-        <translation>(UTC +06:30) Mjanmar-tími (MMT)</translation>
+        <translation>(UTC +06:30) Mjanmar-Tími (MMT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="18"/>
@@ -2185,32 +2185,32 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoTimezones.qml" line="19"/>
         <source>(UTC +08:00) China Standard Time (CST)</source>
-        <translation>(UTC +08:00) kínversk staðartími (CST)</translation>
+        <translation>(UTC +08:00) Kínversk Staðartími (CST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="20"/>
         <source>(UTC +08:45) Australian Central Western Standard Time (ACWST)</source>
-        <translation>(UTC +08:45) Ástralskt miðvesturstaðartími (ACWST)</translation>
+        <translation>(UTC +08:45) Ástralskt Miðvesturstaðartími (ACWST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="21"/>
         <source>(UTC +09:00) Japan Standard Time (JST)</source>
-        <translation>(UTC +09:00) staðartími Japans (JST)</translation>
+        <translation>(UTC +09:00) Staðartími Japans (JST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="22"/>
         <source>(UTC +09:30) Australian Central Standard Time (ACST)</source>
-        <translation>(UTC +09:30) Miðlæg staðartími Ástralíu (ACST)</translation>
+        <translation>(UTC +09:30) Miðlæg Staðartími Ástralíu (ACST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="23"/>
         <source>(UTC +10:00) Australian Eastern Standard Time (AEST)</source>
-        <translation>(UTC +10:00) Ástralskur austurstaðalltími (AEST)</translation>
+        <translation>(UTC +10:00) Ástralskur Austurstaðalltími (AEST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="24"/>
         <source>(UTC +10:30) Lord Howe Standard Time (LHST)</source>
-        <translation>(UTC +10:30) staðartími Lord Howe (LHST)</translation>
+        <translation>(UTC +10:30) Staðartími Lord Howe (LHST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="25"/>
@@ -2220,7 +2220,7 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoTimezones.qml" line="26"/>
         <source>(UTC +11:30) Norfolk Time (NFT)</source>
-        <translation>(UTC +11:30) Norfolk-tími (NFT)</translation>
+        <translation>(UTC +11:30) Norfolk-Tími (NFT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="27"/>
@@ -2230,7 +2230,7 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoTimezones.qml" line="28"/>
         <source>(UTC +12:45) Chatham Standard Time (CHAST)</source>
-        <translation>(UTC +12:45) Chatham staðartími (CHAST)</translation>
+        <translation>(UTC +12:45) Chatham Staðartími (CHAST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="29"/>
@@ -2250,27 +2250,27 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoTimezones.qml" line="32"/>
         <source>(UTC -02:00) Fernando de Noronha Time (FNT)</source>
-        <translation>(UTC -02:00) Fernando de Noronha-tími (FNT)</translation>
+        <translation>(UTC -02:00) Fernando de Noronha-Tími (FNT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="33"/>
         <source>(UTC -03:00) Amazon Standard Time (AMT)</source>
-        <translation>(UTC -03:00) Amazon staðartími (AMT)</translation>
+        <translation>(UTC -03:00) Amazon Staðartími (AMT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="34"/>
         <source>(UTC -03:30) Newfoundland Standard Time (NST)</source>
-        <translation>(UTC -03:30) staðartími Nýfundnalands (NST)</translation>
+        <translation>(UTC -03:30) Staðartími Nýfundnalands (NST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="35"/>
         <source>(UTC -04:00) Atlantic Standard Time (AST)</source>
-        <translation>(UTC -04:00) Atlantshafs staðartími (AST)</translation>
+        <translation>(UTC -04:00) Atlantshafs Staðartími (AST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="36"/>
         <source>(UTC -04:30) Venezuelan Standard Time (VET)</source>
-        <translation>(UTC -04:30) staðartími Venezúela (VET)</translation>
+        <translation>(UTC -04:30) Staðartími Venezúela (VET)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="37"/>
@@ -2280,7 +2280,7 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoTimezones.qml" line="38"/>
         <source>(UTC -06:00) Central Standard Time (CST)</source>
-        <translation>(UTC -06:00) Miðlæg staðartími (CST)</translation>
+        <translation>(UTC -06:00) Miðlæg Staðartími (CST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="39"/>
@@ -2290,17 +2290,17 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoTimezones.qml" line="40"/>
         <source>(UTC -08:00) Pacific Standard Time (PST)</source>
-        <translation>(UTC -08:00) Pacific Standard Time (PST)</translation>
+        <translation>(UTC -08:00) Kyrrahafsstaðaltími (PST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="41"/>
         <source>(UTC -09:00) Alaska Standard Time (AKST)</source>
-        <translation>(UTC -09:00) Alaska staðartími (AKST)</translation>
+        <translation>(UTC -09:00) Alaska Staðartími (AKST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="42"/>
         <source>(UTC -10:00) Hawaii-Aleutian Standard Time (HAST)</source>
-        <translation>(UTC -10:00) Hawaii-Aleutneskur staðartími (HAST)</translation>
+        <translation>(UTC -10:00) Hawaii-Aleutneskur Staðartími (HAST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="43"/>
@@ -2310,12 +2310,12 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
     <message>
         <location filename="../qml/NodoTimezones.qml" line="44"/>
         <source>(UTC -12:00) Baker Island Time (BIT)</source>
-        <translation>(UTC -12:00) Baker-eyjatími (BIT)</translation>
+        <translation>(UTC -12:00) Baker-Eyjatími (BIT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="45"/>
         <source>(UTC -13:00) Niue Time (NUT)</source>
-        <translation>(UTC -13:00) Niue-tími (NUT)</translation>
+        <translation>(UTC -13:00) Niue-Tími (NUT)</translation>
     </message>
 </context>
 <context>
@@ -2330,7 +2330,7 @@ Hann má breyta síðar undir TÆKI &gt; KERFI &gt; PIN-STILLINGAR.</translation
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
         <translation>Við lokun eftir 5 sekúndur.
-Losaðu til að hætta.</translation>
+Losaðu til að Hætta.</translation>
     </message>
 </context>
 </TS>
