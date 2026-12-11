@@ -50,7 +50,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="444"/>
         <source>Price Ticker</source>
-        <translation>Quotazioni in Tempo Reale</translation>
+        <translation>Indicatore di Prezzo</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -196,7 +196,7 @@
     <message>
         <location filename="../qml/DevicePinScreen.qml" line="29"/>
         <source>PIN SETTINGS</source>
-        <translation>IMPOSTAZIONI DEL PIN</translation>
+        <translation>IMPOSTAZIONI PIN</translation>
     </message>
 </context>
 <context>
@@ -242,7 +242,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="28"/>
         <source>PIN SETTINGS</source>
-        <translation>IMPOSTAZIONI DEL PIN</translation>
+        <translation>IMPOSTAZIONI PIN</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="46"/>
@@ -252,7 +252,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
         <source>ADMIN &amp; SSH</source>
-        <translation>AMMINISTRAZIONE E SSH</translation>
+        <translation>AMMIN E SSH</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="72"/>
@@ -277,7 +277,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="127"/>
         <source>Safe Restart</source>
-        <translation>Ripartenza in Sicurezza</translation>
+        <translation>Riavvio Sicuro</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="135"/>
@@ -342,7 +342,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
         <source>Force Updates, if found, this button will stay greyed out during the update process.</source>
-        <translation>Forza Aggiornamenti: se presenti, questo pulsante rimarrà disattivato durante il processo di aggiornamento.</translation>
+        <translation>Forza Aggiornamenti, se presenti, questo pulsante rimarrà disattivato durante il processo di aggiornamento.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="54"/>
@@ -572,7 +572,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="203"/>
         <source>VIEW QR</source>
-        <translation>VISUALIZZA IL QR</translation>
+        <translation>VISUALIZZA QR</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="215"/>
@@ -610,7 +610,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="116"/>
         <source>AWAITING PAYMENT</source>
-        <translation>IN ATTESA DI PAGAMENTO</translation>
+        <translation>IN ATTESA PAGAMENTO</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="127"/>
@@ -653,7 +653,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="151"/>
         <source>VIEW PAYMENTS</source>
-        <translation>VISUALIZZA I PAGAMENTI</translation>
+        <translation>VISUALIZZA PAGAMENTI</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="201"/>
@@ -766,12 +766,12 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="210"/>
         <source>Upload Speed</source>
-        <translation>Velocità di Upload</translation>
+        <translation>Upload Velocità</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="301"/>
         <source>Download Speed</source>
-        <translation>Velocità di Download</translation>
+        <translation>Download Velocità</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="406"/>
@@ -843,7 +843,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="126"/>
         <source>Hidden RPC</source>
-        <translation>RPC nascosto</translation>
+        <translation>RPC Nascosto</translation>
     </message>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="159"/>
@@ -853,7 +853,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>Abilita "Hidden RPC" con NODO &gt; TOR &gt; Percorso Attraverso Tor, per rendere completamente anonimo il Monero Daemon.</translation>
+        <translation>Abilita RPC Nascosto con NODO &gt; TOR &gt; Percorso Attraverso Tor, per rendere completamente anonimo il Monero Daemon.</translation>
     </message>
 </context>
 <context>
@@ -1228,7 +1228,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="60"/>
         <source>Argentine Peso</source>
-        <translation>Peso argentino</translation>
+        <translation>Peso Argentino</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="61"/>
@@ -1248,7 +1248,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="64"/>
         <source>Bahraini Dinar</source>
-        <translation>Dinar bahreinita</translation>
+        <translation>Dinar Bahreinita</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="65"/>
@@ -1273,7 +1273,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="69"/>
         <source>Chilean Peso</source>
-        <translation>Peso cileno</translation>
+        <translation>Peso Cileno</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="70"/>
@@ -1338,12 +1338,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="82"/>
         <source>Japanese Yen</source>
-        <translation>Yen giapponese</translation>
+        <translation>Yen Giapponese</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="83"/>
         <source>South Korean Won</source>
-        <translation>Won sudcoreano</translation>
+        <translation>Won Sudcoreano</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="84"/>
@@ -1363,7 +1363,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="87"/>
         <source>Myanmar Kyat</source>
-        <translation>Kyat birmano</translation>
+        <translation>Kyat Birmano</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="88"/>
@@ -1373,17 +1373,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="89"/>
         <source>Malaysian Ringgit</source>
-        <translation>Ringgit malese</translation>
+        <translation>Ringgit Malese</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="90"/>
         <source>Nigerian Naira</source>
-        <translation>Naira nigeriana</translation>
+        <translation>Naira Nigeriana</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="91"/>
         <source>Norwegian Krone</source>
-        <translation>Corona norvegese</translation>
+        <translation>Corona Norvegese</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="92"/>
@@ -1398,17 +1398,17 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="94"/>
         <source>Pakistani Rupee</source>
-        <translation>Rupia pakistana</translation>
+        <translation>Rupia Pakistana</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="95"/>
         <source>Polish Zloty</source>
-        <translation>Zloty polacco</translation>
+        <translation>Zloty Polacco</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="96"/>
         <source>Russian Ruble</source>
-        <translation>Rublo russo</translation>
+        <translation>Rublo Russo</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="97"/>
@@ -1428,7 +1428,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="100"/>
         <source>Thai Baht</source>
-        <translation>Baht thailandese</translation>
+        <translation>Baht Thailandese</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="101"/>
@@ -1438,32 +1438,32 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="102"/>
         <source>New Taiwan Dollar</source>
-        <translation>Nuovo dollaro taiwanese</translation>
+        <translation>Nuovo Dollaro Taiwanese</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="103"/>
         <source>United States Dollar</source>
-        <translation>Dollaro statunitense</translation>
+        <translation>Dollaro Statunitense</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="104"/>
         <source>Ukrainian Hryvnia</source>
-        <translation>Grivna ucraina</translation>
+        <translation>Grivna Ucraina</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="105"/>
         <source>Venezuelan Bolívar</source>
-        <translation>Bolívar venezuelano</translation>
+        <translation>Bolívar Venezuelano</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="106"/>
         <source>Vietnamese Dong</source>
-        <translation>Dong vietnamita</translation>
+        <translation>Dong Vietnamita</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="107"/>
         <source>Silver Ounce</source>
-        <translation>Oncia d'argento</translation>
+        <translation>Oncia d'Argento</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="108"/>
@@ -1473,7 +1473,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="109"/>
         <source>South African Rand</source>
-        <translation>Rand sudafricano</translation>
+        <translation>Rand Sudafricano</translation>
     </message>
 </context>
 <context>
@@ -1748,12 +1748,12 @@ Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IM
     <message>
         <location filename="../qml/NodoMessages.qml" line="72"/>
         <source>Device Speed</source>
-        <translation>Velocità del Dispositivo</translation>
+        <translation>Dispositivo Velocità </translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="73"/>
         <source>Signal Strength</source>
-        <translation>Potenza del Segnale</translation>
+        <translation>Intensità del Segnale</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="74"/>
@@ -1829,17 +1829,17 @@ Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IM
     <message>
         <location filename="../qml/NodoMessages.qml" line="93"/>
         <source>Old password is incorrect!</source>
-        <translation>La vecchia password non è corretta!</translation>
+        <translation>Vecchia password non è corretta!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="122"/>
         <source>New PIN is set.</source>
-        <translation>Il nuovo PIN è stato impostato.</translation>
+        <translation>Nuovo PIN è stato impostato.</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="123"/>
         <source>Password does not meet requirements.</source>
-        <translation>La Password non soddisfa i requisiti.</translation>
+        <translation>Password non soddisfa i requisiti.</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="151"/>
@@ -1875,7 +1875,7 @@ Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IM
     <message>
         <location filename="../qml/NodoMessages.qml" line="113"/>
         <source>No Error</source>
-        <translation>Nessun errore</translation>
+        <translation>Nessun Errore</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="114"/>
@@ -1925,7 +1925,7 @@ Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IM
     <message>
         <location filename="../qml/NodoMessages.qml" line="137"/>
         <source>No Internet</source>
-        <translation>Nessuna connessione a Internet</translation>
+        <translation>Nessun Internet</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="138"/>
@@ -2330,7 +2330,7 @@ Può essere modificato in un secondo momento da DISPOSITIVO &gt; SISTEMA &gt; IM
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
         <translation>Spegnimento tra 5 secondi.
-Rilasciare per annullare.</translation>
+Rilasciare per Annullare.</translation>
     </message>
 </context>
 </TS>
