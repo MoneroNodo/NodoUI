@@ -58,7 +58,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Classic</source>
-        <translation>Analoginen Kello, Klassinen Malli</translation>
+        <translation>Klassinen Analoginen Kello</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -74,7 +74,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Display Off</source>
-        <translation>Näyttö POIS päältä</translation>
+        <translation>Näyttö Päältä</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -87,12 +87,12 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="270"/>
         <source>Start after</source>
-        <translation>ALOITA sen jälkeen, kun</translation>
+        <translation>Aloita sen jälkeen, kun</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="289"/>
         <source>minutes</source>
-        <translation>Minutit</translation>
+        <translation>minuuttia</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="314"/>
@@ -107,7 +107,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="380"/>
         <source>24-Hour Time</source>
-        <translation>24 TUNNIN KELLONAIKA</translation>
+        <translation>24-Tunnin Kellonaika</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
@@ -160,7 +160,7 @@
     <message>
         <location filename="../qml/DeviceLogsScreen.qml" line="64"/>
         <source>KERNEL</source>
-        <translation>Ydin</translation>
+        <translation>YDIN</translation>
     </message>
 </context>
 <context>
@@ -196,7 +196,7 @@
     <message>
         <location filename="../qml/DevicePinScreen.qml" line="29"/>
         <source>PIN SETTINGS</source>
-        <translation>PIN-ASETUKSET</translation>
+        <translation>PIN ASETUKSET</translation>
     </message>
 </context>
 <context>
@@ -219,7 +219,7 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="292"/>
         <source>Confirm with PIN to change the password</source>
-        <translation>Vahvista salasanan vaihto PIN-koodilla</translation>
+        <translation>Vahvista salasanan vaihto PIN</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="226"/>
@@ -242,7 +242,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="28"/>
         <source>PIN SETTINGS</source>
-        <translation>PIN-ASETUKSET</translation>
+        <translation>PIN ASETUKSET</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="46"/>
@@ -252,7 +252,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
         <source>ADMIN &amp; SSH</source>
-        <translation>Ylläpitäjä &amp; SSH</translation>
+        <translation>YLLÄPITÄJÄ &amp; SSH</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="72"/>
@@ -298,7 +298,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="255"/>
         <source>Attempt to recover filesystem</source>
-        <translation>Yritä Palauttaa Tiedostojärjestelmä</translation>
+        <translation>Yritä palauttaa tiedostojärjestelmä</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="267"/>
@@ -313,12 +313,12 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="343"/>
         <source>Reset all settings to Factory defaults.</source>
-        <translation>Palauta kaikki Asetukset Tehdasasetuksiin.</translation>
+        <translation>Palauta kaikki asetukset tehdasasetuksiin.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
-        <translation>Poista Ja Synkronoi Lohkoketju Uudelleen</translation>
+        <translation>Poista ja synkronoi lohkoketju uudelleen</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
@@ -367,17 +367,17 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
         <source>MoneroPay</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
         <source>Linux System</source>
-        <translation>Linux-järjestelmä</translation>
+        <translation>Linux-Järjestelmä</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="263"/>
         <source>Updates will still run for Monero, LWS and MoneroPay.</source>
-        <translation>Päivitykset jatkuvat edelleen Monerolle, LWS:lle ja MoneroPaylle.</translation>
+        <translation>Päivitykset jatkuvat edelleen Monerolle, LWS ja MoneroPaylle.</translation>
     </message>
 </context>
 <context>
@@ -416,7 +416,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="78"/>
         <source>LIGHT WALLET SERVER ADDRESS</source>
-        <translation>LIGHT WALLET -PALVELIMEN OSOITE</translation>
+        <translation>KEVYEN LOMPAKON PALVELINOSOITE</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="97"/>
@@ -454,7 +454,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="224"/>
         <source>Private View Key</source>
-        <translation>Yksityiskatselun Avain</translation>
+        <translation>Yksityinen Näytä Avain</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="265"/>
@@ -552,7 +552,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="89"/>
         <source>Not Received</source>
-        <translation>Ei vastaanotettu</translation>
+        <translation>Ei Vastaanotettu</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="92"/>
@@ -572,7 +572,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="203"/>
         <source>VIEW QR</source>
-        <translation>KATSO QR-KOODI</translation>
+        <translation>KATSO QR</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="215"/>
@@ -692,7 +692,7 @@
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="172"/>
         <source>Block Confirmations</source>
-        <translation>Lohkon vahvistukset</translation>
+        <translation>Lohkon Vahvistukset</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="207"/>
@@ -710,7 +710,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="120"/>
         <source>MONEROPAY DEPOSIT ADDRESS</source>
-        <translation>MoneroPay-TALLETUSOSOITE</translation>
+        <translation>MONEROPAY-TALLETUSOSOITE</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="132"/>
@@ -743,7 +743,7 @@
     <message>
         <location filename="../qml/NewsMainScreen.qml" line="56"/>
         <source>No feeds available</source>
-        <translation>Syötteitä Ei Saatavilla</translation>
+        <translation>Syötteitä ei saatavilla</translation>
     </message>
 </context>
 <context>
@@ -782,7 +782,7 @@
         <location filename="../qml/NodeBandwidthScreen.qml" line="252"/>
         <location filename="../qml/NodeBandwidthScreen.qml" line="343"/>
         <source>Unlimited</source>
-        <translation>RAJOITTMATON</translation>
+        <translation>Rajoittamaton</translation>
     </message>
 </context>
 <context>
@@ -805,7 +805,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="133"/>
         <source>DNS Banlist</source>
-        <translation>DNS-estolista</translation>
+        <translation>DNS-Estolista</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="145"/>
@@ -834,7 +834,8 @@ https://github.com/monero-project/meta/issues/1124</source>
 
 IP-osoitteiden estäminen oletusarvoisesti on teknisesti mahdollista, mutta se loisi ennakkotapauksen, jossa IP-osoitteita estetään päätöksentekoprosessin kautta, joka ei ole hajautettu. MRL on päättänyt pyytää solmujen ylläpitäjiä estämään nämä IP-osoitteet vapaaehtoisesti sen sijaan, että se tapahtuisi oletusarvoisesti. Suosittelemme ottamaan kaikki estolistat käyttöön, kunnes löydetään pysyvämpi ratkaisu.
 
-Lisätietoja tästä asiasta ja usein kysyttyjä kysymyksiä löytyy Moneron virallisesta repositoriosta: https://github.com/monero-project/meta/issues/1124</translation>
+Lisätietoja tästä asiasta ja usein kysyttyjä kysymyksiä löytyy Moneron virallisesta repositoriosta:
+https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -852,7 +853,7 @@ Lisätietoja tästä asiasta ja usein kysyttyjä kysymyksiä löytyy Moneron vir
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>Ota piilotettu RPC käyttöön valitsemalla NODE &gt; TOR &gt; Reititä kaikki Torin kautta, jotta Monero Daemonista tulee täysin anonyymi.</translation>
+        <translation>Ota Piilotettu RPC käyttöön valitsemalla NODE &gt; TOR &gt; Reititä kaikki Torin kautta, jotta Monero Daemonista tulee täysin anonyymi.</translation>
     </message>
 </context>
 <context>
@@ -870,7 +871,7 @@ Lisätietoja tästä asiasta ja usein kysyttyjä kysymyksiä löytyy Moneron vir
     <message>
         <location filename="../qml/NodeI2PScreen.qml" line="155"/>
         <source>I2P b32 Address</source>
-        <translation>I2P b32 -osoite</translation>
+        <translation>I2P b32 Osoite</translation>
     </message>
 </context>
 <context>
@@ -916,7 +917,7 @@ Lisätietoja tästä asiasta ja usein kysyttyjä kysymyksiä löytyy Moneron vir
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
         <source>Require wallets to enter a username and password.</source>
-        <translation>Vaadi lompakoiden syöttämään Käyttäjätunnus ja Salasana.</translation>
+        <translation>Vaadi lompakoiden syöttämään käyttäjätunnus ja salasana.</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="146"/>
@@ -949,7 +950,7 @@ Lisätietoja tästä asiasta ja usein kysyttyjä kysymyksiä löytyy Moneron vir
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="156"/>
         <source>Route All Through Tor</source>
-        <translation>Reitti Torin läpi</translation>
+        <translation>Reitti Torin Läpi</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
@@ -959,7 +960,7 @@ Lisätietoja tästä asiasta ja usein kysyttyjä kysymyksiä löytyy Moneron vir
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="204"/>
         <source>Onion Address</source>
-        <translation>Onion-osoite</translation>
+        <translation>Onion Osoite</translation>
     </message>
 </context>
 <context>
@@ -1232,7 +1233,7 @@ Lisätietoja tästä asiasta ja usein kysyttyjä kysymyksiä löytyy Moneron vir
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="61"/>
         <source>Australian Dollar</source>
-        <translation>Australian dollari</translation>
+        <translation>Australian Dollari</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="62"/>
@@ -1252,7 +1253,7 @@ Lisätietoja tästä asiasta ja usein kysyttyjä kysymyksiä löytyy Moneron vir
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="65"/>
         <source>Brazilian Real</source>
-        <translation>Brasilian real</translation>
+        <translation>Brasilian Real</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="66"/>
@@ -1262,7 +1263,7 @@ Lisätietoja tästä asiasta ja usein kysyttyjä kysymyksiä löytyy Moneron vir
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="67"/>
         <source>Canadian Dollar</source>
-        <translation>Kanadan dollari</translation>
+        <translation>Kanadan Dollari</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="68"/>
@@ -1277,7 +1278,7 @@ Lisätietoja tästä asiasta ja usein kysyttyjä kysymyksiä löytyy Moneron vir
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="70"/>
         <source>Chinese Yuan</source>
-        <translation>Kiinan juan</translation>
+        <translation>Kiinan Juan</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="71"/>
@@ -1302,17 +1303,17 @@ Lisätietoja tästä asiasta ja usein kysyttyjä kysymyksiä löytyy Moneron vir
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="75"/>
         <source>British Pound Sterling</source>
-        <translation>Ison-Britannian punta</translation>
+        <translation>Ison-Britannian Punta</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="76"/>
         <source>Georgian Lari</source>
-        <translation>Georgian lari</translation>
+        <translation>Georgian Lari</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="77"/>
         <source>Hong Kong Dollar</source>
-        <translation>Hongkongin dollari</translation>
+        <translation>Hongkongin Dollari</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="78"/>
@@ -1337,7 +1338,7 @@ Lisätietoja tästä asiasta ja usein kysyttyjä kysymyksiä löytyy Moneron vir
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="82"/>
         <source>Japanese Yen</source>
-        <translation>Japanin jeni</translation>
+        <translation>Japanin Jeni</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="83"/>
@@ -1362,7 +1363,7 @@ Lisätietoja tästä asiasta ja usein kysyttyjä kysymyksiä löytyy Moneron vir
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="87"/>
         <source>Myanmar Kyat</source>
-        <translation>Myanmarin kyat</translation>
+        <translation>Myanmarin Kyat</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="88"/>
@@ -1377,7 +1378,7 @@ Lisätietoja tästä asiasta ja usein kysyttyjä kysymyksiä löytyy Moneron vir
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="90"/>
         <source>Nigerian Naira</source>
-        <translation>Nigerian naira</translation>
+        <translation>Nigerian Naira</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="91"/>
@@ -1387,7 +1388,7 @@ Lisätietoja tästä asiasta ja usein kysyttyjä kysymyksiä löytyy Moneron vir
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="92"/>
         <source>New Zealand Dollar</source>
-        <translation>Uuden-Seelannin dollari</translation>
+        <translation>Uuden-Seelannin Dollari</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="93"/>
@@ -1407,12 +1408,12 @@ Lisätietoja tästä asiasta ja usein kysyttyjä kysymyksiä löytyy Moneron vir
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="96"/>
         <source>Russian Ruble</source>
-        <translation>Venäjän rupla</translation>
+        <translation>Venäjän Rupla</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="97"/>
         <source>Saudi Riyal</source>
-        <translation>Saudi-riyal</translation>
+        <translation>Saudi Riyal</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="98"/>
@@ -1422,42 +1423,42 @@ Lisätietoja tästä asiasta ja usein kysyttyjä kysymyksiä löytyy Moneron vir
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="99"/>
         <source>Singapore Dollar</source>
-        <translation>Singaporen dollari</translation>
+        <translation>Singaporen Dollari</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="100"/>
         <source>Thai Baht</source>
-        <translation>Thaimaan baht</translation>
+        <translation>Thaimaan Baht</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="101"/>
         <source>Turkish Lira</source>
-        <translation>Turkin liira</translation>
+        <translation>Turkin Liira</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="102"/>
         <source>New Taiwan Dollar</source>
-        <translation>Uusi Taiwanin dollari</translation>
+        <translation>Uusi Taiwanin Dollari</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="103"/>
         <source>United States Dollar</source>
-        <translation>Yhdysvaltain dollari</translation>
+        <translation>Yhdysvaltain Dollari</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="104"/>
         <source>Ukrainian Hryvnia</source>
-        <translation>Ukrainan hryvnia</translation>
+        <translation>Ukrainan Hryvnia</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="105"/>
         <source>Venezuelan Bolívar</source>
-        <translation>Venezuelan bolívar</translation>
+        <translation>Venezuelan Bolívar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="106"/>
         <source>Vietnamese Dong</source>
-        <translation>Vietnamin dong</translation>
+        <translation>Vietnamin Dong</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="107"/>
@@ -1487,7 +1488,9 @@ Lisätietoja tästä asiasta ja usein kysyttyjä kysymyksiä löytyy Moneron vir
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>Määritä Järjestelmänvalvojan Salasana. Järjestelmänvalvojan Salasanan on oltava vähintään 8 merkkiä pitkä, ja sen on sisällettävä isoja ja pieniä kirjaimia, numeroita sekä erikoismerkkiä. Järjestelmänvalvojan Salasanaa käytetään muodostettaessa etäyhteys Nodoon SSH:n kautta. Sen voi muuttaa myöhemmin kohdassa LAITE &gt; JÄRJESTELMÄ &gt; JÄRJESTELMÄNVALVOJA &amp; SSH.</translation>
+        <translation>Määritä Järjestelmänvalvojan Salasana. Järjestelmänvalvojan Salasanan on oltava vähintään 8 merkkiä pitkä, ja sen on sisällettävä isoja ja pieniä kirjaimia, numeroita sekä erikoismerkkiä.
+        
+Järjestelmänvalvojan Salasanaa käytetään muodostettaessa etäyhteys Nodoon SSH:n kautta. Sen voi muuttaa myöhemmin kohdassa LAITE &gt; JÄRJESTELMÄ &gt; JÄRJESTELMÄNVALVOJA &amp; SSH.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
@@ -1510,7 +1513,7 @@ The Admin Password is used to connect to Nodo remotely via SSH. It can be change
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="54"/>
         <source>Boog900, gui.xmr.pm, DNS Banlist</source>
-        <translation>Boog900, gui.xmr.pm, DNS-estolista</translation>
+        <translation>Boog900, gui.xmr.pm, DNS-Estolista</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="66"/>
@@ -1529,7 +1532,8 @@ https://github.com/monero-project/meta/issues/1124</source>
 
 IP-osoitteiden estäminen oletusarvoisesti on teknisesti mahdollista, mutta se loisi ennakkotapauksen, jossa IP-osoitteita estetään päätöksentekoprosessin kautta, joka ei ole hajautettu. MRL on päättänyt pyytää solmujen ylläpitäjiä estämään nämä IP-osoitteet vapaaehtoisesti sen sijaan, että se tapahtuisi oletusarvoisesti. Suosittelemme ottamaan kaikki estolistat käyttöön, kunnes pysyvämpi ratkaisu löytyy.
 
-Lisätietoja tästä asiasta ja usein kysyttyjä kysymyksiä löytyy Moneron virallisesta repositoriosta: https://github.com/monero-project/meta/issues/1124</translation>
+Lisätietoja tästä asiasta ja usein kysyttyjä kysymyksiä löytyy Moneron virallisesta repositoriosta:
+https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -1539,7 +1543,9 @@ Lisätietoja tästä asiasta ja usein kysyttyjä kysymyksiä löytyy Moneron vir
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>Määritä 6-numeroinen lukituskoodi. Lukituskoodia käytetään laitteen lukituksen avaamiseen. Sitä voi muuttaa myöhemmin kohdassa LAITE &gt; JÄRJESTELMÄ &gt; PIN-ASETUKSET.</translation>
+        <translation>Määritä 6-numeroinen lukituskoodi. Lukituskoodia käytetään laitteen lukituksen avaamiseen.
+        
+Sitä voi muuttaa myöhemmin kohdassa LAITE &gt; JÄRJESTELMÄ &gt; PIN-ASETUKSET.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
@@ -1549,7 +1555,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="105"/>
         <source>Re-enter Lock PIN</source>
-        <translation>Syötä lukituskoodi uudelleen</translation>
+        <translation>Syötä Lukituskoodi Uudelleen</translation>
     </message>
 </context>
 <context>
@@ -1593,7 +1599,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="66"/>
         <source>Lock with PIN</source>
-        <translation>Lukitus PIN-koodilla</translation>
+        <translation>Lukitus PIN</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="109"/>
@@ -1603,7 +1609,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="138"/>
         <source>minutes</source>
-        <translation>Minutit</translation>
+        <translation>minutit</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="158"/>
@@ -1623,7 +1629,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="194"/>
         <source>Re-enter New PIN</source>
-        <translation>Syötä Uusi PIN-koodi uudelleen</translation>
+        <translation>Syötä Uusi PIN Uudelleen</translation>
     </message>
 </context>
 <context>
@@ -1631,7 +1637,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="73"/>
         <source>Incorrect PIN</source>
-        <translation>Virheellinen PIN-koodi</translation>
+        <translation>Virheellinen PIN</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="27"/>
@@ -1706,7 +1712,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="65"/>
         <source>Ethernet Name</source>
-        <translation>Ethernet-nimi</translation>
+        <translation>Ethernet-Nimi</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="66"/>
@@ -1727,7 +1733,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="69"/>
         <source>Subnet Mask</source>
-        <translation>Aliverkon peite</translation>
+        <translation>Aliverkon Peite</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="70"/>
@@ -1772,7 +1778,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="78"/>
         <source>Available Networks</source>
-        <translation>Käytettävissä olevat Verkot</translation>
+        <translation>Käytettävissä Olevat Verkot</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="79"/>
@@ -1838,7 +1844,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="151"/>
         <source>Starting</source>
-        <translation>ALOITUS</translation>
+        <translation>Aloitus</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="152"/>
@@ -1859,7 +1865,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="91"/>
         <source>Blockchain storage not found!</source>
-        <translation>Blockchain-tallennustilaa Ei Löydy!</translation>
+        <translation>Blockchain-tallennustilaa ei löydy!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="92"/>
@@ -1869,7 +1875,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="113"/>
         <source>No Error</source>
-        <translation>Ei virhettä</translation>
+        <translation>Ei Virhettä</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="114"/>
@@ -1904,7 +1910,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="124"/>
         <source>Passwords do not match.</source>
-        <translation>Salasanat EIVÄT TÄSMÄÄ.</translation>
+        <translation>Salasanat eivät täsmää.</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="135"/>
@@ -1934,7 +1940,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="150"/>
         <source>Inactive</source>
-        <translation>Ei aktiivinen</translation>
+        <translation>Ei Aktiivinen</translation>
     </message>
 </context>
 <context>
@@ -2052,7 +2058,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>
         <source>MoneroPay</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="102"/>
@@ -2062,7 +2068,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="107"/>
         <source>SYNCHRONIZED (100%)</source>
-        <translation>SYNKRONOITU (100 %)</translation>
+        <translation>SYNKRONOITU (100%)</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="111"/>
@@ -2109,7 +2115,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="5"/>
         <source>(UTC +00:00) Coordinated Universal Time (UTC)</source>
-        <translation>(UTC +00:00) Yhtenäistetty Maailmanaika (UTC)</translation>
+        <translation>(UTC +00:00) Koordinoitu Yleisaika (UTC)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="6"/>
@@ -2119,7 +2125,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="7"/>
         <source>(UTC +01:00) Central European Time (CET)</source>
-        <translation>(UTC +01:00) Keski-Euroopan aika (CET)</translation>
+        <translation>(UTC +01:00) Keski-Euroopan Aika (CET)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="8"/>
@@ -2144,7 +2150,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="12"/>
         <source>(UTC +04:30) Afghanistan Time (AFT)</source>
-        <translation>(UTC +04:30) Afganistanin aika (AFT)</translation>
+        <translation>(UTC +04:30) Afganistanin Aika (AFT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="13"/>
@@ -2154,27 +2160,27 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="14"/>
         <source>(UTC +05:30) Indian Standard Time (IST)</source>
-        <translation>(UTC +05:30) Intian vakiotaika (IST)</translation>
+        <translation>(UTC +05:30) Intian Vakiotaika (IST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="15"/>
         <source>(UTC +05:45) Nepal Time (NPT)</source>
-        <translation>(UTC +05:45) Nepalin aika (NPT)</translation>
+        <translation>(UTC +05:45) Nepalin Aika (NPT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="16"/>
         <source>(UTC +06:00) Bangladesh Standard Time (BST)</source>
-        <translation>(UTC +06:00) Bangladeshin normaaliaika (BST)</translation>
+        <translation>(UTC +06:00) Bangladeshin Normaaliaika (BST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="17"/>
         <source>(UTC +06:30) Myanmar Time (MMT)</source>
-        <translation>(UTC +06:30) Myanmarin aika (MMT)</translation>
+        <translation>(UTC +06:30) Myanmarin Aika (MMT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="18"/>
         <source>(UTC +07:00) Indochina Time (ICT)</source>
-        <translation>(UTC +07:00) Indokiinan aika (ICT)</translation>
+        <translation>(UTC +07:00) Indokiinan Aika (ICT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="19"/>
@@ -2204,17 +2210,17 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="24"/>
         <source>(UTC +10:30) Lord Howe Standard Time (LHST)</source>
-        <translation>(UTC +10:30) Lord Howe Standard Time (LHST)</translation>
+        <translation>(UTC +10:30) Lord Howen Normaaliaika (LHST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="25"/>
         <source>(UTC +11:00) Solomon Islands Time (SBT)</source>
-        <translation>(UTC +11:00) Salomonsaarten aika (SBT)</translation>
+        <translation>(UTC +11:00) Salomonsaarten Aika (SBT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="26"/>
         <source>(UTC +11:30) Norfolk Time (NFT)</source>
-        <translation>(UTC +11:30) Norfolk Time (NFT)</translation>
+        <translation>(UTC +11:30) Norfolkin Aika (NFT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="27"/>
@@ -2234,17 +2240,17 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="30"/>
         <source>(UTC +14:00) Line Islands Time (LINT)</source>
-        <translation>(UTC +14:00) Line-saarten aika (LINT)</translation>
+        <translation>(UTC +14:00) Line-saarten Aika (LINT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="31"/>
         <source>(UTC -01:00) Azores Time (AZOT)</source>
-        <translation>(UTC -01:00) Azorien aika (AZOT)</translation>
+        <translation>(UTC -01:00) Azorien Aika (AZOT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="32"/>
         <source>(UTC -02:00) Fernando de Noronha Time (FNT)</source>
-        <translation>(UTC -02:00) Fernando de Noronhan aika (FNT)</translation>
+        <translation>(UTC -02:00) Fernando de Noronhan Aika (FNT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="33"/>
@@ -2279,7 +2285,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="39"/>
         <source>(UTC -07:00) Mountain Standard Time (MST)</source>
-        <translation>(UTC -07:00) Mountain Standard Time (MST)</translation>
+        <translation>(UTC -07:00) Vuoristoalueen Normaaliaika (MST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="40"/>
@@ -2304,12 +2310,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="44"/>
         <source>(UTC -12:00) Baker Island Time (BIT)</source>
-        <translation>(UTC -12:00) Baker Island Time (BIT)</translation>
+        <translation>(UTC -12:00) Bakerinsaaren Aika (BIT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="45"/>
         <source>(UTC -13:00) Niue Time (NUT)</source>
-        <translation>(UTC -13:00) Niuen aika (NUT)</translation>
+        <translation>(UTC -13:00) Niuen Aika (NUT)</translation>
     </message>
 </context>
 <context>
@@ -2323,7 +2329,8 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>Sammutus alkaa 5 sekunnin kuluttua. Vapauta peruuttaaksesi.</translation>
+        <translation>Sammutus alkaa 5 sekunnin kuluttua.
+Vapauta peruuttaaksesi.</translation>
     </message>
 </context>
 </TS>
