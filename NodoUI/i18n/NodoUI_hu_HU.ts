@@ -11,7 +11,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="73"/>
         <source>Night Mode</source>
-        <translation>Éjszakai mód</translation>
+        <translation>Éjszakai Mód</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="209"/>
@@ -29,7 +29,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="105"/>
         <source>Flip Display</source>
-        <translation>Flip kijelző</translation>
+        <translation>Flip Kijelző</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="175"/>
@@ -50,7 +50,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="444"/>
         <source>Price Ticker</source>
-        <translation>Árfolyam-kijelző</translation>
+        <translation>Árfolyam-Kijelző</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -92,7 +92,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="289"/>
         <source>minutes</source>
-        <translation>Jegyzőkönyv</translation>
+        <translation>jegyzőkönyv</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="314"/>
@@ -107,7 +107,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="380"/>
         <source>24-Hour Time</source>
-        <translation>24 ÓRÁS IDŐSZÁMÍTÁS</translation>
+        <translation>24-Órás Idő</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
@@ -219,7 +219,7 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="292"/>
         <source>Confirm with PIN to change the password</source>
-        <translation>A jelszó megváltoztatásához erősítse meg a PIN-kóddal</translation>
+        <translation>A jelszó megváltoztatásához erősítse meg a PIN</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="226"/>
@@ -229,7 +229,7 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="265"/>
         <source>Re-enter New Password</source>
-        <translation>Írja be újra az új jelszót</translation>
+        <translation>Írja be újra az Új Jelszót</translation>
     </message>
 </context>
 <context>
@@ -247,7 +247,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="46"/>
         <source>Change PIN and toggle device lock PIN</source>
-        <translation>PIN-kód módosítása és az eszközzár PIN-kódjának be- és kikapcsolása</translation>
+        <translation>PIN-kód módosítása és az eszközzár PIN be- és kikapcsolása</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
@@ -367,7 +367,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
         <source>MoneroPay</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
@@ -416,7 +416,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="78"/>
         <source>LIGHT WALLET SERVER ADDRESS</source>
-        <translation>LIGHT WALLET szervercím</translation>
+        <translation>LIGHT WALLET SZERVERCÍM</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="97"/>
@@ -552,7 +552,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="89"/>
         <source>Not Received</source>
-        <translation>Nem érkezett meg</translation>
+        <translation>Nem Érkezett Meg</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="92"/>
@@ -572,7 +572,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="203"/>
         <source>VIEW QR</source>
-        <translation>QR-KÓD MEGTEKINTÉSE</translation>
+        <translation>QR MEGTEKINTÉSE</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="215"/>
@@ -587,7 +587,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="160"/>
         <source>Transaction ID</source>
-        <translation>Tranzakciós Azonosító</translation>
+        <translation>Tranzakciós ID</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="180"/>
@@ -658,7 +658,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="201"/>
         <source>Transaction ID</source>
-        <translation>Tranzakciós Azonosító</translation>
+        <translation>Tranzakciós ID</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="88"/>
@@ -692,12 +692,12 @@
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="172"/>
         <source>Block Confirmations</source>
-        <translation>Blokk-megerősítések</translation>
+        <translation>Blokk-Megerősítések</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="207"/>
         <source>0 Confirmations</source>
-        <translation>0 visszaigazolás</translation>
+        <translation>0 Visszaigazolás</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="227"/>
@@ -805,7 +805,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="133"/>
         <source>DNS Banlist</source>
-        <translation>DNS Tilalmi lista</translation>
+        <translation>DNS Tilalmi Lista</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="145"/>
@@ -834,7 +834,8 @@ https://github.com/monero-project/meta/issues/1124</source>
 
 Az IP-címek alapértelmezett letiltása technikailag lehetséges, de ez precedenst teremtene az IP-címek decentralizált döntéshozatali folyamaton kívüli letiltására. Az MRL úgy döntött, hogy a csomópont-üzemeltetőket arra kéri, hogy ezeket az IP-címeket ne alapértelmezés szerint, hanem önkéntesen tiltsák le. Javasoljuk, hogy minden tiltólistát engedélyezzenek, amíg tartósabb megoldás nem születik.
 
-További információk erről a kérdésről és a gyakran feltett kérdések a Monero hivatalos repo-jában találhatók: https://github.com/monero-project/meta/issues/1124</translation>
+További információk erről a kérdésről és a gyakran feltett kérdések a Monero hivatalos repo-jában találhatók:
+https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -852,7 +853,7 @@ További információk erről a kérdésről és a gyakran feltett kérdések a 
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>Engedélyezze a rejtett RPC-t a „NODO &gt; TOR &gt; Minden forgalom átirányítása a Toron keresztül” beállítással, hogy a Monero Daemon teljes mértékben névtelen legyen.</translation>
+        <translation>Engedélyezze a Rejtett RPC-t a NODO &gt; TOR &gt; Útvonal Összes Keresztül Tor beállítással, hogy a Monero Daemon teljes mértékben névtelen legyen.</translation>
     </message>
 </context>
 <context>
@@ -870,7 +871,7 @@ További információk erről a kérdésről és a gyakran feltett kérdések a 
     <message>
         <location filename="../qml/NodeI2PScreen.qml" line="155"/>
         <source>I2P b32 Address</source>
-        <translation>I2P b32 cím</translation>
+        <translation>I2P b32 Cím</translation>
     </message>
 </context>
 <context>
@@ -949,7 +950,7 @@ További információk erről a kérdésről és a gyakran feltett kérdések a 
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="156"/>
         <source>Route All Through Tor</source>
-        <translation>ÚTVONAL A TORON KRISTÁLY</translation>
+        <translation>Útvonal Összes Keresztül Tor</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
@@ -959,7 +960,7 @@ További információk erről a kérdésről és a gyakran feltett kérdések a 
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="204"/>
         <source>Onion Address</source>
-        <translation>Onion-cím</translation>
+        <translation>Onion-Cím</translation>
     </message>
 </context>
 <context>
@@ -1227,12 +1228,12 @@ További információk erről a kérdésről és a gyakran feltett kérdések a 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="60"/>
         <source>Argentine Peso</source>
-        <translation>argentin peso</translation>
+        <translation>Argentin Peso</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="61"/>
         <source>Australian Dollar</source>
-        <translation>Ausztrál dollár</translation>
+        <translation>Ausztrál Dollár</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="62"/>
@@ -1247,12 +1248,12 @@ További információk erről a kérdésről és a gyakran feltett kérdések a 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="64"/>
         <source>Bahraini Dinar</source>
-        <translation>Bahreini dinár</translation>
+        <translation>Bahreini Dinár</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="65"/>
         <source>Brazilian Real</source>
-        <translation>Brazil real</translation>
+        <translation>Brazil Real</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="66"/>
@@ -1262,12 +1263,12 @@ További információk erről a kérdésről és a gyakran feltett kérdések a 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="67"/>
         <source>Canadian Dollar</source>
-        <translation>Kanadai dollár</translation>
+        <translation>Kanadai Dollár</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="68"/>
         <source>Swiss Franc</source>
-        <translation>Svájci frank</translation>
+        <translation>Svájci Frank</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="69"/>
@@ -1277,7 +1278,7 @@ További információk erről a kérdésről és a gyakran feltett kérdések a 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="70"/>
         <source>Chinese Yuan</source>
-        <translation>Kínai jüan</translation>
+        <translation>Kínai Jüan</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="71"/>
@@ -1297,12 +1298,12 @@ További információk erről a kérdésről és a gyakran feltett kérdések a 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="74"/>
         <source>Euro</source>
-        <translation>EURÓ</translation>
+        <translation>Euro</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="75"/>
         <source>British Pound Sterling</source>
-        <translation>brit betűtípus</translation>
+        <translation>Brit Betűtípus</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="76"/>
@@ -1312,7 +1313,7 @@ További információk erről a kérdésről és a gyakran feltett kérdések a 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="77"/>
         <source>Hong Kong Dollar</source>
-        <translation>Hongkongi dollár</translation>
+        <translation>Hongkongi Dollár</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="78"/>
@@ -1342,12 +1343,12 @@ További információk erről a kérdésről és a gyakran feltett kérdések a 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="83"/>
         <source>South Korean Won</source>
-        <translation>Dél-koreai Won</translation>
+        <translation>Dél-Doreai Won</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="84"/>
         <source>Kuwaiti Dinar</source>
-        <translation>Kuwaiti dinár</translation>
+        <translation>Kuwaiti Dinár</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="85"/>
@@ -1362,7 +1363,7 @@ További információk erről a kérdésről és a gyakran feltett kérdések a 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="87"/>
         <source>Myanmar Kyat</source>
-        <translation>Mianmari kyat</translation>
+        <translation>Mianmari Kyat</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="88"/>
@@ -1392,7 +1393,7 @@ További információk erről a kérdésről és a gyakran feltett kérdések a 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="93"/>
         <source>Philippine Peso</source>
-        <translation>Fülöp-szigeteki Peso</translation>
+        <translation>Fülöp-Szigeteki Peso</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="94"/>
@@ -1422,12 +1423,12 @@ További információk erről a kérdésről és a gyakran feltett kérdések a 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="99"/>
         <source>Singapore Dollar</source>
-        <translation>Szingapúri dollár</translation>
+        <translation>Szingapúri Dollár</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="100"/>
         <source>Thai Baht</source>
-        <translation>Thai baht</translation>
+        <translation>Thai Baht</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="101"/>
@@ -1442,7 +1443,7 @@ További információk erről a kérdésről és a gyakran feltett kérdések a 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="103"/>
         <source>United States Dollar</source>
-        <translation>Amerikai dollár</translation>
+        <translation>Amerikai Dollár</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="104"/>
@@ -1452,17 +1453,17 @@ További információk erről a kérdésről és a gyakran feltett kérdések a 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="105"/>
         <source>Venezuelan Bolívar</source>
-        <translation>venezuelai bolívar</translation>
+        <translation>venezuelai Bolívar</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="106"/>
         <source>Vietnamese Dong</source>
-        <translation>Vietnámi dong</translation>
+        <translation>Vietnámi Dong</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="107"/>
         <source>Silver Ounce</source>
-        <translation>EZÜST UNCIA</translation>
+        <translation>Ezüstuncia</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="108"/>
@@ -1472,7 +1473,7 @@ További információk erről a kérdésről és a gyakran feltett kérdések a 
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="109"/>
         <source>South African Rand</source>
-        <translation>Dél-afrikai Rand</translation>
+        <translation>Dél-Afrikai Rand</translation>
     </message>
 </context>
 <context>
@@ -1487,7 +1488,9 @@ További információk erről a kérdésről és a gyakran feltett kérdések a 
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>Kérjük, állítsa be az Admin Jelszavát. Az Admin Jelszónak legalább 8 karakterből kell állnia, és tartalmaznia kell nagy- és kisbetűket, számot, valamint egy speciális karaktert. Az Admin Jelszót a Nodo-hoz való távoli SSH-kapcsolat létrehozásához használják. Később a DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH menüpontban módosítható.</translation>
+        <translation>Kérjük, állítsa be az Admin Jelszavát. Az Admin Jelszónak legalább 8 karakterből kell állnia, és tartalmaznia kell nagy- és kisbetűket, számot, valamint egy speciális karaktert.
+        
+Az Admin Jelszót a Nodo-hoz való távoli SSH-kapcsolat létrehozásához használják. Később a ESZKÖZ &gt; RENDSZER &gt; ADMIN ÉS SSH menüpontban módosítható.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
@@ -1497,7 +1500,7 @@ The Admin Password is used to connect to Nodo remotely via SSH. It can be change
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="207"/>
         <source>Re-enter Admin Password</source>
-        <translation>Adja meg újra az Admin jelszót</translation>
+        <translation>Adja meg újra az Rendszergazdai Jelszót</translation>
     </message>
 </context>
 <context>
@@ -1505,12 +1508,12 @@ The Admin Password is used to connect to Nodo remotely via SSH. It can be change
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="31"/>
         <source>Enable All Banlists</source>
-        <translation>MINDEN TILTÓLISTA ENGEDÉLYEZÉSE</translation>
+        <translation>Engedélyezés Összes Tiltólisták</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="54"/>
         <source>Boog900, gui.xmr.pm, DNS Banlist</source>
-        <translation>Boog900, gui.xmr.pm, DNS-tilalmi lista</translation>
+        <translation>Boog900, gui.xmr.pm, DNS Tilalmi Lista</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="66"/>
@@ -1529,7 +1532,8 @@ https://github.com/monero-project/meta/issues/1124</source>
 
 Az IP-címek alapértelmezett letiltása technikailag lehetséges, de ez precedenst teremtene az IP-címek decentralizált döntéshozatali folyamaton kívüli letiltására. Az MRL úgy döntött, hogy a csomópont-üzemeltetőket arra kéri, hogy ezeket az IP-címeket ne alapértelmezés szerint, hanem önkéntesen tiltsák le. Javasoljuk, hogy minden tiltólistát engedélyezzenek, amíg tartósabb megoldás nem születik.
 
-További információk erről a kérdésről és a gyakran feltett kérdések a Monero hivatalos repo-jában találhatók: https://github.com/monero-project/meta/issues/1124</translation>
+További információk erről a kérdésről és a gyakran feltett kérdések a Monero hivatalos repo-jában találhatók:
+https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -1539,7 +1543,9 @@ További információk erről a kérdésről és a gyakran feltett kérdések a 
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>Kérjük, állítsa be a 6 számjegyű zárkódot. A zárkód a készülék feloldásához szükséges. Később a KÉSZÜLÉK &gt; RENDSZER &gt; PIN-BEÁLLÍTÁSOK menüpontban módosítható.</translation>
+        <translation>Kérjük, állítsa be a 6 számjegyű zárkódot. A zárkód a készülék feloldásához szükséges.
+        
+Később a ESZKÖZ &gt; RENDSZER &gt; PIN-BEÁLLÍTÁSOK menüpontban módosítható.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
@@ -1549,7 +1555,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="105"/>
         <source>Re-enter Lock PIN</source>
-        <translation>Adja meg újra a zár PIN-kódját</translation>
+        <translation>Adja meg újra a Zár PIN</translation>
     </message>
 </context>
 <context>
@@ -1593,7 +1599,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="66"/>
         <source>Lock with PIN</source>
-        <translation>Zárás PIN-kóddal</translation>
+        <translation>Zárás PIN</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="109"/>
@@ -1603,12 +1609,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="138"/>
         <source>minutes</source>
-        <translation>Jegyzőkönyv</translation>
+        <translation>jegyzőkönyv</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="158"/>
         <source>CHANGE LOCK PIN</source>
-        <translation>ZÁR PIN-KÓDJA MÓDOSÍTÁSA</translation>
+        <translation>ZÁR PIN MÓDOSÍTÁSA</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="171"/>
@@ -1623,7 +1629,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="194"/>
         <source>Re-enter New PIN</source>
-        <translation>Írja be újra az új PIN-kódot</translation>
+        <translation>Írja be újra az Új PIN</translation>
     </message>
 </context>
 <context>
@@ -1631,12 +1637,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="73"/>
         <source>Incorrect PIN</source>
-        <translation>Helytelen PIN-kód</translation>
+        <translation>Helytelen PIN</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="27"/>
         <source>Enter PIN</source>
-        <translation>Írja be a PIN-kódot</translation>
+        <translation>Írja be PIN</translation>
     </message>
 </context>
 <context>
@@ -1706,7 +1712,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="65"/>
         <source>Ethernet Name</source>
-        <translation>Ethernet-név</translation>
+        <translation>Ethernet-Név</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="66"/>
@@ -1767,7 +1773,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="77"/>
         <source>Current Network</source>
-        <translation>Jelenlegi hálózat</translation>
+        <translation>Jelenlegi Hálózat</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="78"/>
@@ -1808,12 +1814,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="88"/>
         <source>Password changed successfully</source>
-        <translation>A jelszó módosítása sikeresen megtörtént</translation>
+        <translation>Jelszó módosítása sikeresen megtörtént</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="89"/>
         <source>Input field can't be empty!</source>
-        <translation>A Beviteli Mező nem lehet üres!</translation>
+        <translation>Beviteli Mező nem lehet üres!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="90"/>
@@ -1823,7 +1829,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="93"/>
         <source>Old password is incorrect!</source>
-        <translation>A Régi Jelszó Helytelen!</translation>
+        <translation>Régi Jelszó Helytelen!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="122"/>
@@ -1833,7 +1839,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="123"/>
         <source>Password does not meet requirements.</source>
-        <translation>A jelszó nem felel meg a követelményeknek.</translation>
+        <translation>Jelszó nem felel meg a követelményeknek.</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="151"/>
@@ -1859,12 +1865,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="91"/>
         <source>Blockchain storage not found!</source>
-        <translation>A Blokklánc-tároló nem található!</translation>
+        <translation>Blokklánc-tároló nem található!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="92"/>
         <source>New blockchain storage found!</source>
-        <translation>ÚJ blokklánc-tárolót találtak!</translation>
+        <translation>Új blokklánc-tárolót találtak!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="113"/>
@@ -1899,12 +1905,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="121"/>
         <source>Something is wrong!</source>
-        <translation>Valami Nem Stimmel!</translation>
+        <translation>Valami nem stimmel!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="124"/>
         <source>Passwords do not match.</source>
-        <translation>A Jelszavak nem egyeznek.</translation>
+        <translation>Jelszavak nem egyeznek.</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="135"/>
@@ -1924,7 +1930,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="138"/>
         <source>Disconnected</source>
-        <translation>Nincs kapcsolat</translation>
+        <translation>Nincs Kapcsolat</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="149"/>
@@ -2052,7 +2058,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>
         <source>MoneroPay</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="102"/>
@@ -2119,7 +2125,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="7"/>
         <source>(UTC +01:00) Central European Time (CET)</source>
-        <translation>(UTC +01:00) Közép-európai idő (CET)</translation>
+        <translation>(UTC +01:00) Közép-Európai Idő (CET)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="8"/>
@@ -2134,7 +2140,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="10"/>
         <source>(UTC +03:30) Iran Standard Time (IRST)</source>
-        <translation>(UTC +03:30) iráni Standard Idő (IRST)</translation>
+        <translation>(UTC +03:30) Iráni Standard Idő (IRST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="11"/>
@@ -2144,7 +2150,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="12"/>
         <source>(UTC +04:30) Afghanistan Time (AFT)</source>
-        <translation>(UTC +04:30) afgán idő (AFT)</translation>
+        <translation>(UTC +04:30) Afgán idő (AFT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="13"/>
@@ -2204,22 +2210,22 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="24"/>
         <source>(UTC +10:30) Lord Howe Standard Time (LHST)</source>
-        <translation>(UTC +10:30) Lord Howe-szigeti Idő (LHST)</translation>
+        <translation>(UTC +10:30) Lord Howe-Szigeti Idő (LHST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="25"/>
         <source>(UTC +11:00) Solomon Islands Time (SBT)</source>
-        <translation>(UTC +11:00) Salamon-szigeteki Idő (SBT)</translation>
+        <translation>(UTC +11:00) Salamon-Szigeteki Idő (SBT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="26"/>
         <source>(UTC +11:30) Norfolk Time (NFT)</source>
-        <translation>(UTC +11:30) Norfolk-i idő (NFT)</translation>
+        <translation>(UTC +11:30) Norfolk-i Idő (NFT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="27"/>
         <source>(UTC +12:00) New Zealand Standard Time (NZST)</source>
-        <translation>(UTC +12:00) ÚJ-ZÉLANDI STANDARD IDŐ (NZST)</translation>
+        <translation>(UTC +12:00) Új-Zélandi Téli Idő (NZST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="28"/>
@@ -2234,12 +2240,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="30"/>
         <source>(UTC +14:00) Line Islands Time (LINT)</source>
-        <translation>(UTC +14:00) Line-szigetek Időzónája (LINT)</translation>
+        <translation>(UTC +14:00) Line-Szigetek Időzónája (LINT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="31"/>
         <source>(UTC -01:00) Azores Time (AZOT)</source>
-        <translation>(UTC -01:00) Azori-szigeteki Idő (AZOT)</translation>
+        <translation>(UTC -01:00) Azori-Szigeteki Idő (AZOT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="32"/>
@@ -2254,12 +2260,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="34"/>
         <source>(UTC -03:30) Newfoundland Standard Time (NST)</source>
-        <translation>(UTC -03:30) ÚJ-FUNDLANDI NORMÁL IDŐ (NST)</translation>
+        <translation>(UTC -03:30) Új-Fundlandi Téli Idő (NST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="35"/>
         <source>(UTC -04:00) Atlantic Standard Time (AST)</source>
-        <translation>(UTC -04:00) Atlanti-óceáni Standardidő (AST)</translation>
+        <translation>(UTC -04:00) Atlanti-Óceáni Standardidő (AST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="36"/>
@@ -2284,7 +2290,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="40"/>
         <source>(UTC -08:00) Pacific Standard Time (PST)</source>
-        <translation>(UTC -08:00) Csendes-óceáni Standard Idő (PST)</translation>
+        <translation>(UTC -08:00) Csendes-Óceáni Standard Idő (PST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="41"/>
@@ -2294,7 +2300,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="42"/>
         <source>(UTC -10:00) Hawaii-Aleutian Standard Time (HAST)</source>
-        <translation>(UTC -10:00) Hawaii–Aleut-szigeteki Standard Idő (HAST)</translation>
+        <translation>(UTC -10:00) Hawaii–Aleut-Szigeteki Idő (HAST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="43"/>
@@ -2304,7 +2310,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="44"/>
         <source>(UTC -12:00) Baker Island Time (BIT)</source>
-        <translation>(UTC -12:00) Baker-szigeti idő (BIT)</translation>
+        <translation>(UTC -12:00) Baker-Szigeti idő (BIT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="45"/>
@@ -2323,7 +2329,8 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>5 másodperc múlva leáll. A művelet megszakításához engedje el a gombot.</translation>
+        <translation>Leállítás 5 másodpercen belül. 
+Engedje el a Megszakításhoz.</translation>
     </message>
 </context>
 </TS>
