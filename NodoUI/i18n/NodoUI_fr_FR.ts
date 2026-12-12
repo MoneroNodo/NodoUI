@@ -50,7 +50,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="444"/>
         <source>Price Ticker</source>
-        <translation>Cotations en Temps Réel</translation>
+        <translation>Afficheur de Prix</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -196,7 +196,7 @@
     <message>
         <location filename="../qml/DevicePinScreen.qml" line="29"/>
         <source>PIN SETTINGS</source>
-        <translation>PARAMÈTRES DU CODE PIN</translation>
+        <translation>PARAMÈTRES DU PIN</translation>
     </message>
 </context>
 <context>
@@ -247,7 +247,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="46"/>
         <source>Change PIN and toggle device lock PIN</source>
-        <translation>Modifier le Code PIN et activer/désactiver le verrouillage de l'appareil par PIN</translation>
+        <translation>Modifier le PIN et activer/désactiver le verrouillage de l'appareil par PIN</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
@@ -257,7 +257,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="72"/>
         <source>Change Admin Password and toggle SSH</source>
-        <translation>Modifier le Mot de passe administrateur et activer/désactiver SSH</translation>
+        <translation>Modifier le Mot de Passe Administrateur et activer/désactiver SSH</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
@@ -342,7 +342,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
         <source>Force Updates, if found, this button will stay greyed out during the update process.</source>
-        <translation>Forcer les mises à jour : si des mises à jour sont détectées, ce bouton restera grisé pendant le processus de mise à jour.</translation>
+        <translation>Forcer les mises à jour, si des mises à jour sont détectées, ce bouton restera grisé pendant le processus de mise à jour.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="54"/>
@@ -408,7 +408,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="66"/>
         <source>Rescan Height</source>
-        <translation>Hauteur de Nouvelle Numérisation</translation>
+        <translation>Rescan Hauteur</translation>
     </message>
 </context>
 <context>
@@ -557,7 +557,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="92"/>
         <source>Waiting</source>
-        <translation>En attente</translation>
+        <translation>Attente</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="131"/>
@@ -610,7 +610,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="116"/>
         <source>AWAITING PAYMENT</source>
-        <translation>EN ATTENTE DE PAIEMENT</translation>
+        <translation>ATTENTE DE PAIEMENT</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="127"/>
@@ -1629,7 +1629,7 @@ Vous pourrez le modifier ultérieurement dans APPAREIL &gt; SYSTÈME &gt; PARAM�
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="194"/>
         <source>Re-enter New PIN</source>
-        <translation>Saisissez à nouveau votre nouveau PIN</translation>
+        <translation>Saisir à Nouveau le Nouveau PIN</translation>
     </message>
 </context>
 <context>
@@ -1637,12 +1637,12 @@ Vous pourrez le modifier ultérieurement dans APPAREIL &gt; SYSTÈME &gt; PARAM�
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="73"/>
         <source>Incorrect PIN</source>
-        <translation>PIN incorrect</translation>
+        <translation>PIN Incorrect</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="27"/>
         <source>Enter PIN</source>
-        <translation>Saisir le PIN</translation>
+        <translation>Saisir PIN</translation>
     </message>
 </context>
 <context>
@@ -1880,32 +1880,32 @@ Vous pourrez le modifier ultérieurement dans APPAREIL &gt; SYSTÈME &gt; PARAM�
     <message>
         <location filename="../qml/NodoMessages.qml" line="114"/>
         <source>Restarting tor service failed!</source>
-        <translation>Échec du redémarrage du service Tor !</translation>
+        <translation>Échec du redémarrage du service Tor!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="115"/>
         <source>Restarting monerod service failed!</source>
-        <translation>Échec du redémarrage du service monerod !</translation>
+        <translation>Échec du redémarrage du service monerod!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="116"/>
         <source>Connection to Network Manager service failed!</source>
-        <translation>Échec de la connexion au service Network Manager !</translation>
+        <translation>Échec de la connexion au service Network Manager!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="117"/>
         <source>Connection to Nodonm service failed!</source>
-        <translation>Échec de la connexion au service Nodonm !</translation>
+        <translation>Échec de la connexion au service Nodonm!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="118"/>
         <source>IP couldn't be read!</source>
-        <translation>Impossible de lire l'adresse IP !</translation>
+        <translation>Impossible de lire l'adresse IP!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="121"/>
         <source>Something is wrong!</source>
-        <translation>Il y a un problème !</translation>
+        <translation>Il y a un problème!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="124"/>
@@ -1915,7 +1915,7 @@ Vous pourrez le modifier ultérieurement dans APPAREIL &gt; SYSTÈME &gt; PARAM�
     <message>
         <location filename="../qml/NodoMessages.qml" line="135"/>
         <source>Waiting</source>
-        <translation>En attente</translation>
+        <translation>Attente</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="136"/>
@@ -1967,7 +1967,7 @@ Vous pourrez le modifier ultérieurement dans APPAREIL &gt; SYSTÈME &gt; PARAM�
         <location filename="../qml/NodoStatusScreen.qml" line="96"/>
         <location filename="../qml/NodoStatusScreen.qml" line="319"/>
         <source>Update available</source>
-        <translation>Mise à jour disponible</translation>
+        <translation>Mise à Jour disponible</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="258"/>
@@ -2083,7 +2083,7 @@ Vous pourrez le modifier ultérieurement dans APPAREIL &gt; SYSTÈME &gt; PARAM�
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="121"/>
         <source>WAITING</source>
-        <translation>EN ATTENTE</translation>
+        <translation>ATTENTE</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="469"/>
@@ -2120,7 +2120,7 @@ Vous pourrez le modifier ultérieurement dans APPAREIL &gt; SYSTÈME &gt; PARAM�
     <message>
         <location filename="../qml/NodoTimezones.qml" line="6"/>
         <source>(UTC +00:00) Greenwich Mean Time (GMT)</source>
-        <translation>(UTC +00:00) Heure moyenne de Greenwich (GMT)</translation>
+        <translation>(UTC +00:00) Heure Moyenne de Greenwich (GMT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="7"/>
@@ -2210,7 +2210,7 @@ Vous pourrez le modifier ultérieurement dans APPAREIL &gt; SYSTÈME &gt; PARAM�
     <message>
         <location filename="../qml/NodoTimezones.qml" line="24"/>
         <source>(UTC +10:30) Lord Howe Standard Time (LHST)</source>
-        <translation>(UTC +10 h 30) Heure standard de Lord Howe (LHST)</translation>
+        <translation>(UTC +10 h 30) Heure Standard de Lord Howe (LHST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="25"/>
@@ -2230,7 +2230,7 @@ Vous pourrez le modifier ultérieurement dans APPAREIL &gt; SYSTÈME &gt; PARAM�
     <message>
         <location filename="../qml/NodoTimezones.qml" line="28"/>
         <source>(UTC +12:45) Chatham Standard Time (CHAST)</source>
-        <translation>(UTC +12 h 45) Heure standard de Chatham (CHAST)</translation>
+        <translation>(UTC +12 h 45) Heure Standard de Chatham (CHAST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="29"/>
@@ -2240,7 +2240,7 @@ Vous pourrez le modifier ultérieurement dans APPAREIL &gt; SYSTÈME &gt; PARAM�
     <message>
         <location filename="../qml/NodoTimezones.qml" line="30"/>
         <source>(UTC +14:00) Line Islands Time (LINT)</source>
-        <translation>(UTC +14 h 00) Heure des îles Line (LINT)</translation>
+        <translation>(UTC +14 h 00) Heure des Îles Line (LINT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="31"/>
@@ -2255,7 +2255,7 @@ Vous pourrez le modifier ultérieurement dans APPAREIL &gt; SYSTÈME &gt; PARAM�
     <message>
         <location filename="../qml/NodoTimezones.qml" line="33"/>
         <source>(UTC -03:00) Amazon Standard Time (AMT)</source>
-        <translation>(UTC -03:00) Heure standard d'Amazon (AMT)</translation>
+        <translation>(UTC -03:00) Heure Standard d'Amazon (AMT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="34"/>
@@ -2310,7 +2310,7 @@ Vous pourrez le modifier ultérieurement dans APPAREIL &gt; SYSTÈME &gt; PARAM�
     <message>
         <location filename="../qml/NodoTimezones.qml" line="44"/>
         <source>(UTC -12:00) Baker Island Time (BIT)</source>
-        <translation>(UTC -12 h 00) Heure de l'île Baker (BIT)</translation>
+        <translation>(UTC -12 h 00) Heure de l'Île Baker (BIT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="45"/>
@@ -2330,7 +2330,7 @@ Vous pourrez le modifier ultérieurement dans APPAREIL &gt; SYSTÈME &gt; PARAM�
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
         <translation>Arrêt dans 5 secondes.
-Relâchez pour annuler.</translation>
+Relâchez pour Annuler.</translation>
     </message>
 </context>
 </TS>
