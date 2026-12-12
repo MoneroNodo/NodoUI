@@ -476,28 +476,5 @@ KeyboardStyle {
         onTraceChanged: if (trace === null) opacity = 0
         Behavior on opacity { PropertyAnimation { easing.type: Easing.OutCubic; duration: 50 } }
     }
-
-    fullScreenInputContainerBackground: Rectangle {
-        color: "#FFF"
-    }
-
-    fullScreenInputBackground: Rectangle {
-        color: "#FFF"
-    }
-
-    fullScreenInputMargins: Math.round(15 * scaleHint)
-
-    fullScreenInputPadding: Math.round(30 * scaleHint)
-
-    fullScreenInputCursor: NodoCanvas {
-        width: 1
-        color: "#000"
-        visible: parent.blinkStatus
-    }
-
-    fullScreenInputFont: Qt.font ({
-        family: NodoSystem.fontJetBrainsMono.name
-        pixelSize: 70 * scaleHint
-    })
 }
 

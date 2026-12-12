@@ -23,6 +23,7 @@ NodoCanvas {
         rightPadding: textRightPadding
         verticalAlignment: Text.AlignVCenter
         font.pixelSize: NodoSystem.inputFieldValueFontSize * 1.5
+        font.family: NodoSystem.fontJetBrainsMono.name
         clip: true
         readOnly: true
         focus: false
