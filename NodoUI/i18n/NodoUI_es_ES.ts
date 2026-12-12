@@ -843,7 +843,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="126"/>
         <source>Hidden RPC</source>
-        <translation>RPC oculto</translation>
+        <translation>RPC Oculto</translation>
     </message>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="159"/>
@@ -853,7 +853,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>Activa el RPC oculto con NODO &gt; TOR &gt; Enrutar todo a través de Tor, para garantizar el anonimato total del Monero Daemon.</translation>
+        <translation>Activa el RPC Oculto con NODO &gt; TOR &gt; Ruta Todo Por Tor, para garantizar el anonimato total del Monero Daemon.</translation>
     </message>
 </context>
 <context>
@@ -950,7 +950,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="156"/>
         <source>Route All Through Tor</source>
-        <translation>Ruta Todo por Tor</translation>
+        <translation>Ruta Todo Por Tor</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
