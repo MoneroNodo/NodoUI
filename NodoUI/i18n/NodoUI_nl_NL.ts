@@ -58,7 +58,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Classic</source>
-        <translation>Analoge Klok Classic</translation>
+        <translation>Klassieke Analoge Klok</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -107,7 +107,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="380"/>
         <source>24-Hour Time</source>
-        <translation>24-UURSNOTATIE</translation>
+        <translation>24-uursnotatie</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
@@ -183,12 +183,12 @@
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="58"/>
         <source>UPDATES</source>
-        <translation>BIJWERKINGEN</translation>
+        <translation>UPDATES</translation>
     </message>
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="68"/>
         <source>DISPLAY</source>
-        <translation>WEERGAVE</translation>
+        <translation>SCHERM</translation>
     </message>
     </context>
 <context>
@@ -219,7 +219,7 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="292"/>
         <source>Confirm with PIN to change the password</source>
-        <translation>Bevestig met je PIN om het wachtwoord te wijzigen</translation>
+        <translation>Bevestig met PIN om het wachtwoord te wijzigen</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="226"/>
@@ -277,7 +277,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="127"/>
         <source>Safe Restart</source>
-        <translation>Veilige Herstart</translation>
+        <translation>Veilig Herstarten</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="135"/>
@@ -293,7 +293,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="187"/>
         <source>Access recovery options</source>
-        <translation>Toegang tot Herstelopties</translation>
+        <translation>Beheer herstelopties</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="255"/>
@@ -303,7 +303,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="267"/>
         <source>Fix filesystem errors without deleting data.</source>
-        <translation>Bestandssysteemfouten verhelpen zonder gegevens te verwijderen.</translation>
+        <translation>Verhelp bestandssysteemfouten zonder gegevens te verwijderen.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="305"/>
@@ -313,7 +313,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="343"/>
         <source>Reset all settings to Factory defaults.</source>
-        <translation>Alle instellingen Terugzetten naar de Fabrieksinstellingen.</translation>
+        <translation>Alles terugzetten naar fabrieksinstellingen.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
@@ -323,7 +323,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
         <source>Factory Reset</source>
-        <translation>FABRIEKSINSTELLINGEN HERSTELLEN</translation>
+        <translation>Systeemherstel</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="353"/>
@@ -342,12 +342,12 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
         <source>Force Updates, if found, this button will stay greyed out during the update process.</source>
-        <translation>Updates afdwingen: indien er updates worden gevonden, blijft deze knop tijdens het updateproces grijs weergegeven.</translation>
+        <translation>Updates afdwingen: indien gevonden, blijft deze knop tijdens het updateproces grijs.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="54"/>
         <source>AUTOMATIC UPDATES</source>
-        <translation>AUTOMATISCHE UPDATES</translation>
+        <translation>AUTOMATISCHE BIJWERKINGEN</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="70"/>
@@ -367,7 +367,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
         <source>MoneroPay</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
@@ -2030,12 +2030,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     </message>
     <message>
         <source>Disconnected</source>
-        <translation>Geïnterneerd</translation>
+        <translation>Niet verbonden</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="102"/>
         <source>DISCONNECTED</source>
-        <translation>VERBINDING VERBROKEN</translation>
+        <translation>NIET VERBONDEN</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="107"/>
@@ -2070,12 +2070,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="270"/>
         <source>Seeds</source>
-        <translation>Zaden</translation>
+        <translation>Seeds</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="282"/>
         <source>Peers</source>
-        <translation>Leeftijdsgenoten</translation>
+        <translation>Peers</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="330"/>
@@ -2085,7 +2085,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="360"/>
         <source>SERVICES</source>
-        <translation>DIENSTEN</translation>
+        <translation>SERVICES</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="375"/>
@@ -2130,7 +2130,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>
         <source>MoneroPay</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="469"/>
@@ -2376,7 +2376,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>Wordt over 5 seconden uitgeschakeld. Laat los om te annuleren.</translation>
+        <translation>Uitschakelen in 5 seconden. Laat los om te annuleren.</translation>
     </message>
     </context>
 </TS>
