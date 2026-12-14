@@ -367,7 +367,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
         <source>MoneroPay</source>
-        <translation>MONEROPAY</translation>
+        <translation>门罗支付</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
@@ -377,7 +377,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="263"/>
         <source>Updates will still run for Monero, LWS and MoneroPay.</source>
-        <translation>Monero、LWS 和 MoneroPay 的更新仍将继续进行。</translation>
+        <translation>Monero、LWS 和 门罗支付 的更新仍将继续进行。</translation>
     </message>
 </context>
 <context>
@@ -710,7 +710,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="120"/>
         <source>MONEROPAY DEPOSIT ADDRESS</source>
-        <translation>MoneroPay 充值地址</translation>
+        <translation>门罗支付 充值地址</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="132"/>
@@ -790,7 +790,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="41"/>
         <source>NODE IP BANLIST</source>
-        <translation>NODO IP 封禁列表</translation>
+        <translation>节点 IP 封禁列表</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="71"/>
@@ -834,7 +834,8 @@ https://github.com/monero-project/meta/issues/1124</source>
 
 虽然从技术上讲可以默认屏蔽这些 IP 地址，但这将开创一个先例，即通过非去中心化的决策流程来屏蔽 IP 地址。MRL 决定要求节点运营商自愿屏蔽这些 IP 地址，而非默认屏蔽。我们建议启用所有屏蔽列表，直到找到更持久的解决方案为止。
 
-有关此问题的更多信息和常见问题解答，请参阅门罗币官方代码库： https://github.com/monero-project/meta/issues/1124</translation>
+有关此问题的更多信息和常见问题解答，请参阅门罗币官方代码库：
+https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -852,7 +853,7 @@ https://github.com/monero-project/meta/issues/1124</source>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>通过“NODO &gt; TOR &gt; 所有流量均经由Tor路由”启用隐藏RPC，以实现Monero Daemon的完全匿名化。</translation>
+        <translation>通过 节点 &gt; TOR &gt; 所有流量均经由Tor路由 隐藏的 RPC，以实现 Monero Daemon 的完全匿名化。</translation>
     </message>
 </context>
 <context>
@@ -911,7 +912,7 @@ https://github.com/monero-project/meta/issues/1124</source>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="79"/>
         <source>Private Node</source>
-        <translation>私有Nodo</translation>
+        <translation>私有 节点</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
@@ -1312,7 +1313,7 @@ https://github.com/monero-project/meta/issues/1124</source>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="77"/>
         <source>Hong Kong Dollar</source>
-        <translation>HKD</translation>
+        <translation>港元</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="78"/>
@@ -1387,7 +1388,7 @@ https://github.com/monero-project/meta/issues/1124</source>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="92"/>
         <source>New Zealand Dollar</source>
-        <translation>NZD</translation>
+        <translation>新西兰元</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="93"/>
@@ -1487,7 +1488,9 @@ https://github.com/monero-project/meta/issues/1124</source>
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>请设置管理员密码。管理员密码应至少包含 8 个字符，并包含大写字母、小写字母、数字和一个特殊字符。 管理员密码用于通过 SSH 远程连接到 Nodo。您稍后可在“设备 &gt; 系统 &gt; 管理员与 SSH”中更改该密码。</translation>
+        <translation>请设置管理员密码。管理员密码应至少包含 8 个字符，并包含大写字母、小写字母、数字和一个特殊字符。
+        
+管理员密码用于通过 SSH 远程连接到 Nodo。您稍后可在 设备 &gt; 系统 &gt; 管理员与 SSH 中更改该密码。</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
@@ -1529,7 +1532,8 @@ https://github.com/monero-project/meta/issues/1124</source>
 
 虽然从技术上讲可以默认屏蔽这些 IP 地址，但这将开创一个先例，即通过非去中心化的决策流程来屏蔽 IP 地址。MRL 决定要求节点运营商自愿屏蔽这些 IP 地址，而非默认屏蔽。我们建议启用所有屏蔽列表，直到找到更持久的解决方案为止。
 
-有关此问题的更多信息和常见问题解答，请参阅门罗币官方代码库： https://github.com/monero-project/meta/issues/1124</translation>
+有关此问题的更多信息和常见问题解答，请参阅门罗币官方代码库：
+https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -1539,7 +1543,9 @@ https://github.com/monero-project/meta/issues/1124</source>
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>请设置您的 6 位锁屏密码。锁屏密码用于解锁设备。 您稍后可在“设备”&gt;“系统”&gt;“密码设置”中更改该密码。</translation>
+        <translation>请设置您的 6 位锁屏密码。锁屏密码用于解锁设备。
+        
+您稍后可在“设备”&gt; 系统 &gt; 密码设置 中更改该密码。</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
@@ -1570,12 +1576,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="126"/>
         <source>NODE</source>
-        <translation>NODO</translation>
+        <translation>节点</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="153"/>
         <source>MONEROPAY</source>
-        <translation>MONEROPAY</translation>
+        <translation>门罗支付</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="139"/>
@@ -2052,7 +2058,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>
         <source>MoneroPay</source>
-        <translation>MONEROPAY</translation>
+        <translation>门罗支付</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="102"/>
@@ -2254,7 +2260,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="34"/>
         <source>(UTC -03:30) Newfoundland Standard Time (NST)</source>
-        <translation>(UTC -03:30) 新foundland标准时间 (NST)</translation>
+        <translation>(UTC -03:30) 纽芬兰标准时间 (NST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="35"/>
@@ -2323,7 +2329,8 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>5秒后关机。 松开按钮即可取消。</translation>
+        <translation>5秒后关机。
+松开按钮即可取消。</translation>
     </message>
 </context>
 </TS>
