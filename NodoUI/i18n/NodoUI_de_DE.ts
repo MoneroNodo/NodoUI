@@ -2326,7 +2326,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
         <translation>Herunterfahren in 5 Sekunden.
-Zum Abbrechen loslassen.</translation>
+Freigabe zum Stornieren.</translation>
     </message>
 </context>
 </TS>
