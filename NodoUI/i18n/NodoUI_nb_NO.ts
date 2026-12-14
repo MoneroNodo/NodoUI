@@ -2120,12 +2120,12 @@ Den kan endres senere under ENHET &gt; SYSTEM &gt; PIN-INNSTILLINGER.</translati
     <message>
         <location filename="../qml/NodoTimezones.qml" line="6"/>
         <source>(UTC +00:00) Greenwich Mean Time (GMT)</source>
-        <translation>(UTC +00:00) Greenwich Mean Time (GMT)</translation>
+        <translation>(UTC +00:00) Greenwich Tid (GMT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="7"/>
         <source>(UTC +01:00) Central European Time (CET)</source>
-        <translation>(UTC +01:00) Sentral-Europeisk Tid (CET)</translation>
+        <translation>(UTC +01:00) Sentral Europeisk Tid (CET)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="8"/>
