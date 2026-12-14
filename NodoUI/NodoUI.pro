@@ -102,11 +102,9 @@ TRANSLATIONS += \
     i18n/NodoUI_hi_IN.ts \
     i18n/NodoUI_hr_HR.ts \
     i18n/NodoUI_hu_HU.ts \
-    i18n/NodoUI_hy_AM.ts \
     i18n/NodoUI_is_IS.ts \
     i18n/NodoUI_it_IT.ts \
     i18n/NodoUI_ja_JP.ts \
-    i18n/NodoUI_ka_GE.ts \
     i18n/NodoUI_kl_GL.ts \
     i18n/NodoUI_ko_KR.ts \
     i18n/NodoUI_nb_NO.ts \
