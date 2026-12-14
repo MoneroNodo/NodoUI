@@ -67,7 +67,7 @@ NodoCanvas {
         //anchors.leftMargin: 25
         text: qsTr("REACTIVATE")
         height: NodoSystem.nodoItemHeight
-        width: 380 //buttonWidth
+        width: NodoSystem.buttonWidth //buttonWidth
         font.pixelSize: NodoSystem.buttonTextFontSize
         onClicked: {
             moneroLWS.reactivateAccount(moneroLWSinactiveAddressField.valueText)
@@ -82,7 +82,7 @@ NodoCanvas {
         anchors.bottomMargin: NodoSystem.cardTopMargin
         text: qsTr("DELETE")
         height: NodoSystem.nodoItemHeight
-        width: 380 //buttonWidth
+        width: NodoSystem.buttonWidth //buttonWidth
         font.pixelSize: NodoSystem.buttonTextFontSize
         onClicked: {
             moneroLWS.deleteAccount(moneroLWSinactiveAddressField.valueText)
