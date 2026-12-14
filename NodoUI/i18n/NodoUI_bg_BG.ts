@@ -2326,7 +2326,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
         <translation>Изключване след 5 секунди.
-Пуснете за Отмяна.translation>
+Пуснете за Отмяна.</translation>
     </message>
 </context>
 </TS>
