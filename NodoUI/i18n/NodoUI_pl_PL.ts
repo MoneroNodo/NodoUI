@@ -2150,7 +2150,7 @@ Można go później zmienić w menu URZĄDZENIE &gt; SYSTEM &gt; USTAWIENIA KODU
     <message>
         <location filename="../qml/NodoTimezones.qml" line="12"/>
         <source>(UTC +04:30) Afghanistan Time (AFT)</source>
-        <translation>(UTC +04:30) Czas afgański (AFT)</translation>
+        <translation>(UTC +04:30) Czas Afgański (AFT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="13"/>
@@ -2175,12 +2175,12 @@ Można go później zmienić w menu URZĄDZENIE &gt; SYSTEM &gt; USTAWIENIA KODU
     <message>
         <location filename="../qml/NodoTimezones.qml" line="17"/>
         <source>(UTC +06:30) Myanmar Time (MMT)</source>
-        <translation>(UTC +06:30) Czas birmański (MMT)</translation>
+        <translation>(UTC +06:30) Czas Birmański (MMT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="18"/>
         <source>(UTC +07:00) Indochina Time (ICT)</source>
-        <translation>(UTC +07:00) Czas indochiński (ICT)</translation>
+        <translation>(UTC +07:00) Czas Indochiński (ICT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="19"/>
@@ -2235,7 +2235,7 @@ Można go później zmienić w menu URZĄDZENIE &gt; SYSTEM &gt; USTAWIENIA KODU
     <message>
         <location filename="../qml/NodoTimezones.qml" line="29"/>
         <source>(UTC +13:00) Tonga Time (TOT)</source>
-        <translation>(UTC +13:00) Czas tongijski (TOT)</translation>
+        <translation>(UTC +13:00) Czas Tongijski (TOT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="30"/>
@@ -2280,7 +2280,7 @@ Można go później zmienić w menu URZĄDZENIE &gt; SYSTEM &gt; USTAWIENIA KODU
     <message>
         <location filename="../qml/NodoTimezones.qml" line="38"/>
         <source>(UTC -06:00) Central Standard Time (CST)</source>
-        <translation>(UTC -06:00) Czas środkowoamerykański (CST)</translation>
+        <translation>(UTC -06:00) Czas Środkowoamerykański (CST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="39"/>
@@ -2330,7 +2330,7 @@ Można go później zmienić w menu URZĄDZENIE &gt; SYSTEM &gt; USTAWIENIA KODU
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
         <translation>Wyłączenie za 5 sekund.
-Zwolnij przycisk, aby anulować.</translation>
+Zwolnij przycisk, aby Anulować.</translation>
     </message>
 </context>
 </TS>
