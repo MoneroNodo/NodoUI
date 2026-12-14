@@ -122,7 +122,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="546"/>
         <source>MANAGE</source>
-        <translation>MANAGE</translation>
+        <translation>לְנַהֵל</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="357"/>
@@ -173,7 +173,7 @@
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="39"/>
         <source>ETHERNET</source>
-        <translation>ETHERNET</translation>
+        <translation>אתרנט</translation>
     </message>
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="49"/>
@@ -252,7 +252,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
         <source>ADMIN &amp; SSH</source>
-        <translation>ADMIN &amp; SSH</translation>
+        <translation>ניהול ו-SSH</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="72"/>
@@ -367,7 +367,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
         <source>MoneroPay</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
@@ -710,7 +710,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="120"/>
         <source>MONEROPAY DEPOSIT ADDRESS</source>
-        <translation>כתובת ההפקדה של MoneroPay</translation>
+        <translation>כתובת ההפקדה של MONEROPAY</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="132"/>
@@ -730,7 +730,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="183"/>
         <source>RESET</source>
-        <translation>RESET</translation>
+        <translation>אִתחוּל</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
@@ -790,7 +790,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="41"/>
         <source>NODE IP BANLIST</source>
-        <translation>רשימת כתובות IP חסומות ב-NODE</translation>
+        <translation>רשימת כתובות IP חסומות ב-צוֹמֶת</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="71"/>
@@ -834,7 +834,8 @@ https://github.com/monero-project/meta/issues/1124</source>
 
 חסימת כתובות ה-IP כברירת מחדל היא אפשרית מבחינה טכנית, אך היא תיצור תקדים של חסימת כתובות IP באמצעות תהליך קבלת החלטות שאינו מבוזר. MRL החליטה לבקש ממפעילי הצמתים לחסום כתובות IP אלה מרצונם החופשי, במקום כברירת מחדל. אנו ממליצים להפעיל את כל רשימות החסימה עד שיימצא פתרון קבוע יותר.
 
-מידע נוסף בנושא זה ושאלות נפוצות ניתן למצוא במאגר הרשמי של Monero: https://github.com/monero-project/meta/issues/1124</translation>
+מידע נוסף בנושא זה ושאלות נפוצות ניתן למצוא במאגר הרשמי של Monero:
+https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -852,7 +853,7 @@ https://github.com/monero-project/meta/issues/1124</source>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>הפעל את ה-RPC המוסתר באמצעות NODE &gt; TOR &gt; "נתב הכל דרך Tor", כדי להפוך את Monero Daemon לאנונימי לחלוטין.</translation>
+        <translation>הפעל את ה-RPC המוסתר באמצעות צוֹמֶת &gt; TOR &gt; מסלול עובר דרך טור, כדי להפוך את Monero Daemon לאנונימי לחלוטין.</translation>
     </message>
 </context>
 <context>
@@ -911,7 +912,7 @@ https://github.com/monero-project/meta/issues/1124</source>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="79"/>
         <source>Private Node</source>
-        <translation>Nodo פרטי</translation>
+        <translation>צומת פרטי</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
@@ -959,7 +960,7 @@ https://github.com/monero-project/meta/issues/1124</source>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="204"/>
         <source>Onion Address</source>
-        <translation>כתובת Onion</translation>
+        <translation>כתובת בָּצָל</translation>
     </message>
 </context>
 <context>
@@ -1487,7 +1488,9 @@ https://github.com/monero-project/meta/issues/1124</source>
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>אנא הגדר את סיסמת המנהל שלך. סיסמת המנהל צריכה להכיל לפחות 8 תווים, כולל אותיות גדולות וקטנות, מספר ותו מיוחד. סיסמת המנהל משמשת להתחברות מרחוק ל-Nodo באמצעות SSH. ניתן לשנות אותה בהמשך בתפריט DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</translation>
+        <translation>אנא הגדר את סיסמת המנהל שלך. סיסמת המנהל צריכה להכיל לפחות 8 תווים, כולל אותיות גדולות וקטנות, מספר ותו מיוחד.
+       
+סיסמת המנהל משמשת להתחברות מרחוק ל-Nodo באמצעות SSH. ניתן לשנות אותה בהמשך בתפריט מכשיר &gt; מערכת &gt; ניהול ו-SSH.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
@@ -1529,7 +1532,8 @@ https://github.com/monero-project/meta/issues/1124</source>
 
 חסימת כתובות ה-IP כברירת מחדל היא אפשרית מבחינה טכנית, אך היא תיצור תקדים של חסימת כתובות IP באמצעות תהליך קבלת החלטות שאינו מבוזר. MRL החליטה לבקש ממפעילי הצמתים לחסום כתובות IP אלה מרצונם החופשי, במקום כברירת מחדל. אנו ממליצים להפעיל את כל רשימות החסימה עד שיימצא פתרון קבוע יותר.
 
-מידע נוסף בנושא זה ושאלות נפוצות ניתן למצוא במאגר הרשמי של Monero: https://github.com/monero-project/meta/issues/1124</translation>
+מידע נוסף בנושא זה ושאלות נפוצות ניתן למצוא במאגר הרשמי של Monero:
+https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -1539,7 +1543,9 @@ https://github.com/monero-project/meta/issues/1124</source>
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>אנא הגדר את קוד ה-PIN בן 6 הספרות שלך. קוד ה-PIN משמש לפתיחת הנעילה של המכשיר. ניתן לשנות אותו בהמשך בתפריט: מכשיר &gt; מערכת &gt; הגדרות PIN.</translation>
+        <translation>אנא הגדר את קוד ה-PIN בן 6 הספרות שלך. קוד ה-PIN משמש לפתיחת הנעילה של המכשיר.
+ 
+ניתן לשנות אותו בהמשך בתפריט: מכשיר &gt; מערכת &gt; הגדרות PIN.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
@@ -1570,7 +1576,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="126"/>
         <source>NODE</source>
-        <translation>NODO</translation>
+        <translation>צוֹמֶת</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="153"/>
@@ -2052,7 +2058,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>
         <source>MoneroPay</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="102"/>
@@ -2323,7 +2329,8 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>סגירה בעוד 5 שניות. שחרר כדי לבטל.</translation>
+        <translation>סגירה בעוד 5 שניות.
+שחרר כדי לבטל.</translation>
     </message>
 </context>
 </TS>
