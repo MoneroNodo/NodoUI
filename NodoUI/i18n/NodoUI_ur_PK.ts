@@ -11,7 +11,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="73"/>
         <source>Night Mode</source>
-        <translation>رات کا موڈ</translation>
+        <translation>رات موڈ</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="209"/>
@@ -50,7 +50,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="444"/>
         <source>Price Ticker</source>
-        <translation>قیمت کا ٹکر</translation>
+        <translation>قیمت ٹکر</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -122,22 +122,22 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="546"/>
         <source>MANAGE</source>
-        <translation>انتظام کریں</translation>
+        <translation>انتظام</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="357"/>
         <source>QWERTY</source>
-        <translation>کیو وی آر ٹی</translation>
+        <translation>QWERTY</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="357"/>
         <source>QWERTZ</source>
-        <translation>کیوورٹز</translation>
+        <translation>QWERTZ</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="357"/>
         <source>AZERTY</source>
-        <translation>ای زیڈ ای ٹی وائی</translation>
+        <translation>AZERTY</translation>
     </message>
 </context>
 <context>
@@ -150,7 +150,7 @@
     <message>
         <location filename="../qml/DeviceLogsScreen.qml" line="40"/>
         <source>NODOUI</source>
-        <translation>نودوئی</translation>
+        <translation>نودو</translation>
     </message>
     <message>
         <location filename="../qml/DeviceLogsScreen.qml" line="53"/>
@@ -188,7 +188,7 @@
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="68"/>
         <source>DISPLAY</source>
-        <translation>نمائش</translation>
+        <translation>ڈسپلے</translation>
     </message>
 </context>
 <context>
@@ -196,7 +196,7 @@
     <message>
         <location filename="../qml/DevicePinScreen.qml" line="29"/>
         <source>PIN SETTINGS</source>
-        <translation>پن کی ترتیبات</translation>
+        <translation>پن ترتیبات</translation>
     </message>
 </context>
 <context>
@@ -242,7 +242,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="28"/>
         <source>PIN SETTINGS</source>
-        <translation>پن کی ترتیبات</translation>
+        <translation>پن ترتیبات</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="46"/>
@@ -252,7 +252,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
         <source>ADMIN &amp; SSH</source>
-        <translation>ایڈمن اور ایس ایس ایچ</translation>
+        <translation>SSH ایڈمن اور </translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="72"/>
@@ -329,7 +329,7 @@
         <location filename="../qml/DeviceSystemScreen.qml" line="353"/>
         <location filename="../qml/DeviceSystemScreen.qml" line="359"/>
         <source>START</source>
-        <translation>شروع کریں</translation>
+        <translation>شرو</translation>
     </message>
 </context>
 <context>
@@ -337,7 +337,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="281"/>
         <source>UPDATE ALL</source>
-        <translation>سب کو اپ ڈیٹ کریں</translation>
+        <translation>سب اپ ڈیٹ کریں</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
@@ -362,7 +362,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
         <source>Monero LWS</source>
-        <translation>مونرو ایل ڈبلیو ایس</translation>
+        <translation>LWS مونرو</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
@@ -377,7 +377,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="263"/>
         <source>Updates will still run for Monero, LWS and MoneroPay.</source>
-        <translation>اپ ڈیٹس Monero، LWS اور MoneroPay کے لیے چلتی رہیں گی۔</translation>
+        <translation>اپ ڈیٹس Monero، LWS اور مونرو پے کے لیے چلتی رہیں گی۔</translation>
     </message>
 </context>
 <context>
@@ -572,7 +572,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="203"/>
         <source>VIEW QR</source>
-        <translation>کیو آر کو دیکھیں</translation>
+        <translation>کیو آر دیکھیں</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="215"/>
@@ -1490,7 +1490,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
         <translation>براہ کرم اپنا ایڈمن پاس ورڈ سیٹ کریں۔ ایڈمن پاس ورڈ کم از کم 8 حروف پر مشتمل ہونا چاہیے، جس میں بڑے اور چھوٹے حروف، ایک عدد اور ایک خاص حرف شامل ہو۔
 
-ایڈمن پاس ورڈ کا استعمال SSH کے ذریعے دور سے Nodo سے منسلک ہونے کے لیے کیا جاتا ہے۔ اسے بعد میں DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH میں تبدیل کیا جا سکتا ہے۔</translation>
+ایڈمن پاس ورڈ کا استعمال SSH کے ذریعے دور سے نوڈو سے منسلک ہونے کے لیے کیا جاتا ہے۔ اسے بعد میں DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH میں تبدیل کیا جا سکتا ہے۔</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
@@ -2053,7 +2053,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>
         <source>Time</source>
-        <translation type="unfinished"></translation>
+        <translation>وقت</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>
@@ -2073,7 +2073,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="111"/>
         <source>SYNCHRONIZING (</source>
-        <translation>ہم آہنگ کرنا</translation>
+        <translation>ہم آہنگ کرنا (</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="117"/>
