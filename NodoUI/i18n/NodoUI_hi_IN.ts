@@ -29,7 +29,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="105"/>
         <source>Flip Display</source>
-        <translation>पलटें प्रदर्शन</translation>
+        <translation>प्रदर्शन पलटें</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="175"/>
@@ -66,7 +66,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>Analog Clock Modern</source>
-        <translation>आधुनिक एनालॉग घड़ी</translation>
+        <translation>एनालॉग घड़ी आधुनिक</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -82,7 +82,7 @@
         <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
         <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
         <source>None</source>
-        <translation>कोई नहीं</translation>
+        <translation>कुछ नहीं</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="270"/>
@@ -122,22 +122,22 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="546"/>
         <source>MANAGE</source>
-        <translation>प्रबंधित करें</translation>
+        <translation>प्रबंधित</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="357"/>
         <source>QWERTY</source>
-        <translation>क्वॉर्टी</translation>
+        <translation>QWERTY</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="357"/>
         <source>QWERTZ</source>
-        <translation>क्वर्टज़</translation>
+        <translation>QWERTZ</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="357"/>
         <source>AZERTY</source>
-        <translation>एज़र्टि</translation>
+        <translation>AZERTY</translation>
     </message>
 </context>
 <context>
@@ -150,7 +150,7 @@
     <message>
         <location filename="../qml/DeviceLogsScreen.qml" line="40"/>
         <source>NODOUI</source>
-        <translation>नोदोई</translation>
+        <translation>नोदो</translation>
     </message>
     <message>
         <location filename="../qml/DeviceLogsScreen.qml" line="53"/>
@@ -252,7 +252,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
         <source>ADMIN &amp; SSH</source>
-        <translation>प्रशासन एवं एसएसएच</translation>
+        <translation>एडमिन और SSH</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="72"/>
@@ -385,7 +385,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreen.qml" line="58"/>
         <source>NONE</source>
-        <translation>कोई नहीं</translation>
+        <translation>कुछ नहीं</translation>
     </message>
 </context>
 <context>
@@ -467,7 +467,7 @@
     <message>
         <location filename="../qml/MoneroLWSInactiveScreen.qml" line="57"/>
         <source>NONE</source>
-        <translation>कोई नहीं</translation>
+        <translation>कुछ नहीं</translation>
     </message>
 </context>
 <context>
@@ -810,7 +810,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="145"/>
         <source>APPLY</source>
-        <translation>आवेदन करें</translation>
+        <translation>आवेदन</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="164"/>
@@ -853,7 +853,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>Monero Daemon को पूरी तरह से गुमनाम बनाने के लिए, NODE &gt; TOR &gt; Route All Through Tor के साथ Hidden RPC सक्षम करें।</translation>
+        <translation>Monero Daemon को पूरी तरह से गुमनाम बनाने के लिए, नोड &gt; टोर &gt; टोर के माध्यम से सभी मार्ग के साथ Hidden RPC सक्षम करें।</translation>
     </message>
 </context>
 <context>
@@ -884,7 +884,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeMainScreen.qml" line="39"/>
         <source>TOR</source>
-        <translation>TOR</translation>
+        <translation>टोर</translation>
     </message>
     <message>
         <location filename="../qml/NodeMainScreen.qml" line="50"/>
@@ -1490,7 +1490,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
         <translation>कृपया अपना एडमिन पासवर्ड सेट करें। एडमिन पासवर्ड कम से कम 8 अक्षरों का होना चाहिए, जिसमें बड़े और छोटे अक्षर, एक संख्या और एक विशेष अक्षर शामिल हो।
 
-एडमिन पासवर्ड का उपयोग SSH के माध्यम से दूरस्थ रूप से Nodo से कनेक्ट करने के लिए किया जाता है। इसे बाद में DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH पर बदला जा सकता है।</translation>
+एडमिन पासवर्ड का उपयोग SSH के माध्यम से दूरस्थ रूप से Nodo से कनेक्ट करने के लिए किया जाता है। इसे बाद में उपकरण &gt; प्रणाली &gt; एडमिन और SSH पर बदला जा सकता है।</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
@@ -1518,7 +1518,7 @@ The Admin Password is used to connect to Nodo remotely via SSH. It can be change
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="66"/>
         <source>APPLY</source>
-        <translation>आवेदन करें</translation>
+        <translation>आवेदन</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="87"/>
@@ -1545,7 +1545,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <translation>कृपया अपना 6 अंकों का लॉक पिन सेट करें। लॉक पिन का उपयोग डिवाइस को अनलॉक करने के लिए किया जाता है।
 
-इसे बाद में DEVICE &gt; SYSTEM &gt; PIN SETTINGS पर बदला जा सकता है।</translation>
+इसे बाद में उपकरण &gt; प्रणाली &gt; पिन सेटिंग्स पर बदला जा सकता है।</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
@@ -1599,7 +1599,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="66"/>
         <source>Lock with PIN</source>
-        <translation>पिन से लॉक करें</translation>
+        <translation>पिन से लॉक</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="109"/>
@@ -1624,7 +1624,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="212"/>
         <source>APPLY</source>
-        <translation>आवेदन करें</translation>
+        <translation>आवेदन</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="194"/>
@@ -1650,12 +1650,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="51"/>
         <source>CLOSE</source>
-        <translation>बंद करें</translation>
+        <translation>बंद</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="52"/>
         <source>CANCEL</source>
-        <translation>रद्द करें</translation>
+        <translation>रद्द</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="53"/>
@@ -1677,12 +1677,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="56"/>
         <source>APPLY</source>
-        <translation>आवेदन करें</translation>
+        <translation>आवेदन</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="57"/>
         <source>APPLY PORT</source>
-        <translation>पोर्ट लागू करें</translation>
+        <translation>पोर्ट लागू</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="58"/>
@@ -1748,17 +1748,17 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="72"/>
         <source>Device Speed</source>
-        <translation>डिवाइस की गति</translation>
+        <translation>डिवाइस गति</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="73"/>
         <source>Signal Strength</source>
-        <translation>संकेत की ताकत</translation>
+        <translation>संकेत ताकत</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="74"/>
         <source>Security Type</source>
-        <translation>सुरक्षा का प्रकार</translation>
+        <translation>सुरक्षा प्रकार</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="75"/>
@@ -1824,7 +1824,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="90"/>
         <source>ACCEPT</source>
-        <translation>स्वीकार करें</translation>
+        <translation>स्वीकार</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="93"/>
@@ -1844,12 +1844,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="151"/>
         <source>Starting</source>
-        <translation>शुरू करना</translation>
+        <translation>शुरू हो रहा है</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="152"/>
         <source>Stopping</source>
-        <translation>रोकना</translation>
+        <translation>रुक रहा है</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="80"/>
@@ -1925,7 +1925,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="137"/>
         <source>No Internet</source>
-        <translation>कोई इंटरनेट नहीं</translation>
+        <translation>इंटरनेट नहीं</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="138"/>
@@ -1967,7 +1967,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/NodoStatusScreen.qml" line="96"/>
         <location filename="../qml/NodoStatusScreen.qml" line="319"/>
         <source>Update available</source>
-        <translation>अपडेट उपलब्ध है</translation>
+        <translation>अपडेट उपलब्ध</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="258"/>
@@ -2018,7 +2018,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="375"/>
         <source>Daemon</source>
-        <translation>दैमोन</translation>
+        <translation>डेमन</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="387"/>
@@ -2048,12 +2048,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="517"/>
         <source>eMMC</source>
-        <translation>ईएमएमसी</translation>
+        <translation>eMMC</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>
         <source>Time</source>
-        <translation type="unfinished"></translation>
+        <translation>समय</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>
@@ -2068,17 +2068,17 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="107"/>
         <source>SYNCHRONIZED (100%)</source>
-        <translation>समकालिक (100%)</translation>
+        <translation>सिंक्रनाइज़ (100%)</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="111"/>
         <source>SYNCHRONIZING (</source>
-        <translation>समकालिक करना</translation>
+        <translation>सिंक्रोनाइज़ हो रहा है (</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="117"/>
         <source>NOT SYNCHRONIZING</source>
-        <translation>सिंक नहीं हो रहा</translation>
+        <translation>सिंक्रोनाइज़ नहीं हो रहा है</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="121"/>
@@ -2323,7 +2323,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/main.qml" line="53"/>
         <source>NodoUI</source>
-        <translation>नोडोयूआई</translation>
+        <translation>नोडो यूआई</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="127"/>
