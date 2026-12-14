@@ -1,5 +1,4 @@
 #include "MoneroLWSND.h"
-#include <QDebug>
 
 MoneroLWS::MoneroLWS(QObject *parent) : QObject(parent)
 {
@@ -10,10 +9,9 @@ QString MoneroLWS::callCommand(QStringList arguments)
 {
     const QString user = "monero";
     QProcess process;
-    process.setProgram("/usr/bin/setpriv");
     QStringList a{"--reuid", user, "--regid", user, "--init-groups", "--", program};
     a += arguments;
-    process.setArguments(a);
+    process.start("/usr/bin/setpriv", a);
     process.waitForFinished(10000);
     return QString(process.readAll().trimmed());
 }
