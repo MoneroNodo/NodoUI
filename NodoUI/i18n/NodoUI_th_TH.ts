@@ -34,7 +34,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="175"/>
         <source>Sync Dot</source>
-        <translation>Sync Dot</translation>
+        <translation>ซิงค์ดอท</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
@@ -168,7 +168,7 @@
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="29"/>
         <source>WI-FI</source>
-        <translation>Wi-Fi</translation>
+        <translation>WI-FI</translation>
     </message>
     <message>
         <location filename="../qml/DeviceMainScreen.qml" line="39"/>
@@ -252,7 +252,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
         <source>ADMIN &amp; SSH</source>
-        <translation>ADMIN &amp; SSH</translation>
+        <translation>การดูแลระบบและ SSH</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="72"/>
@@ -367,7 +367,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
         <source>MoneroPay</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
@@ -416,7 +416,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="78"/>
         <source>LIGHT WALLET SERVER ADDRESS</source>
-        <translation>ที่อยู่เซิร์ฟเวอร์ Light Wallet</translation>
+        <translation>ที่อยู่เซิร์ฟเวอร์ LIGHT WALLET</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="97"/>
@@ -454,7 +454,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="224"/>
         <source>Private View Key</source>
-        <translation>กุญแจสำหรับชมส่วนตัว</translation>
+        <translation>ส่วนตัว ดู กุญแจ</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="265"/>
@@ -790,7 +790,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="41"/>
         <source>NODE IP BANLIST</source>
-        <translation>รายชื่อ IP ที่ถูกบล็อกของ NODE</translation>
+        <translation>รายชื่อ IP ที่ถูกบล็อกของ โหนด</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="71"/>
@@ -853,7 +853,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>เปิดใช้งาน RPC ที่ซ่อนอยู่ด้วย NODE &gt; TOR &gt; Route All Through Tor เพื่อทำให้ Monero Daemon เป็นนิรนามอย่างสมบูรณ์</translation>
+        <translation>เปิดใช้งาน RPC ที่ซ่อนอยู่ด้วย โหนด &gt; TOR &gt; ส่งข้อมูลทั้งหมดผ่านเครือข่าย Tor เพื่อทำให้ Monero Daemon เป็นนิรนามอย่างสมบูรณ์</translation>
     </message>
 </context>
 <context>
@@ -950,7 +950,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="156"/>
         <source>Route All Through Tor</source>
-        <translation>เส้นทางผ่านเมืองทอร์ทั้งหมด</translation>
+        <translation>ส่งข้อมูลทั้งหมดผ่านเครือข่าย Tor</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
@@ -1490,7 +1490,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
         <translation>โปรดตั้งรหัสผ่านผู้ดูแลระบบ รหัสผ่านผู้ดูแลระบบต้องมีความยาวอย่างน้อย 8 ตัวอักษร และต้องประกอบด้วยตัวอักษรใหญ่และตัวอักษรเล็ก ตัวเลข และตัวอักษรพิเศษ
 
-รหัสผ่านผู้ดูแลระบบใช้เพื่อเชื่อมต่อกับ Nodo จากระยะไกลผ่าน SSH สามารถเปลี่ยนรหัสผ่านได้ในภายหลังที่ DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</translation>
+รหัสผ่านผู้ดูแลระบบใช้เพื่อเชื่อมต่อกับ Nodo จากระยะไกลผ่าน SSH สามารถเปลี่ยนรหัสผ่านได้ในภายหลังที่ อุปกรณ์ &gt; ระบบ &gt; การดูแลระบบและ SSH.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
@@ -1545,7 +1545,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <translation>โปรดตั้งรหัส PIN ล็อก 6 หลัก รหัส PIN ล็อกนี้ใช้เพื่อปลดล็อกอุปกรณ์
 
-สามารถเปลี่ยนรหัสได้ในภายหลังที่ DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</translation>
+สามารถเปลี่ยนรหัสได้ในภายหลังที่ อุปกรณ์ &gt; ระบบ &gt; การตั้งค่า PIN.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
@@ -1576,7 +1576,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="126"/>
         <source>NODE</source>
-        <translation>NODE</translation>
+        <translation>โหนด</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="153"/>
@@ -2053,12 +2053,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>
         <source>Time</source>
-        <translation type="unfinished"></translation>
+        <translation>เวลา</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>
         <source>MoneroPay</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="102"/>
@@ -2329,8 +2329,8 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>ระบบจะปิดตัวใน 5 วินาที
-ปล่อยมือเพื่อยกเลิก</translation>
+        <translation>จะปิดเครื่องใน 5 วินาที.
+ปล่อยมือเพื่อยกเลิก.</translation>
     </message>
 </context>
 </TS>
