@@ -2135,7 +2135,7 @@ Den kan endres senere under ENHET &gt; SYSTEM &gt; PIN-INNSTILLINGER.</translati
     <message>
         <location filename="../qml/NodoTimezones.qml" line="9"/>
         <source>(UTC +03:00) Moscow Standard Time (MSK)</source>
-        <translation>(UTC +03:00) Moskva-Tid (MSK)</translation>
+        <translation>(UTC +03:00) Moskva Tid (MSK)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="10"/>
@@ -2145,7 +2145,7 @@ Den kan endres senere under ENHET &gt; SYSTEM &gt; PIN-INNSTILLINGER.</translati
     <message>
         <location filename="../qml/NodoTimezones.qml" line="11"/>
         <source>(UTC +04:00) Gulf Standard Time (GST)</source>
-        <translation>(UTC +04:00) Gulf-Standardtid (GST)</translation>
+        <translation>(UTC +04:00) Gulf Standardtid (GST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="12"/>
@@ -2165,22 +2165,22 @@ Den kan endres senere under ENHET &gt; SYSTEM &gt; PIN-INNSTILLINGER.</translati
     <message>
         <location filename="../qml/NodoTimezones.qml" line="15"/>
         <source>(UTC +05:45) Nepal Time (NPT)</source>
-        <translation>(UTC +05:45) Nepal-Tid (NPT)</translation>
+        <translation>(UTC +05:45) Nepal Tid (NPT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="16"/>
         <source>(UTC +06:00) Bangladesh Standard Time (BST)</source>
-        <translation>(UTC +06:00) Bangladesh-Standardtid (BST)</translation>
+        <translation>(UTC +06:00) Bangladesh Standardtid (BST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="17"/>
         <source>(UTC +06:30) Myanmar Time (MMT)</source>
-        <translation>(UTC +06:30) Myanmar-Tid (MMT)</translation>
+        <translation>(UTC +06:30) Myanmar Tid (MMT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="18"/>
         <source>(UTC +07:00) Indochina Time (ICT)</source>
-        <translation>(UTC +07:00) Indokina-Tid (ICT)</translation>
+        <translation>(UTC +07:00) Indokina Tid (ICT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="19"/>
@@ -2210,17 +2210,17 @@ Den kan endres senere under ENHET &gt; SYSTEM &gt; PIN-INNSTILLINGER.</translati
     <message>
         <location filename="../qml/NodoTimezones.qml" line="24"/>
         <source>(UTC +10:30) Lord Howe Standard Time (LHST)</source>
-        <translation>(UTC +10:30) Lord Howe-Standardtid (LHST)</translation>
+        <translation>(UTC +10:30) Lord Howe Standardtid (LHST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="25"/>
         <source>(UTC +11:00) Solomon Islands Time (SBT)</source>
-        <translation>(UTC +11:00) Salomonøyene-Tid (SBT)</translation>
+        <translation>(UTC +11:00) Salomonøyene Tid (SBT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="26"/>
         <source>(UTC +11:30) Norfolk Time (NFT)</source>
-        <translation>(UTC +11:30) Norfolk-Tid (NFT)</translation>
+        <translation>(UTC +11:30) Norfolk Tid (NFT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="27"/>
@@ -2235,12 +2235,12 @@ Den kan endres senere under ENHET &gt; SYSTEM &gt; PIN-INNSTILLINGER.</translati
     <message>
         <location filename="../qml/NodoTimezones.qml" line="29"/>
         <source>(UTC +13:00) Tonga Time (TOT)</source>
-        <translation>(UTC +13:00) Tonga-Tid (TOT)</translation>
+        <translation>(UTC +13:00) Tonga Tid (TOT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="30"/>
         <source>(UTC +14:00) Line Islands Time (LINT)</source>
-        <translation>(UTC +14:00) Line Islands-Tid (LINT)</translation>
+        <translation>(UTC +14:00) Line Islands Tid (LINT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="31"/>
@@ -2250,7 +2250,7 @@ Den kan endres senere under ENHET &gt; SYSTEM &gt; PIN-INNSTILLINGER.</translati
     <message>
         <location filename="../qml/NodoTimezones.qml" line="32"/>
         <source>(UTC -02:00) Fernando de Noronha Time (FNT)</source>
-        <translation>(UTC -02:00) Fernando de Noronha-Tid (FNT)</translation>
+        <translation>(UTC -02:00) Fernando de Noronha Tid (FNT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="33"/>
@@ -2260,7 +2260,7 @@ Den kan endres senere under ENHET &gt; SYSTEM &gt; PIN-INNSTILLINGER.</translati
     <message>
         <location filename="../qml/NodoTimezones.qml" line="34"/>
         <source>(UTC -03:30) Newfoundland Standard Time (NST)</source>
-        <translation>(UTC -03:30) Newfoundland-Standardtid (NST)</translation>
+        <translation>(UTC -03:30) Newfoundland Standardtid (NST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="35"/>
@@ -2295,7 +2295,7 @@ Den kan endres senere under ENHET &gt; SYSTEM &gt; PIN-INNSTILLINGER.</translati
     <message>
         <location filename="../qml/NodoTimezones.qml" line="41"/>
         <source>(UTC -09:00) Alaska Standard Time (AKST)</source>
-        <translation>(UTC -09:00) Alaska-Standardtid (AKST)</translation>
+        <translation>(UTC -09:00) Alaska Standardtid (AKST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="42"/>
@@ -2310,12 +2310,12 @@ Den kan endres senere under ENHET &gt; SYSTEM &gt; PIN-INNSTILLINGER.</translati
     <message>
         <location filename="../qml/NodoTimezones.qml" line="44"/>
         <source>(UTC -12:00) Baker Island Time (BIT)</source>
-        <translation>(UTC -12:00) Baker Island-Tid (BIT)</translation>
+        <translation>(UTC -12:00) Baker Island Tid (BIT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="45"/>
         <source>(UTC -13:00) Niue Time (NUT)</source>
-        <translation>(UTC -13:00) Niue-Tid (NUT)</translation>
+        <translation>(UTC -13:00) Niue Tid (NUT)</translation>
     </message>
 </context>
 <context>
