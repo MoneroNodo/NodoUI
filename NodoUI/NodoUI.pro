@@ -127,8 +127,6 @@ TRANSLATIONS += \
     i18n/NodoUI_vi_VN.ts \
     i18n/NodoUI_zh_CN.ts \
     i18n/NodoUI_zh_Hant.ts \
-    i18n/NodoUI_zh_HK.ts \
-    i18n/NodoUI_zh_TW.ts \
 
 DISTFILES += \
     i18n/NodoUI_en.qm \
