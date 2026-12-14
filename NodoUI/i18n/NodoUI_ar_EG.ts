@@ -252,7 +252,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
         <source>ADMIN &amp; SSH</source>
-        <translation>إدارة وSSH</translation>
+        <translation>إدارة و SSH</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="72"/>
@@ -367,7 +367,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
         <source>MoneroPay</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="238"/>
@@ -377,7 +377,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="263"/>
         <source>Updates will still run for Monero, LWS and MoneroPay.</source>
-        <translation>ستستمر عمليات التحديث لـ Monero وLWS وMoneroPay.</translation>
+        <translation>ستستمر عمليات التحديث لـ Monero و LWS و MoneroPay.</translation>
     </message>
 </context>
 <context>
@@ -710,7 +710,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="120"/>
         <source>MONEROPAY DEPOSIT ADDRESS</source>
-        <translation>عنوان الإيداع في MoneroPay</translation>
+        <translation>عنوان الإيداع في MONEROPAY</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="132"/>
@@ -834,7 +834,8 @@ https://github.com/monero-project/meta/issues/1124</source>
 
 يُعد حظر عناوين IP بشكل افتراضي أمرًا ممكنًا من الناحية التقنية، ولكنه سيشكل سابقة لحظر عناوين IP من خلال عملية اتخاذ قرار غير لامركزية. وقد قرر مختبر أبحاث مونيرو (MRL) أن يطلب من مشغلي العقد حظر هذه العناوين IP طواعيةً بدلاً من حظرها بشكل افتراضي. نوصي بتفعيل جميع قوائم الحظر حتى يتم التوصل إلى حل أكثر ديمومة.
 
-يمكن العثور على مزيد من المعلومات حول هذه المسألة والأسئلة الشائعة في مستودع مونيرو الرسمي: https://github.com/monero-project/meta/issues/1124</translation>
+يمكن العثور على مزيد من المعلومات حول هذه المسألة والأسئلة الشائعة في مستودع مونيرو الرسمي:
+https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -1487,7 +1488,9 @@ https://github.com/monero-project/meta/issues/1124</source>
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>يرجى تعيين كلمة مرور المسؤول. يجب أن تتكون كلمة مرور المسؤول من 8 أحرف على الأقل، وتشمل أحرفًا كبيرة وصغيرة، ورقمًا، وحرفًا خاصًّا. تُستخدم كلمة مرور المسؤول للاتصال بـ Nodo عن بُعد عبر SSH. ويمكن تغييرها لاحقًا من خلال «DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH».</translation>
+        <translation>يرجى تعيين كلمة مرور المسؤول. يجب أن تتكون كلمة مرور المسؤول من 8 أحرف على الأقل، وتشمل أحرفًا كبيرة وصغيرة، ورقمًا، وحرفًا خاصًّا.
+        
+ تُستخدم كلمة مرور المسؤول للاتصال بـ Nodo عن بُعد عبر SSH. ويمكن تغييرها لاحقًا من خلال الجهاز &gt; النظام &gt; إدارة و SSH.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
@@ -1529,7 +1532,8 @@ https://github.com/monero-project/meta/issues/1124</source>
 
 يُعد حظر عناوين IP بشكل افتراضي أمرًا ممكنًا من الناحية التقنية، ولكنه سيشكل سابقة لحظر عناوين IP من خلال عملية اتخاذ قرار غير لامركزية. وقد قرر مختبر أبحاث مونيرو (MRL) أن يطلب من مشغلي العقد حظر هذه العناوين IP طواعيةً بدلاً من حظرها بشكل افتراضي. نوصي بتفعيل جميع قوائم الحظر حتى يتم التوصل إلى حل أكثر ديمومة.
 
-يمكن العثور على مزيد من المعلومات حول هذه المسألة والأسئلة الشائعة في مستودع مونيرو الرسمي: https://github.com/monero-project/meta/issues/1124</translation>
+يمكن العثور على مزيد من المعلومات حول هذه المسألة والأسئلة الشائعة في مستودع مونيرو الرسمي:
+https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -1539,7 +1543,9 @@ https://github.com/monero-project/meta/issues/1124</source>
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>يرجى تعيين رقم التعريف الشخصي (PIN) للقفل المكون من 6 أرقام. يُستخدم رقم التعريف الشخصي (PIN) للقفل لإلغاء قفل الجهاز. يمكن تغييره لاحقًا من خلال «الجهاز» &gt; «النظام» &gt; «إعدادات رقم التعريف الشخصي (PIN)».</translation>
+        <translation>يرجى تعيين رقم التعريف الشخصي (PIN) للقفل المكون من 6 أرقام. يُستخدم رقم التعريف الشخصي (PIN) للقفل لإلغاء قفل الجهاز.
+        
+ يمكن تغييره لاحقًا من خلال الجهاز &gt; النظام &gt; إعدادات الرقم السري.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
@@ -2052,7 +2058,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>
         <source>MoneroPay</source>
-        <translation>MONEROPAY</translation>
+        <translation>MoneroPay</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="102"/>
@@ -2062,7 +2068,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="107"/>
         <source>SYNCHRONIZED (100%)</source>
-        <translation>متزامن (100٪)</translation>
+        <translation>متزامن (100%)</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="111"/>
@@ -2323,7 +2329,8 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>إيقاف التشغيل في 5 ثوانٍ. رفع لإلغاء.</translation>
+        <translation>.إيقاإيقاف التشغيل خلال 5 ثوانٍ
+.أفلِت للإلغاء</translation>
     </message>
 </context>
 </TS>
