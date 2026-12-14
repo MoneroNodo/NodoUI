@@ -1490,7 +1490,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
         <translation>لطفاً رمز عبور ادمین خود را تنظیم کنید. رمز عبور ادمین باید حداقل ۸ کاراکتر باشد و شامل حروف بزرگ و کوچک، عدد و یک کاراکتر ویژه باشد.
 
-رمز عبور ادمین برای اتصال از راه دور به Nodo از طریق SSH استفاده می‌شود. این رمز عبور را می‌توان بعداً در بخش DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH تغییر داد.</translation>
+رمز عبور ادمین برای اتصال از راه دور به Nodo از طریق SSH استفاده می‌شود. این رمز عبور را می‌توان بعداً در بخش دستگاه &gt; سیستم &gt; ADMIN &amp; SSH تغییر داد.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
@@ -1545,7 +1545,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <translation>لطفاً پین قفل ۶ رقمی خود را تنظیم کنید. پین قفل برای باز کردن قفل دستگاه استفاده می‌شود.
 
-این پین را می‌توان بعداً در مسیر DEVICE &gt; SYSTEM &gt; PIN SETTINGS تغییر داد.</translation>
+این پین را می‌توان بعداً در مسیر دستگاه &gt; سیستم &gt; تنظیمات پین تغییر داد.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
@@ -2053,7 +2053,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>
         <source>Time</source>
-        <translation type="unfinished"></translation>
+        <translation>زمان</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="423"/>
