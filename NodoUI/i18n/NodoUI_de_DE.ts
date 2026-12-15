@@ -1488,7 +1488,9 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>Bitte legen Sie Ihr Administratorpasswort fest. Das Administratorpasswort muss mindestens 8 Zeichen lang sein und Groß- und Kleinbuchstaben, eine Ziffer sowie ein Sonderzeichen enthalten. Das Administratorpasswort wird verwendet, um über SSH eine Fernverbindung zu Nodo herzustellen. Es kann später unter „DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH“ geändert werden.</translation>
+        <translation>Bitte legen Sie Ihr Administratorpasswort fest. Das Administratorpasswort muss mindestens 8 Zeichen lang sein und Groß- und Kleinbuchstaben, eine Ziffer sowie ein Sonderzeichen enthalten.
+        
+Das Administratorpasswort wird verwendet, um über SSH eine Fernverbindung zu Nodo herzustellen. Es kann später unter GERÄT &gt; SYSTEM &gt; ADMIN &amp; SSH geändert werden.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
@@ -1541,7 +1543,9 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>Bitte legen Sie Ihre 6-stellige Sperr-PIN fest. Die Sperr-PIN dient zum Entsperren des Geräts. Sie kann später unter „GERÄT &gt; SYSTEM &gt; PIN-EINSTELLUNGEN“ geändert werden.</translation>
+        <translation>Bitte legen Sie Ihre 6-stellige Sperr-PIN fest. Die Sperr-PIN dient zum Entsperren des Geräts.
+        
+Sie kann später unter GERÄT &gt; SYSTEM &gt; PIN-EINSTELLUNGEN geändert werden.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
@@ -1851,7 +1855,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/NodoMessages.qml" line="80"/>
         <location filename="../qml/NodoMessages.qml" line="119"/>
         <source>No network device found!</source>
-        <translation>Es wurde kein Netzwerkgerät gefunden!</translation>
+        <translation>Es wurde kein netzwerkgerät gefunden!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="83"/>
