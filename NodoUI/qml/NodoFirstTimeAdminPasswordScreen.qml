@@ -107,7 +107,7 @@ Item {
                 font.pixelSize: NodoSystem.textFontSize
                 verticalAlignment: Text.AlignVCenter
                 wrapMode: Text.WordWrap
-                width: 380
+                width: NodoSystem.buttonWidth
                 height: NodoSystem.nodoItemHeight
                 color: nodoControl.appTheme ? NodoSystem.dataFieldTextColorNightModeOn  : NodoSystem.dataFieldTextColorNightModeOff
             }
@@ -141,7 +141,7 @@ Item {
             anchors.top: adminPasswordRect.top
             anchors.left: adminPasswordRect.left
             anchors.right: adminPasswordRect.right
-            height: 260
+            height: 350
             color: "black"
             Text {
                 text: qsTr("Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.\n"+
@@ -162,7 +162,7 @@ Item {
             anchors.topMargin: NodoSystem.nodoTopMargin
             width: inputFieldWidth
             height: NodoSystem.nodoItemHeight
-            itemSize: labelSize
+            itemSize: adminPasswordField.paintedWidth + 1
             itemText: qsTr("New Admin Password")
             valueFontSize: NodoSystem.monospaceInfoFontSize
             fontFamily: NodoSystem.fontJetBrainsMono.name
@@ -199,7 +199,7 @@ Item {
             anchors.left: adminPasswordRect.left
             anchors.top: adminPasswordField.bottom
             anchors.topMargin: NodoSystem.nodoTopMargin
-            width: inputFieldWidth
+            width: adminPasswordReenterField.paintedWidth + 1
             height: NodoSystem.nodoItemHeight
             itemSize: labelSize
             valueFontSize: NodoSystem.monospaceInfoFontSize

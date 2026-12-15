@@ -11,7 +11,7 @@ Item {
     anchors.leftMargin: 20
 
     property int labelSize: 0
-    property int inputFieldWidth: 700
+    property int inputFieldWidth: 1000
     property bool inputFieldReadOnly: false
     signal openNextScreen(int screenID)
 
@@ -62,7 +62,7 @@ Item {
             anchors.right: lockPinRect.right
             anchors.topMargin: NodoSystem.nodoTopMargin
             anchors.leftMargin: 20
-            height: 140
+            height: 350
             color: "black"
             Text {
                 text: qsTr("Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.\n\nIt can be changed later on DEVICE > SYSTEM > PIN SETTINGS.")
@@ -81,7 +81,7 @@ Item {
             anchors.topMargin: NodoSystem.nodoTopMargin * 2
             width: inputFieldWidth
             height: NodoSystem.nodoItemHeight
-            itemSize: 380
+            itemSize: lockPINField.paintedWidth + 1
             itemText: qsTr("New Lock PIN")
             valueFontSize: NodoSystem.monospaceInfoFontSize
             fontFamily: NodoSystem.fontJetBrainsMono.name
@@ -101,7 +101,7 @@ Item {
             anchors.topMargin: NodoSystem.nodoTopMargin
             width: inputFieldWidth
             height: NodoSystem.nodoItemHeight
-            itemSize: 380
+            itemSize: lockPINReenterField.paintedWidth + 1
             itemText: qsTr("Re-enter Lock PIN")
             valueFontSize: NodoSystem.monospaceInfoFontSize
             fontFamily: NodoSystem.fontJetBrainsMono.name
