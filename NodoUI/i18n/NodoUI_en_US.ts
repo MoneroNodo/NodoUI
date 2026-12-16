@@ -1487,7 +1487,9 @@ More info on this issue and FAQs can be found on Monero's Official Repo: https:/
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character. The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</translation>
+        <translation>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
+        
+The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
@@ -1539,7 +1541,9 @@ More info on this issue and FAQs can be found on Monero's Official Repo: https:/
         <source>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
 
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
-        <translation>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device. It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</translation>
+        <translation>Please set your 6 digit Lock PIN. The Lock PIN is used to unlock the device.
+        
+It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
@@ -2323,7 +2327,8 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>Shutdown in 5 seconds. Release to Cancel.</translation>
+        <translation>Shutdown in 5 seconds.
+Release to Cancel.</translation>
     </message>
 </context>
 </TS>
