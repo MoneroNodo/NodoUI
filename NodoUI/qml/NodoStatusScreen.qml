@@ -306,7 +306,7 @@ Rectangle {
             itemText: qsTr("Grey Peerlist")
             valueText: nodoSystemStatus.getIntValueFromKey("grey_peerlist_size")
         }
-*/
+
         NodoInfoField {
             id: updateAvailableField
             anchors.left: syncStatusField.left
@@ -318,7 +318,7 @@ Rectangle {
             itemText: qsTr("Update")
             valueText: (true === nodoSystemStatus.getBoolValueFromKey("update_available")) ? qsTr("Update available") : qsTr("Up to date")
         }
-
+*/
         NodoInfoField {
             id: networkConnectionField
             anchors.left: syncStatusField.left
