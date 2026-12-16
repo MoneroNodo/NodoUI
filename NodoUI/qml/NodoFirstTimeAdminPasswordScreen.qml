@@ -199,9 +199,9 @@ Item {
             anchors.left: adminPasswordRect.left
             anchors.top: adminPasswordField.bottom
             anchors.topMargin: NodoSystem.nodoTopMargin
-            width: adminPasswordReenterField.paintedWidth + 1
+            width: inputFieldWidth
             height: NodoSystem.nodoItemHeight
-            itemSize: labelSize
+            itemSize: adminPasswordReenterField.paintedWidth + 1
             valueFontSize: NodoSystem.monospaceInfoFontSize
             fontFamily: NodoSystem.fontJetBrainsMono.name
             itemText: qsTr("Re-enter Admin Password")
