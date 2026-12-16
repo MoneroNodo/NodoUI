@@ -214,7 +214,7 @@ Rectangle {
             anchors.top: syncStatus.top
             anchors.topMargin: componentTopMargin
             anchors.leftMargin: componentLeftMargin
-            width: syncStatusTabName.paintedWidth
+            width: syncStatus.width
             height: 15
             text: qsTr("MONERO DAEMON")
             verticalAlignment: Text.AlignBottom
@@ -355,7 +355,7 @@ Rectangle {
             anchors.top: systemStatus.top
             anchors.topMargin: componentTopMargin
             anchors.leftMargin: componentLeftMargin
-            width: systemStatusTabName.paintedWidth
+            width: systemStatus.width
             height: 15
             text: qsTr("SERVICES")
             verticalAlignment: Text.AlignBottom
@@ -449,7 +449,7 @@ Rectangle {
             anchors.top: hardwareStatus.top
             anchors.topMargin: componentTopMargin
             anchors.leftMargin: componentLeftMargin
-            width: hardwareStatusTabName.paintedWidth
+            width: hardwareStatus.width
             height: 15
             text: qsTr("SYSTEM")
             verticalAlignment: Text.AlignBottom
