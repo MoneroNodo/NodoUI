@@ -154,11 +154,7 @@ ApplicationWindow {
             anchors.fill: parent
             Component.onCompleted: {
                 mainAppStackView.push(nodoControl.isFirstBootConfigDone() ? "NodoHomeScreen.qml" : "NodoFirstTimeSetupScreen.qml")
-                if(nodoControl.isLockPinEnabled()) {
-                    nodoControl.closePopup()
-                    mainAppWindow.screenLocked = true
-                    mainAppStackView.push("NodoLockScreen.qml");
-                }
+                mainAppWindowMainRect.doScreenLock();
 
             }
             pushEnter: Transition {
@@ -209,7 +205,8 @@ ApplicationWindow {
                                }
 
                                mainAppWindow.screenSaverActive = false
-                               mainAppWindowMainRect.doScreenLock();
+                               if (mainAppWindow.screenLocked === false)
+                                   mainAppWindowMainRect.doScreenLock();
                            }
                            else
                            {
@@ -263,6 +260,8 @@ ApplicationWindow {
 
         function doScreenLock()
         {
+            if (!nodoControl.isFirstBootConfigDone())
+                return;
             if(nodoControl.isLockPinEnabled() &&
             (mainAppWindow.screenLocked === false || mainAppWindow.screenSaverActive === false))
             {
