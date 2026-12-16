@@ -465,7 +465,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: uptimeField.paintedWidth
+            itemSize: 300
             itemText: qsTr("CPU")
             valueText: systemMessages.messages[NodoMessages.Message.Loading]
         }
@@ -477,7 +477,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: uptimeField.paintedWidth
+            itemSize: cpuTemperatureField.paintedWidth
             itemText: qsTr("Temperature")
             valueText: systemMessages.messages[NodoMessages.Message.Loading]
         }
@@ -489,7 +489,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: uptimeField.paintedWidth
+            itemSize: 300
             itemText: qsTr("RAM")
             valueText: systemMessages.messages[NodoMessages.Message.Loading]
         }
@@ -501,7 +501,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: uptimeField.paintedWidth
+            itemSize: 300
             itemText: qsTr("SSD")
             valueText: systemMessages.messages[NodoMessages.Message.Loading]
         }
@@ -513,7 +513,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: uptimeField.paintedWidth
+            itemSize: 300
             itemText: qsTr("eMMC")
             valueText: systemMessages.messages[NodoMessages.Message.Loading]
         }
@@ -525,7 +525,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: uptimeField.paintedWidth
+            itemSize: 300
             itemText: qsTr("Time")
             valueText: systemMessages.messages[NodoMessages.Message.Loading]
         }
