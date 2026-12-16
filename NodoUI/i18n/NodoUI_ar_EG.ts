@@ -853,7 +853,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>تمكين RPC المخفي باستخدام NODO &gt; TOR &gt; توجيه كل شيء عبر Tor، لإخفاء هوية Monero Daemon تمامًا.</translation>
+        <translation>تمكين RPC المخفي باستخدام العقدة &gt; TOR &gt; توجيه كل شيء عبر Tor، لإخفاء هوية Monero Daemon تمامًا.</translation>
     </message>
 </context>
 <context>
@@ -912,7 +912,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="79"/>
         <source>Private Node</source>
-        <translation>Nodo خاص</translation>
+        <translation>العقدة خاص</translation>
     </message>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="105"/>
@@ -1576,7 +1576,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="126"/>
         <source>NODE</source>
-        <translation>NODO</translation>
+        <translation>العقدة</translation>
     </message>
     <message>
         <location filename="../qml/NodoHomeScreen.qml" line="153"/>
