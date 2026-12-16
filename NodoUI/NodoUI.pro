@@ -113,7 +113,6 @@ TRANSLATIONS += \
     i18n/NodoUI_ru_RU.ts \
     i18n/NodoUI_sr_RS.ts \
     i18n/NodoUI_sv_SE.ts \
-    i18n/NodoUI_th_TH.ts \
     i18n/NodoUI_tr_TR.ts \
     i18n/NodoUI_uk_UA.ts \
     i18n/NodoUI_ur_PK.ts \
