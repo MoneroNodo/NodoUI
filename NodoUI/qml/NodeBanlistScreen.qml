@@ -187,7 +187,7 @@ Item {
     Text {
         id: nodeBanlistScreenDescription
         height: nodeBanlistScreenDescription.paintedHeight
-        width: parent.width
+        width: parent.width - 10
         anchors.top: applyBanlistButton.bottom
         anchors.left: nodeBanlistScreen.left
         anchors.leftMargin: NodoSystem.cardLeftMargin

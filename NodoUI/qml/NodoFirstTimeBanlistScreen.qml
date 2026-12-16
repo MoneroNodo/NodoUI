@@ -75,7 +75,7 @@ Item {
     Text {
         id: nodoFirstTimeBanlistScreenDescription
         height: nodoFirstTimeBanlistScreenDescription.paintedHeight
-        width: parent.width
+        width: parent.width - 10
         anchors.top: applyBanlistButton.bottom
         anchors.left: nodoFirstTimeBanlistScreen.left
         anchors.leftMargin: NodoSystem.cardLeftMargin
