@@ -93,7 +93,7 @@ Rectangle {
         incomingConnectionsField.valueText = nodoSystemStatus.getIntValueFromKey("incoming_connections_count")
         //whitePeerlistSizeField.valueText = nodoSystemStatus.getIntValueFromKey("white_peerlist_size")
         //greyPeerlistSizeField.valueText = nodoSystemStatus.getIntValueFromKey("grey_peerlist_size")
-        updateAvailableField.valueText = (true === nodoSystemStatus.getBoolValueFromKey("update_available")) ? qsTr("Update available") : qsTr("Up to date")
+        //updateAvailableField.valueText = (true === nodoSystemStatus.getBoolValueFromKey("update_available")) ? qsTr("Update available") : qsTr("Up to date")
     }
 
     function updateSyncPercentage(statusCode, syncPercentage) {
@@ -326,7 +326,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: 330//labelSize + 40
+            itemSize: 330
             itemText: qsTr("Network")
         }
     }
@@ -465,7 +465,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: 300
+            itemSize: labelSize
             itemText: qsTr("CPU")
             valueText: systemMessages.messages[NodoMessages.Message.Loading]
         }
@@ -477,7 +477,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: cpuTemperatureField.paintedWidth
+            itemSize: labelSize
             itemText: qsTr("Temperature")
             valueText: systemMessages.messages[NodoMessages.Message.Loading]
         }
@@ -489,7 +489,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: 300
+            itemSize: labelSize
             itemText: qsTr("RAM")
             valueText: systemMessages.messages[NodoMessages.Message.Loading]
         }
@@ -501,7 +501,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: 300
+            itemSize: labelSize
             itemText: qsTr("SSD")
             valueText: systemMessages.messages[NodoMessages.Message.Loading]
         }
@@ -513,7 +513,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: 300
+            itemSize: labelSize
             itemText: qsTr("eMMC")
             valueText: systemMessages.messages[NodoMessages.Message.Loading]
         }
@@ -525,7 +525,7 @@ Rectangle {
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
-            itemSize: 300
+            itemSize: labelSize
             itemText: qsTr("Time")
             valueText: systemMessages.messages[NodoMessages.Message.Loading]
         }

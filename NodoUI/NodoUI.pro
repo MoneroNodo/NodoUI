@@ -96,7 +96,6 @@ TRANSLATIONS += \
     i18n/NodoUI_et_EE.ts \
     i18n/NodoUI_fa_IR.ts \
     i18n/NodoUI_fi_FI.ts \
-    i18n/NodoUI_fil_PH.ts \
     i18n/NodoUI_fr_FR.ts \
     i18n/NodoUI_he_IL.ts \
     i18n/NodoUI_hi_IN.ts \
@@ -105,7 +104,6 @@ TRANSLATIONS += \
     i18n/NodoUI_is_IS.ts \
     i18n/NodoUI_it_IT.ts \
     i18n/NodoUI_ja_JP.ts \
-    i18n/NodoUI_kl_GL.ts \
     i18n/NodoUI_ko_KR.ts \
     i18n/NodoUI_nb_NO.ts \
     i18n/NodoUI_nl_NL.ts \
@@ -113,8 +111,6 @@ TRANSLATIONS += \
     i18n/NodoUI_pt_BR.ts \
     i18n/NodoUI_ro_RO.ts \
     i18n/NodoUI_ru_RU.ts \
-    i18n/NodoUI_sk_SK.ts \
-    i18n/NodoUI_sl_SI.ts \
     i18n/NodoUI_sr_RS.ts \
     i18n/NodoUI_sv_SE.ts \
     i18n/NodoUI_th_TH.ts \
