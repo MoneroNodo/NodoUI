@@ -214,11 +214,11 @@ Rectangle {
             anchors.top: syncStatus.top
             anchors.topMargin: componentTopMargin
             anchors.leftMargin: componentLeftMargin
-            width: syncStatus.width
+            width: parent.width
             height: 15
             text: qsTr("MONERO DAEMON")
             verticalAlignment: Text.AlignBottom
-            horizontalAlignment: Text.AlignHCenter
+            horizontalAlignment: Text.AlignLeft
             font.pixelSize: NodoSystem.descriptionTitleFontSize
             color: nodoControl.appTheme ? NodoSystem.descriptionTextFontColorNightModeOn : NodoSystem.descriptionTextFontColorNightModeOff
         }
@@ -355,11 +355,11 @@ Rectangle {
             anchors.top: systemStatus.top
             anchors.topMargin: componentTopMargin
             anchors.leftMargin: componentLeftMargin
-            width: systemStatus.width
+            width: parent.width
             height: 15
             text: qsTr("SERVICES")
             verticalAlignment: Text.AlignBottom
-            horizontalAlignment: Text.AlignHCenter
+            horizontalAlignment: Text.AlignLeft
             font.pixelSize: NodoSystem.descriptionTitleFontSize
             color: nodoControl.appTheme ? NodoSystem.descriptionTextFontColorNightModeOn : NodoSystem.descriptionTextFontColorNightModeOff
         }
@@ -449,11 +449,11 @@ Rectangle {
             anchors.top: hardwareStatus.top
             anchors.topMargin: componentTopMargin
             anchors.leftMargin: componentLeftMargin
-            width: hardwareStatus.width
+            width: parent.width
             height: 15
             text: qsTr("SYSTEM")
             verticalAlignment: Text.AlignBottom
-            horizontalAlignment: Text.AlignHCenter
+            horizontalAlignment: Text.AlignLeft
             font.pixelSize: NodoSystem.descriptionTitleFontSize
             color: nodoControl.appTheme ? NodoSystem.descriptionTextFontColorNightModeOn : NodoSystem.descriptionTextFontColorNightModeOff
         }
