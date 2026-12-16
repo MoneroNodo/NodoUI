@@ -322,7 +322,7 @@ Rectangle {
         NodoInfoField {
             id: networkConnectionField
             anchors.left: syncStatusField.left
-            anchors.top: updateAvailableField.bottom
+            anchors.top: incomingConnectionsField.bottom
             anchors.topMargin: fieldTopMargin
             width: parent.width - (componentLeftMargin*2)
             height: statusScreenInfoFieldHeight
