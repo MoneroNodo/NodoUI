@@ -11,7 +11,7 @@ Item {
     anchors.leftMargin: 20
 
     property int labelSize: 0
-    property int inputFieldWidth: 1200
+    property int inputFieldWidth: 1250
     property bool inputFieldReadOnly: false
     property bool isPasswordValid: false
 
