@@ -87,7 +87,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="270"/>
         <source>Start after</source>
-        <translation>Empieza después de</translation>
+        <translation>Empezar después de</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="289"/>
@@ -107,7 +107,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="380"/>
         <source>24-Hour Time</source>
-        <translation>Formato de 24 Horas</translation>
+        <translation>24-Horas Tiempo</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
@@ -805,7 +805,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="133"/>
         <source>DNS Banlist</source>
-        <translation>Lista de direcciones DNS bloqueadas</translation>
+        <translation>DNS Lista de Prohibición</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="145"/>
@@ -1513,7 +1513,7 @@ La contraseña de administrador se utiliza para conectarse a Nodo de forma remot
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="54"/>
         <source>Boog900, gui.xmr.pm, DNS Banlist</source>
-        <translation>Boog900, gui.xmr.pm, Lista de direcciones DNS bloqueadas</translation>
+        <translation>Boog900, gui.xmr.pm, DNS Lista de Prohibición</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="66"/>
@@ -1545,7 +1545,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <translation>Establece tu PIN de bloqueo de 6 dígitos. El PIN de bloqueo se utiliza para desbloquear el dispositivo.
         
-Se puede cambiar más adelante en DISPOSITIVO &gt; SISTEMA &gt; AJUSTES DE PIN.</translation>
+Se puede cambiar más adelante en DISPOSITIVO &gt; SISTEMA &gt; PIN CONFIGURACIÓN.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
