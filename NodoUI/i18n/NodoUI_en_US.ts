@@ -834,7 +834,8 @@ https://github.com/monero-project/meta/issues/1124</source>
 
 Blocking the IP addresses by default is technically possible, but it would set a precedent of blocking IP addresses by a decision making process that is not decentralized. MRL has decided to ask node operators to block these IP addresses voluntarily instead of by default. We recommend enabling all banlists until a more permanent solution can be found.
 
-More info on this issue and FAQs can be found on Monero's Official Repo: https://github.com/monero-project/meta/issues/1124</translation>
+More info on this issue and FAQs can be found on Monero's Official Repo:
+https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
@@ -1531,7 +1532,8 @@ https://github.com/monero-project/meta/issues/1124</source>
 
 Blocking the IP addresses by default is technically possible, but it would set a precedent of blocking IP addresses by a decision making process that is not decentralized. MRL has decided to ask node operators to block these IP addresses voluntarily instead of by default. We recommend enabling all banlists until a more permanent solution can be found.
 
-More info on this issue and FAQs can be found on Monero's Official Repo: https://github.com/monero-project/meta/issues/1124</translation>
+More info on this issue and FAQs can be found on Monero's Official Repo:
+https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
 <context>
