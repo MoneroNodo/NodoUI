@@ -398,7 +398,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="76"/>
         <source>RESCAN</source>
-        <translation>ПОВТОРНОЕ СКАНИРОВАНИЕ</translation>
+        <translation>СКАНИРОВАНИЕ</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="102"/>
@@ -408,7 +408,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="66"/>
         <source>Rescan Height</source>
-        <translation>Высота Повторного Сканирования</translation>
+        <translation>Высота Сканирования</translation>
     </message>
 </context>
 <context>
