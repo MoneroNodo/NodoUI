@@ -215,7 +215,7 @@ int Daemon::getBacklightLevel(void)
         QByteArray line = file.readLine();
         retVal = line.toInt(&ok, 10);
 
-        return (int)(retVal/m_scaleFactor);
+        return (int)((retVal-MIN_ALLOWED_BRIGHTNESS_LEVEL)/m_scaleFactor);
         file.close();
     }
 
