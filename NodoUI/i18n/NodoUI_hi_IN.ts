@@ -87,7 +87,7 @@
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="270"/>
         <source>Start after</source>
-        <translation>बाद में शुरू करें</translation>
+        <translation>शुरू करें</translation>
     </message>
     <message>
         <location filename="../qml/DeviceDisplayScreen.qml" line="289"/>
@@ -272,7 +272,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="105"/>
         <source>RESTART</source>
-        <translation>पुनः आरंभ करें</translation>
+        <translation>पुनः आरंभ</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="127"/>
@@ -308,7 +308,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="305"/>
         <source>Will delete all LWS data.</source>
-        <translation>सभी LWS डेटा हटा दिया जाएगा।</translation>
+        <translation>सभी LWS डेटा मिटा दिया जाएगा।</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="343"/>
@@ -318,7 +318,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
-        <translation>ब्लॉकचेन को हटाएँ और पुनः सिंक करें</translation>
+        <translation>ब्लॉकचेन को मिटाएँ और पुनः सिंक करें</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
@@ -362,7 +362,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="154"/>
         <source>Monero LWS</source>
-        <translation>मोनेरो एलडब्ल्यूएस</translation>
+        <translation>मोनेरो LWS</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="196"/>
@@ -377,7 +377,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="263"/>
         <source>Updates will still run for Monero, LWS and MoneroPay.</source>
-        <translation>अपडेट्स अभी भी मोनेरो, एलडब्ल्यूएस और मोनेरोपे के लिए चलेंगे।</translation>
+        <translation>अपडेट्स अभी भी मोनेरो, LWS और मोनेरोपे के लिए चलेंगे।</translation>
     </message>
 </context>
 <context>
@@ -393,7 +393,7 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="55"/>
         <source>Height</source>
-        <translation>कद</translation>
+        <translation>ऊंचाई</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="76"/>
@@ -428,7 +428,7 @@
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="134"/>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="163"/>
         <source>CLOSE</source>
-        <translation>बंद करें</translation>
+        <translation>बंद</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="126"/>
@@ -459,7 +459,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="265"/>
         <source>Adding wallets is not possible while the Monero Daemon is not synchronized.</source>
-        <translation>जब Monero Daemon सिंक्रोनाइज़ नहीं हुआ है, तब वॉलेट जोड़ना संभव नहीं है।</translation>
+        <translation>जब मोनेरो डेमन सिंक्रोनाइज़ नहीं हुआ है, तब वॉलेट जोड़ना संभव नहीं है।</translation>
     </message>
 </context>
 <context>
@@ -475,7 +475,7 @@
     <message>
         <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="55"/>
         <source>Height</source>
-        <translation>लंबाई</translation>
+        <translation>ऊंचाई</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="68"/>
@@ -511,7 +511,7 @@
     <message>
         <location filename="../qml/MoneroPayMainScreen.qml" line="86"/>
         <source>RECEIVE</source>
-        <translation>प्राप्त करें</translation>
+        <translation>प्राप्त</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayMainScreen.qml" line="102"/>
@@ -529,7 +529,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreen.qml" line="67"/>
         <source>CLEAR ALL PAYMENTS</source>
-        <translation>सभी भुगतान साफ़ करें</translation>
+        <translation>सभी भुगतान मिटाएँ</translation>
     </message>
 </context>
 <context>
@@ -567,17 +567,17 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="189"/>
         <source>CLEAR PAYMENT</source>
-        <translation>भुगतान पूरा</translation>
+        <translation>भुगतान मिटाएँ</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="203"/>
         <source>VIEW QR</source>
-        <translation>क्यूआर देखें</translation>
+        <translation>QR देखें</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="215"/>
         <source>CLOSE</source>
-        <translation>बंद करें</translation>
+        <translation>बंद</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="228"/>
@@ -592,7 +592,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreenDelegate.qml" line="180"/>
         <source>Note</source>
-        <translation>ध्यान दें</translation>
+        <translation>नोट</translation>
     </message>
 </context>
 <context>
@@ -625,7 +625,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentPreviewScreen.qml" line="91"/>
         <source>Note</source>
-        <translation>ध्यान दें</translation>
+        <translation>नोट</translation>
     </message>
 </context>
 <context>
@@ -663,7 +663,7 @@
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="88"/>
         <source>Note</source>
-        <translation>ध्यान दें</translation>
+        <translation>नोट</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPayReceivePaymentResultScreen.qml" line="187"/>
@@ -702,7 +702,7 @@
     <message>
         <location filename="../qml/MoneroPayReceiveRequestScreen.qml" line="227"/>
         <source>RECEIVE</source>
-        <translation>प्राप्त करें</translation>
+        <translation>प्राप्त</translation>
     </message>
 </context>
 <context>
@@ -725,7 +725,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="176"/>
         <source>CLEAR ADDRESS</source>
-        <translation>स्पष्ट पता</translation>
+        <translation>पता मिटायें</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="183"/>
@@ -751,7 +751,7 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="19"/>
         <source>kB/s</source>
-        <translation>केबी/सेकंड</translation>
+        <translation>kB/s</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
@@ -776,7 +776,7 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="406"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Monero Daemon परिवर्तनों को लागू करने के लिए पुनः आरंभ होगा।</translation>
+        <translation>मोनेरो डेमन परिवर्तनों को लागू करने के लिए पुनः आरंभ होगा।</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="252"/>
@@ -800,12 +800,12 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="102"/>
         <source>gui.xmr.pm</source>
-        <translation>ग्यूआई.एक्सएमआर.पीएम</translation>
+        <translation>gui.xmr.pm</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="133"/>
         <source>DNS Banlist</source>
-        <translation>डीएनएस प्रतिबंध सूची</translation>
+        <translation>DNS प्रतिबंध सूची</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="145"/>
@@ -820,7 +820,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="184"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Monero Daemon परिवर्तनों को लागू करने के लिए पुनः आरंभ होगा।</translation>
+        <translation>मोनेरो डेमन परिवर्तनों को लागू करने के लिए पुनः आरंभ होगा।</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="199"/>
@@ -843,7 +843,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="126"/>
         <source>Hidden RPC</source>
-        <translation>छिपा हुआ आरपीसी</translation>
+        <translation>छिपा RPC</translation>
     </message>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="159"/>
@@ -853,7 +853,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>Monero Daemon को पूरी तरह से गुमनाम बनाने के लिए, नोड &gt; टोर &gt; टोर के माध्यम से सभी मार्ग के साथ Hidden RPC सक्षम करें।</translation>
+        <translation>मोनेरो डेमन को पूरी तरह से गुमनाम बनाने के लिए, नोड &gt; टोर &gt; टोर के माध्यम से सभी मार्ग के साथ छिपा RPC सक्षम करें।</translation>
     </message>
 </context>
 <context>
@@ -932,7 +932,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="202"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Monero Daemon परिवर्तनों को लागू करने के लिए पुनः आरंभ होगा।</translation>
+        <translation>मोनेरो डेमन परिवर्तनों को लागू करने के लिए पुनः आरंभ होगा।</translation>
     </message>
 </context>
 <context>
@@ -960,7 +960,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="204"/>
         <source>Onion Address</source>
-        <translation>प्याज का पता</translation>
+        <translation>प्याज पता</translation>
     </message>
 </context>
 <context>
@@ -1513,7 +1513,7 @@ The Admin Password is used to connect to Nodo remotely via SSH. It can be change
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="54"/>
         <source>Boog900, gui.xmr.pm, DNS Banlist</source>
-        <translation>बूग900, gui.xmr.pm, डीएनएस बैनलिस्ट</translation>
+        <translation>बूग900, gui.xmr.pm, DNS प्रतिबंध सूची</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="66"/>
@@ -1604,7 +1604,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="109"/>
         <source>Lock after</source>
-        <translation>ताला लगाने के बाद</translation>
+        <translation>ताला लगाएं</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockPinControlScreen.qml" line="138"/>
@@ -1844,12 +1844,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoMessages.qml" line="151"/>
         <source>Starting</source>
-        <translation>शुरू हो रहा है</translation>
+        <translation>शुरू हो रहा</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="152"/>
         <source>Stopping</source>
-        <translation>रुक रहा है</translation>
+        <translation>रुक रहा</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="80"/>
@@ -1993,7 +1993,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="246"/>
         <source>Height</source>
-        <translation>लंबाई</translation>
+        <translation>ऊंचाई</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="270"/>
