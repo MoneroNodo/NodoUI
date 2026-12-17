@@ -19,11 +19,9 @@ NodoCanvas {
     }
 
     function onCalculateMaximumTextLabelLength() {
-        if(moneroLWSActiveAddressField.labelRectRoundSize > labelSize)
-            labelSize = moneroLWSActiveAddressField.labelRectRoundSize
+        if(moneroLWSRescanHeightInput.labelRectRoundSize > labelSize)
+            labelSize = moneroLWSRescanHeightInput.labelRectRoundSize
 
-        if(moneroLWSActiveHeightField.labelRectRoundSize > labelSize)
-            labelSize = moneroLWSActiveHeightField.labelRectRoundSize
     }
 
     NodoInfoField {
@@ -34,7 +32,7 @@ NodoCanvas {
         anchors.topMargin: NodoSystem.cardTopMargin
         anchors.leftMargin: NodoSystem.cardLeftMargin - 2
         anchors.rightMargin: NodoSystem.cardLeftMargin - 2
-        itemSize: 180
+        itemSize: 210
         height: NodoSystem.nodoItemHeight
         itemText: systemMessages.messages[NodoMessages.Message.Address] //qsTr("Address")
         valueText: activeAddress
@@ -48,8 +46,8 @@ NodoCanvas {
         anchors.left: moneroLWSActiveAddressField.left
         anchors.top: moneroLWSActiveAddressField.bottom
         anchors.topMargin: NodoSystem.nodoTopMargin
-        itemSize: 180
-        width: 400
+        itemSize: 210
+        width: itemSize + 190
         height: NodoSystem.nodoItemHeight
         itemText: qsTr("Height")
         valueText: scanHeight
@@ -59,8 +57,8 @@ NodoCanvas {
         id: moneroLWSRescanHeightInput
         anchors.left: moneroLWSActiveHeightField.right
         anchors.top: moneroLWSActiveHeightField.top
-        anchors.leftMargin: 25
-        width: labelSize + 250
+        anchors.leftMargin: 15
+        width: labelSize + 200
         height: NodoSystem.nodoItemHeight
         itemText: qsTr("Rescan Height")
         valueText: ""
@@ -71,7 +69,7 @@ NodoCanvas {
         id: moneroLWSRescanButton
         anchors.left: moneroLWSRescanHeightInput.right
         anchors.top: moneroLWSRescanHeightInput.top
-        anchors.leftMargin: 20
+        anchors.leftMargin: 15
         text: qsTr("RESCAN")
         height: NodoSystem.nodoItemHeight
         width: moneroLWSRescanButton.paintedWidth
@@ -100,7 +98,7 @@ NodoCanvas {
         //anchors.leftMargin: 25
         text: qsTr("DEACTIVATE")
         height: NodoSystem.nodoItemHeight
-        width: NodoSystem.buttonWidth
+        width: moneroLWSDeactivateButton.paintedWidth
         font.pixelSize: NodoSystem.buttonTextFontSize
         onClicked: {
             moneroLWS.deactivateAccount(moneroLWSActiveAddressField.valueText)

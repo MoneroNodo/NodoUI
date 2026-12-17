@@ -201,7 +201,7 @@ Item {
         anchors.topMargin: NodoSystem.cardTopMargin
         height: NodoSystem.nodoItemHeight
         width: infoFieldSize
-        itemSize: 200
+        itemSize: 210
         itemText: systemMessages.messages[NodoMessages.Message.Address]  //LABEL "Address"
         fontFamily: NodoSystem.fontJetBrainsMono.name
         valueText: ""

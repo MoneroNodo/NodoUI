@@ -35,7 +35,7 @@ NodoCanvas {
         anchors.topMargin: NodoSystem.cardTopMargin
         anchors.leftMargin: NodoSystem.cardLeftMargin - 2
         anchors.rightMargin: NodoSystem.cardLeftMargin - 2
-        itemSize: 180
+        itemSize: 210
         height: NodoSystem.nodoItemHeight
         itemText: systemMessages.messages[NodoMessages.Message.Address] //Label "Address"
         valueText: inactiveAddress
@@ -49,8 +49,8 @@ NodoCanvas {
         anchors.left: moneroLWSinactiveAddressField.left
         anchors.top: moneroLWSinactiveAddressField.bottom
         anchors.topMargin: NodoSystem.nodoTopMargin
-        itemSize: 180
-        width: 400
+        itemSize: 210
+        width: itemSize + 190
         height: NodoSystem.nodoItemHeight
         itemText: qsTr("Height")
         valueText: scanHeight
@@ -62,12 +62,9 @@ NodoCanvas {
         anchors.rightMargin: NodoSystem.cardTopMargin
         anchors.bottom: mainRect.bottom
         anchors.bottomMargin: NodoSystem.cardTopMargin
-        //anchors.left: moneroLWSinactiveHeightField.right
-        //anchors.top: moneroLWSinactiveHeightField.top
-        //anchors.leftMargin: 25
         text: qsTr("REACTIVATE")
         height: NodoSystem.nodoItemHeight
-        width: NodoSystem.buttonWidth //buttonWidth
+        width: moneroLWSReactivateButton.paintedWidth
         font.pixelSize: NodoSystem.buttonTextFontSize
         onClicked: {
             moneroLWS.reactivateAccount(moneroLWSinactiveAddressField.valueText)
@@ -82,7 +79,7 @@ NodoCanvas {
         anchors.bottomMargin: NodoSystem.cardTopMargin
         text: qsTr("DELETE")
         height: NodoSystem.nodoItemHeight
-        width: NodoSystem.buttonWidth //buttonWidth
+        width: moneroLWSDeleteButton.paintedWidth
         font.pixelSize: NodoSystem.buttonTextFontSize
         onClicked: {
             moneroLWS.deleteAccount(moneroLWSinactiveAddressField.valueText)
