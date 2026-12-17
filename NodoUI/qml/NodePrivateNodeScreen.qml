@@ -111,7 +111,7 @@ Item {
         anchors.top: privateNodeSwitchRect.bottom
         anchors.topMargin: NodoSystem.nodoTopMargin
         height: NodoSystem.nodoItemHeight
-        width: buttonWidth + privateNodeSwitch.width 
+        width: NodoSystem.buttonWidth + privateNodeSwitch.width 
         itemSize: labelSize
         valueFontSize: NodoSystem.monospaceInfoFontSize
         fontFamily: NodoSystem.fontJetBrainsMono.name
