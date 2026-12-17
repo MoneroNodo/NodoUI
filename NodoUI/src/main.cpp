@@ -47,9 +47,10 @@ int main(int argc, char *argv[]) {
     const QString noto = loadFont(":/NodoSystem/NotoSans-Regular.ttf");
     const QString hebr = loadFont(":/NodoSystem/NotoRashiHebrew-Regular.ttf");
     const QString arab = loadFont(":/NodoSystem/NotoNaskhArabic-Regular.ttf");
+    const QString deva = loadFont(":/NodoSystem/NotoSansDevanagari-Regular.ttf");
     const QString cjk = loadFont(":/NodoSystem/NotoSansCJK-Regular.ttc");
 
-    QApplication::setFont(QFont({base, noto, arab, hebr, cjk}));
+    QApplication::setFont(QFont({base, noto, arab, deva, hebr, cjk}));
     NodoUISystemParser *uiSystemParser = new NodoUISystemParser();
     NodoDBusController *dbusController = new NodoDBusController();
     NodoConfigParser *configParser = new NodoConfigParser();
