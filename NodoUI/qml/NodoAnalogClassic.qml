@@ -26,7 +26,7 @@ Item {
     property real minute_center_y_position: 490.496//v2 //420//v1 // rotational center of the handle
 
     property real second_center_x_position: 18//v2      //12//v1 image width/2
-    property real second_center_y_position: 532.81//v2  //476//v1 // rotational center of the handle
+    property real second_center_y_position: 533//v2  //476//v1 // rotational center of the handle
 
     signal deleteMe(int screenID)
 

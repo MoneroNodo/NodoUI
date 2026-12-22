@@ -29,8 +29,8 @@ Item {
     property real minute_center_x_position: 17 // image width/2
     property real minute_center_y_position: 420 // rotational center of the handle
 
-    property real second_center_x_position: 12// image width/2
-    property real second_center_y_position: 476 // rotational center of the handle
+    property real second_center_x_position: 18//12// image width/2
+    property real second_center_y_position: 533//476 // rotational center of the handle
 
     signal deleteMe(int screenID)
 
@@ -116,7 +116,7 @@ Item {
             x: (background.width/2) - (second_center_x_position)
             y:  (background.height/2) - (second_center_y_position);
             z: 10
-            source: (nodoControl.appTheme ? "qrc:/Images/SecondHand_Red.png" : "qrc:/Images/SecondHand_White.png")
+            source: (nodoControl.appTheme ? "qrc:/Images/SecondHand_Red_v2.png" : "qrc:/Images/SecondHand_White_v2.png")
             antialiasing: true
             fillMode: Image.PreserveAspectFit
             transform: Rotation {
