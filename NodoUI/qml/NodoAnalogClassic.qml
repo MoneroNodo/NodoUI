@@ -19,14 +19,14 @@ Item {
     property real minuteAngle
     property real secondAngle
 
-    property real hour_center_x_position: 23 // image width/2
-    property real hour_center_y_position: 310 // rotational center of the handle
+    property real hour_center_x_position: 29//v2        //23//v1 // image width/2
+    property real hour_center_y_position: 357.241//v2   //310//v1 // rotational center of the handle
 
-    property real minute_center_x_position: 17 // image width/2
-    property real minute_center_y_position: 420 // rotational center of the handle
+    property real minute_center_x_position: 29//v2      //17//v1 // image width/2
+    property real minute_center_y_position: 490.496//v2 //420//v1 // rotational center of the handle
 
-    property real second_center_x_position: 12// image width/2
-    property real second_center_y_position: 476 // rotational center of the handle
+    property real second_center_x_position: 18//v2      //12//v1 image width/2
+    property real second_center_y_position: 532.81//v2  //476//v1 // rotational center of the handle
 
     signal deleteMe(int screenID)
 
@@ -66,7 +66,7 @@ Item {
             width: parent.width
             height: parent.height
 
-            source: (nodoControl.appTheme ? "qrc:/Images/Nodo_AnalogClassic_Red.png" : "qrc:/Images/Nodo_AnalogClassic_White.png")
+            source: (nodoControl.appTheme ? "qrc:/Images/Nodo_AnalogClassic_Red_v2.png" : "qrc:/Images/Nodo_AnalogClassic_White_v2.png")
             antialiasing: true
             fillMode: Image.PreserveAspectFit
         }
@@ -77,7 +77,7 @@ Item {
             x: (background.width/2) - (hour_center_x_position)
             y:  (background.height/2) - (hour_center_y_position);
             z: 1
-            source: (nodoControl.appTheme ? "qrc:/Images/HourHand_Red.png" : "qrc:/Images/HourHand_White.png")
+            source: (nodoControl.appTheme ? "qrc:/Images/HourHand_Red_v2.png" : "qrc:/Images/HourHand_White_v2.png")
             antialiasing: true
             fillMode: Image.PreserveAspectFit
             transform: Rotation {
@@ -93,7 +93,7 @@ Item {
             x: (background.width/2) - (minute_center_x_position)
             y:  (background.height/2) - (minute_center_y_position);
             z: 5
-            source: (nodoControl.appTheme ? "qrc:/Images/MinuteHand_Red.png" : "qrc:/Images/MinuteHand_White.png")
+            source: (nodoControl.appTheme ? "qrc:/Images/MinuteHand_Red_v2.png" : "qrc:/Images/MinuteHand_White_v2.png")
             antialiasing: true
             fillMode: Image.PreserveAspectFit
             transform: Rotation {
@@ -109,7 +109,7 @@ Item {
             x: (background.width/2) - (second_center_x_position)
             y:  (background.height/2) - (second_center_y_position);
             z: 10
-            source: (nodoControl.appTheme ? "qrc:/Images/SecondHand_Red.png" : "qrc:/Images/SecondHand_White.png")
+            source: (nodoControl.appTheme ? "qrc:/Images/SecondHand_Red_v2.png" : "qrc:/Images/SecondHand_White_v2.png")
             antialiasing: true
             fillMode: Image.PreserveAspectFit
             transform: Rotation {
