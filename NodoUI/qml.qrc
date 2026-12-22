@@ -60,6 +60,8 @@
         <file>Images/MinuteHand_White_v2.png</file>
         <file>Images/SecondHand_White_v2.png</file>
         <file>Images/SecondHand_Red_v2.png</file>
+        <file>Images/SecondHand_AllWhite_v2.png</file>
+        <file>Images/SecondHand_AllRed_v2.png</file>
         <file>qml/NodoDigitalClock.qml</file>
         <file>qml/NodoCurrencies.qml</file>
         <file>qml/NodoTimezones.qml</file>
