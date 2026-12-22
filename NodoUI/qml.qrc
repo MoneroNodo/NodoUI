@@ -46,12 +46,20 @@
         <file>Images/Nodo_ClockFace_White.png</file>
         <file>Images/Nodo_AnalogClassic_Red.png</file>
         <file>Images/Nodo_AnalogClassic_White.png</file>
+        <file>Images/Nodo_AnalogClassic_Red_v2.png</file>
+        <file>Images/Nodo_AnalogClassic_White_v2.png</file>
         <file>Images/HourHand_Red.png</file>
         <file>Images/HourHand_White.png</file>
         <file>Images/MinuteHand_Red.png</file>
         <file>Images/MinuteHand_White.png</file>
         <file>Images/SecondHand_White.png</file>
         <file>Images/SecondHand_Red.png</file>
+        <file>Images/HourHand_Red_v2.png</file>
+        <file>Images/HourHand_White_v2.png</file>
+        <file>Images/MinuteHand_Red_v2.png</file>
+        <file>Images/MinuteHand_White_v2.png</file>
+        <file>Images/SecondHand_White_v2.png</file>
+        <file>Images/SecondHand_Red_v2.png</file>
         <file>qml/NodoDigitalClock.qml</file>
         <file>qml/NodoCurrencies.qml</file>
         <file>qml/NodoTimezones.qml</file>
