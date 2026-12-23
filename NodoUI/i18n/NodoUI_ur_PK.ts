@@ -2048,7 +2048,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="517"/>
         <source>eMMC</source>
-        <translation>ای ایم ایم سی</translation>
+        <translation>eMMC</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="529"/>
