@@ -29,7 +29,7 @@ Item {
             hours = hours - 12
         }
 
-        digitalClockDate.text = Qt.formatDateTime(date, "dddd, d MMMM")
+        digitalClockDate.text = Qt.formatDateTime(date, "dddd, d MMMM yyyy")
     }
 
     Timer {
@@ -125,8 +125,9 @@ Item {
             id: digitalClockDate
             anchors.top: digitalClockDateBackground.bottom
             anchors.horizontalCenter: digitalClockBackground.horizontalCenter
-            text: Qt.formatDateTime(nodoControl.getChangedDateTime(), "dddd, d MMMM")
-            font.pixelSize: 100
+            text: Qt.formatDateTime(nodoControl.getChangedDateTime(), "dddd, d MMMM yyyy")
+            font.capitalization: Font.AllUppercase
+            font.pixelSize: 70
             color: nodoControl.appTheme ? NodoSystem.descriptionTextFontColorNightModeOn : NodoSystem.descriptionTextFontColorNightModeOff
         }
     }
