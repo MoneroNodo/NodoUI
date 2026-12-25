@@ -20,10 +20,10 @@ Item {
     property real secondAngle
 
     property real hour_center_x_position: 29//v2        //23//v1 // image width/2
-    property real hour_center_y_position: 357.241//v2   //310//v1 // rotational center of the handle
+    property real hour_center_y_position: 510//v2   //310//v1 // rotational center of the handle
 
     property real minute_center_x_position: 29//v2      //17//v1 // image width/2
-    property real minute_center_y_position: 490.496//v2 //420//v1 // rotational center of the handle
+    property real minute_center_y_position: 368//v2 //420//v1 // rotational center of the handle
 
     property real second_center_x_position: 18//v2      //12//v1 image width/2
     property real second_center_y_position: 533//v2  //476//v1 // rotational center of the handle
@@ -45,14 +45,14 @@ Item {
 
     Timer {
         interval: 25; running: true; repeat: true;
-        onTriggered: analogClockClassic.timeChanged()
+        onTriggered: analogClockNumeral.timeChanged()
     }
 
     Rectangle {
         id: background
         anchors.centerIn: parent
-        width: analogClockClassic.width
-        height: analogClockClassic.height
+        width: analogClockNumeral.width
+        height: analogClockNumeral.height
         color: "black"
 
         Component.onCompleted: {
@@ -84,7 +84,7 @@ Item {
                 id: hourRotation
                 origin.x: hour_center_x_position
                 origin.y: hour_center_y_position
-                angle: analogClockClassic.hourAngle
+                angle: analogClockNumeral.hourAngle
             }
         }
 
@@ -100,7 +100,7 @@ Item {
                 id: minuteRotation
                 origin.x: minute_center_x_position
                 origin.y: minute_center_y_position
-                angle: analogClockClassic.minuteAngle
+                angle: analogClockNumeral.minuteAngle
             }
         }
 
@@ -116,7 +116,7 @@ Item {
                 id: secondRotation
                 origin.x: second_center_x_position
                 origin.y: second_center_y_position
-                angle: analogClockClassic.secondAngle
+                angle: analogClockNumeral.secondAngle
             }
         }
     }
