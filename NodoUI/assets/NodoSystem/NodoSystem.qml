@@ -93,12 +93,12 @@ Item
     property int comboboxFontSize: 25
 
     property color comboBoxHighlightedItemBGColorNightModeOff: highlightedColorNightModeOff //"#F86F2A" 	//1COLOR BG//
-    property color comboBoxHighlightedItemBGColorNightModeOn: highlightedColorNightModeOn //"#F50000"		//NMCOLOR1 BG//
+    property color comboBoxHighlightedItemBGColorNightModeOn: highlightedColorNightModeOn //"#C80000"		//NMCOLOR1 BG//
 
     property color comboBoxTextColor: defaultColorNightModeOff //"#F5F5F5"							//1TEXT FONT//
 
-    property color lockIndicatorBorderColorNightModeOn: highlightedColorNightModeOn //"#F50000"
-    property color lockIndicatorFilledColorNightModeOn: highlightedColorNightModeOn //"#F50000"
+    property color lockIndicatorBorderColorNightModeOn: highlightedColorNightModeOn //"#C80000"
+    property color lockIndicatorFilledColorNightModeOn: highlightedColorNightModeOn //"#C80000"
     property color lockIndicatorBorderColor: highlightedColorNightModeOff //"#F86F2A"						//1COLOR BG//
     property color lockIndicatorFilledColor: highlightedColorNightModeOff //"#F86F2A"						//1COLOR BG//
     property color lockIndicatorEmptyColor: "black"
