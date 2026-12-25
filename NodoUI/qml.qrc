@@ -38,6 +38,7 @@
         <file>qml/NodoHomeScreen.qml</file>
         <file>qml/NodoAnalogClock.qml</file>
         <file>qml/NodoAnalogClassic.qml</file>
+        <file>qml/NodoAnalogNumeral.qml</file>
         <file>qml/NodoPricetickerScreensaver.qml</file>
         <file>qml/NodoDisplayOff.qml</file>
         <file>qml/NodoTabButton.qml</file>
@@ -48,6 +49,8 @@
         <file>Images/Nodo_AnalogClassic_White.png</file>
         <file>Images/Nodo_AnalogClassic_Red_v2.png</file>
         <file>Images/Nodo_AnalogClassic_White_v2.png</file>
+        <file>Images/Nodo_AnalogNumeral_Red.png</file>
+        <file>Images/Nodo_AnalogNumeral_White.png</file>
         <file>Images/HourHand_Red.png</file>
         <file>Images/HourHand_White.png</file>
         <file>Images/MinuteHand_Red.png</file>
@@ -56,8 +59,12 @@
         <file>Images/SecondHand_Red.png</file>
         <file>Images/HourHand_Red_v2.png</file>
         <file>Images/HourHand_White_v2.png</file>
+        <file>Images/HourHand_Red_v3.png</file>
+        <file>Images/HourHand_White_v3.png</file>
         <file>Images/MinuteHand_Red_v2.png</file>
         <file>Images/MinuteHand_White_v2.png</file>
+        <file>Images/MinuteHand_Red_v3.png</file>
+        <file>Images/MinuteHand_White_v3.png</file>
         <file>Images/SecondHand_White_v2.png</file>
         <file>Images/SecondHand_Red_v2.png</file>
         <file>Images/SecondHand_AllWhite_v2.png</file>
