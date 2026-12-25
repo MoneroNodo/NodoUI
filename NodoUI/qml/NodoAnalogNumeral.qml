@@ -20,10 +20,10 @@ Item {
     property real secondAngle
 
     property real hour_center_x_position: 29//v2        //23//v1 // image width/2
-    property real hour_center_y_position: 510//v2   //310//v1 // rotational center of the handle
+    property real hour_center_y_position: 357//v2   //310//v1 // rotational center of the handle
 
     property real minute_center_x_position: 29//v2      //17//v1 // image width/2
-    property real minute_center_y_position: 368//v2 //420//v1 // rotational center of the handle
+    property real minute_center_y_position: 495//v2 //420//v1 // rotational center of the handle
 
     property real second_center_x_position: 18//v2      //12//v1 image width/2
     property real second_center_y_position: 533//v2  //476//v1 // rotational center of the handle
