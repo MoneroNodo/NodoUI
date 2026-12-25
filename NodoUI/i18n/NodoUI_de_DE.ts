@@ -4,138 +4,146 @@
 <context>
     <name>DeviceDisplayScreen</name>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="35"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="36"/>
         <source>Brightness</source>
         <translation>Helligkeit</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="73"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="74"/>
         <source>Night Mode</source>
         <translation>Nachtmodus</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="209"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="210"/>
         <source>Screensaver</source>
         <translation>Bildschirmschoner</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="228"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="229"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="250"/>
         <source>Digital Clock</source>
         <translation>Digitale Uhr</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="105"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="106"/>
         <source>Flip Display</source>
         <translation>Flip Display</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="175"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="176"/>
         <source>Sync Dot</source>
         <translation>Sync Dot</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="525"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="535"/>
         <source>News</source>
         <translation>Nachrichten</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="228"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="444"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="229"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="250"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="454"/>
         <source>Price Ticker</source>
         <translation>Kursanzeige</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="228"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="229"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="250"/>
         <source>Analog Clock Classic</source>
         <translation>Analog Uhr Classic</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="228"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="229"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="250"/>
         <source>Analog Clock Modern</source>
         <translation>Moderne Analoguhr</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="228"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="229"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="250"/>
         <source>Display Off</source>
         <translation>Display Aus</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="228"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="229"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="250"/>
         <source>None</source>
         <translation>Keine</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="270"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="229"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="250"/>
+        <source>Analog Clock Numeral</source>
+        <translation>Ziffern einer Analoguhr</translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="271"/>
         <source>Start after</source>
         <translation>Beginne nach</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="289"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="290"/>
         <source>minutes</source>
         <translation>minuten</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="314"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="315"/>
         <source>Language</source>
         <translation>Sprache</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="346"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="356"/>
         <source>Keyboard</source>
         <translation>Tastatur</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="380"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="390"/>
         <source>24-Hour Time</source>
         <translation>24-Stunden-Zeit</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="420"/>
         <source>Time Zone</source>
         <translation>Zeitzone</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="474"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="484"/>
         <source>Currency</source>
         <translation>Währung</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="546"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="556"/>
         <source>MANAGE</source>
         <translation>VERWALTEN</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="357"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="367"/>
         <source>QWERTY</source>
         <translation>QWERTY</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="357"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="367"/>
         <source>QWERTZ</source>
         <translation>QWERTZ</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="357"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="367"/>
         <source>AZERTY</source>
         <translation>AZERTY</translation>
     </message>
@@ -391,22 +399,22 @@
 <context>
     <name>MoneroLWSActiveScreenDelegate</name>
     <message>
-        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="55"/>
+        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="52"/>
         <source>Height</source>
         <translation>Höhe</translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="76"/>
+        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="73"/>
         <source>RESCAN</source>
         <translation>NEUEINLESUNG</translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="102"/>
+        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="99"/>
         <source>DEACTIVATE</source>
         <translation>DEAKTIVIEREN</translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="66"/>
+        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="63"/>
         <source>Rescan Height</source>
         <translation>Höhe erneut scannen</translation>
     </message>
@@ -478,12 +486,12 @@
         <translation>Höhe</translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="68"/>
+        <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="65"/>
         <source>REACTIVATE</source>
         <translation>WIEDERAKTIVIEREN</translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="83"/>
+        <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="80"/>
         <source>DELETE</source>
         <translation>LÖSCHEN</translation>
     </message>
@@ -1964,10 +1972,8 @@ Sie kann später unter GERÄT &gt; SYSTEM &gt; PIN-EINSTELLUNGEN geändert werde
         <translation>Synchronisieren</translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="96"/>
-        <location filename="../qml/NodoStatusScreen.qml" line="319"/>
         <source>Update available</source>
-        <translation>Update verfügbar</translation>
+        <translation type="vanished">Update verfügbar</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="258"/>
@@ -1975,15 +1981,12 @@ Sie kann später unter GERÄT &gt; SYSTEM &gt; PIN-EINSTELLUNGEN geändert werde
         <translation>Version</translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="318"/>
         <source>Update</source>
-        <translation>Aktualisierung</translation>
+        <translation type="vanished">Aktualisierung</translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="96"/>
-        <location filename="../qml/NodoStatusScreen.qml" line="319"/>
         <source>Up to date</source>
-        <translation>Auf dem neuesten Stand</translation>
+        <translation type="vanished">Auf dem neuesten Stand</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="219"/>

@@ -4,138 +4,146 @@
 <context>
     <name>DeviceDisplayScreen</name>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="35"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="36"/>
         <source>Brightness</source>
         <translation>Yorqinlik</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="73"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="74"/>
         <source>Night Mode</source>
         <translation>Tun Rejimi</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="209"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="210"/>
         <source>Screensaver</source>
         <translation>Ekran Lavhasi</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="228"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="229"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="250"/>
         <source>Digital Clock</source>
         <translation>Raqamli Soat</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="105"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="106"/>
         <source>Flip Display</source>
         <translation>Flip Displey</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="175"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="176"/>
         <source>Sync Dot</source>
         <translation>Sink Nuqta</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="525"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="535"/>
         <source>News</source>
         <translation>Yangiliklar</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="228"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="444"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="229"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="250"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="454"/>
         <source>Price Ticker</source>
         <translation>Narx Indeksi</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="228"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="229"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="250"/>
         <source>Analog Clock Classic</source>
         <translation>Analog Soat Klassik</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="228"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="229"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="250"/>
         <source>Analog Clock Modern</source>
         <translation>Analog Soat Zamonaviy</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="228"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="229"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="250"/>
         <source>Display Off</source>
-        <translation>Displey O'chirilgan</translation>
+        <translation>Displey O&apos;chirilgan</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="228"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="229"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="250"/>
         <source>None</source>
-        <translation>Yo'q</translation>
+        <translation>Yo&apos;q</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="270"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="229"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="250"/>
+        <source>Analog Clock Numeral</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="271"/>
         <source>Start after</source>
         <translation>Keyin boshlang</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="289"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="290"/>
         <source>minutes</source>
         <translation>daqiqalar</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="314"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="315"/>
         <source>Language</source>
         <translation>Til</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="346"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="356"/>
         <source>Keyboard</source>
         <translation>Klaviatura</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="380"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="390"/>
         <source>24-Hour Time</source>
         <translation>24 Soatlik Vaqt</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="420"/>
         <source>Time Zone</source>
         <translation>Vaqt Zonas</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="474"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="484"/>
         <source>Currency</source>
         <translation>Valyuta</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="546"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="556"/>
         <source>MANAGE</source>
         <translation>BOSHQARISH</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="357"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="367"/>
         <source>QWERTY</source>
         <translation>QWERTY</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="357"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="367"/>
         <source>QWERTZ</source>
         <translation>QWERTZ</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="357"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="367"/>
         <source>AZERTY</source>
         <translation>AZERTY</translation>
     </message>
@@ -219,7 +227,7 @@
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="292"/>
         <source>Confirm with PIN to change the password</source>
-        <translation>Parolni o'zgartirish uchun PIN bilan tasdiqlang</translation>
+        <translation>Parolni o&apos;zgartirish uchun PIN bilan tasdiqlang</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSSHScreen.qml" line="226"/>
@@ -247,17 +255,17 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="46"/>
         <source>Change PIN and toggle device lock PIN</source>
-        <translation>PIN kodini o'zgartiring va qurilma qulfi PIN yoqib-o'chirish</translation>
+        <translation>PIN kodini o&apos;zgartiring va qurilma qulfi PIN yoqib-o&apos;chirish</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="54"/>
         <source>ADMIN &amp; SSH</source>
-        <translation>MA'MUR va SSH</translation>
+        <translation>MA&apos;MUR va SSH</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="72"/>
         <source>Change Admin Password and toggle SSH</source>
-        <translation>Ma'mur Parolini o'zgartiring va SSH-ni yoqish/o'chirish</translation>
+        <translation>Ma&apos;mur Parolini o&apos;zgartiring va SSH-ni yoqish/o&apos;chirish</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="80"/>
@@ -267,7 +275,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="97"/>
         <source>View Logs for Monero, NodoUI, LWS and Kernel</source>
-        <translation>Monero, NodoUI, LWS va Yadro uchun jurnallarni ko'ring</translation>
+        <translation>Monero, NodoUI, LWS va Yadro uchun jurnallarni ko&apos;ring</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="105"/>
@@ -282,7 +290,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="135"/>
         <source>SHUTDOWN</source>
-        <translation>O'CHIRISH</translation>
+        <translation>O&apos;CHIRISH</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="165"/>
@@ -293,7 +301,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="187"/>
         <source>Access recovery options</source>
-        <translation>Kirish tiklash variantlariga o'ting</translation>
+        <translation>Kirish tiklash variantlariga o&apos;ting</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="255"/>
@@ -303,12 +311,12 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="267"/>
         <source>Fix filesystem errors without deleting data.</source>
-        <translation>Ma'lumotlarni o'chirmasdan fayl tizimi xatolarini tuzatish.</translation>
+        <translation>Ma&apos;lumotlarni o&apos;chirmasdan fayl tizimi xatolarini tuzatish.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="305"/>
         <source>Will delete all LWS data.</source>
-        <translation>Barcha LWS ma'lumotlarini o'chirib tashlaydi.</translation>
+        <translation>Barcha LWS ma&apos;lumotlarini o&apos;chirib tashlaydi.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="343"/>
@@ -318,7 +326,7 @@
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="293"/>
         <source>Delete and resync blockchain</source>
-        <translation>Blockchainni o'chirib, qayta sinxronlashtiring</translation>
+        <translation>Blockchainni o&apos;chirib, qayta sinxronlashtiring</translation>
     </message>
     <message>
         <location filename="../qml/DeviceSystemScreen.qml" line="331"/>
@@ -342,7 +350,7 @@
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="305"/>
         <source>Force Updates, if found, this button will stay greyed out during the update process.</source>
-        <translation>Majburiy Yangilanishlar, agar topilsa, bu tugma yangilanish jarayonida kulrang bo'lib qoladi.</translation>
+        <translation>Majburiy Yangilanishlar, agar topilsa, bu tugma yangilanish jarayonida kulrang bo&apos;lib qoladi.</translation>
     </message>
     <message>
         <location filename="../qml/DeviceUpdatesScreen.qml" line="54"/>
@@ -385,28 +393,28 @@
     <message>
         <location filename="../qml/MoneroLWSActiveScreen.qml" line="58"/>
         <source>NONE</source>
-        <translation>YO'Q</translation>
+        <translation>YO&apos;Q</translation>
     </message>
 </context>
 <context>
     <name>MoneroLWSActiveScreenDelegate</name>
     <message>
-        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="55"/>
+        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="52"/>
         <source>Height</source>
-        <translation>Bo'yi</translation>
+        <translation>Bo&apos;yi</translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="76"/>
+        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="73"/>
         <source>RESCAN</source>
         <translation>QAYTA SKANERLASH</translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="102"/>
+        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="99"/>
         <source>DEACTIVATE</source>
         <translation>FAOLSIZLANTIRISH</translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="66"/>
+        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="63"/>
         <source>Rescan Height</source>
         <translation>Qayta Skanerlash Balandligi</translation>
     </message>
@@ -443,7 +451,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="180"/>
         <source>On your Light Wallet, enter a URL as Server Address. If your Light Wallet does not support wallet creation requests, manually add it below.</source>
-        <translation>Light Wallet'ingizda Server manzili sifatida URL kiriting. Agar Light Wallet'ingiz hamyon yaratish so'rovlarini qo'llab-quvvatlamasa, uni quyida qo'lda qo'shing.</translation>
+        <translation>Light Wallet&apos;ingizda Server manzili sifatida URL kiriting. Agar Light Wallet&apos;ingiz hamyon yaratish so&apos;rovlarini qo&apos;llab-quvvatlamasa, uni quyida qo&apos;lda qo&apos;shing.</translation>
     </message>
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="194"/>
@@ -459,7 +467,7 @@
     <message>
         <location filename="../qml/MoneroLWSAddAccountScreen.qml" line="265"/>
         <source>Adding wallets is not possible while the Monero Daemon is not synchronized.</source>
-        <translation>Monero Daemon sinxronlashmagan paytda hamyonlarni qo'shish mumkin emas.</translation>
+        <translation>Monero Daemon sinxronlashmagan paytda hamyonlarni qo&apos;shish mumkin emas.</translation>
     </message>
 </context>
 <context>
@@ -467,7 +475,7 @@
     <message>
         <location filename="../qml/MoneroLWSInactiveScreen.qml" line="57"/>
         <source>NONE</source>
-        <translation>YO'Q</translation>
+        <translation>YO&apos;Q</translation>
     </message>
 </context>
 <context>
@@ -475,15 +483,15 @@
     <message>
         <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="55"/>
         <source>Height</source>
-        <translation>Bo'yi</translation>
+        <translation>Bo&apos;yi</translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="68"/>
+        <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="65"/>
         <source>REACTIVATE</source>
         <translation>QAYTA FAOLLASHTIRISH</translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="83"/>
+        <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="80"/>
         <source>DELETE</source>
         <translation>O‘CHIRISH</translation>
     </message>
@@ -529,7 +537,7 @@
     <message>
         <location filename="../qml/MoneroPayPaymentsScreen.qml" line="67"/>
         <source>CLEAR ALL PAYMENTS</source>
-        <translation>BARCHA TO'LOVLARNI TOZALANG</translation>
+        <translation>BARCHA TO&apos;LOVLARNI TOZALANG</translation>
     </message>
 </context>
 <context>
@@ -730,7 +738,7 @@
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="183"/>
         <source>RESET</source>
-        <translation>QAYTA O'RNATISH</translation>
+        <translation>QAYTA O&apos;RNATISH</translation>
     </message>
     <message>
         <location filename="../qml/MoneroPaySettingsConfigScreen.qml" line="198"/>
@@ -756,7 +764,7 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="152"/>
         <source>Seeds</source>
-        <translation>Urug'lar</translation>
+        <translation>Urug&apos;lar</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="179"/>
@@ -776,7 +784,7 @@
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="406"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Monero Daemon o'zgartirishlarni qo'llash uchun qayta ishga tushadi.</translation>
+        <translation>Monero Daemon o&apos;zgartirishlarni qo&apos;llash uchun qayta ishga tushadi.</translation>
     </message>
     <message>
         <location filename="../qml/NodeBandwidthScreen.qml" line="252"/>
@@ -790,7 +798,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="41"/>
         <source>NODE IP BANLIST</source>
-        <translation>TUGUN IP MANIY RO'YXATI</translation>
+        <translation>TUGUN IP MANIY RO&apos;YXATI</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="71"/>
@@ -805,7 +813,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="133"/>
         <source>DNS Banlist</source>
-        <translation>DNS Maniy Ro'yxati</translation>
+        <translation>DNS Maniy Ro&apos;yxati</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="145"/>
@@ -820,7 +828,7 @@
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="184"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Monero Daemon o'zgartirishlarni qo'llash uchun qayta ishga tushadi.</translation>
+        <translation>Monero Daemon o&apos;zgartirishlarni qo&apos;llash uchun qayta ishga tushadi.</translation>
     </message>
     <message>
         <location filename="../qml/NodeBanlistScreen.qml" line="199"/>
@@ -828,13 +836,13 @@
 
 Blocking the IP addresses by default is technically possible, but it would set a precedent of blocking IP addresses by a decision making process that is not decentralized. MRL has decided to ask node operators to block these IP addresses voluntarily instead of by default. We recommend enabling all banlists until a more permanent solution can be found.
 
-More info on this issue and FAQs can be found on Monero's Official Repo:
+More info on this issue and FAQs can be found on Monero&apos;s Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>Monero Tadqiqot Laboratoriyasi (MRL) barcha Monero tugun operatorlariga gumon qilinayotgan josus tugun IP-manzillarining taqiqlash ro'yxatini yoqishni tavsiya qilishga qaror qildi. Josus tugunlari Monero foydalanuvchilarining maxfiyligini kamaytirishi mumkin.
+        <translation>Monero Tadqiqot Laboratoriyasi (MRL) barcha Monero tugun operatorlariga gumon qilinayotgan josus tugun IP-manzillarining taqiqlash ro&apos;yxatini yoqishni tavsiya qilishga qaror qildi. Josus tugunlari Monero foydalanuvchilarining maxfiyligini kamaytirishi mumkin.
 
-IP manzillarni standart bo'yicha bloklash texnik jihatdan mumkin, ammo bu markazlashmagan qaror qabul qilish jarayonisiz IP manzillarni bloklash bo'yicha pretsedent yaratadi. MRL tugun operatorlaridan ushbu IP manzillarni standart o'rniga ixtiyoriy ravishda bloklashni so'rashga qaror qildi. Doimiyroq yechim topilmaguncha barcha taqiq ro'yxatlarini yoqishni tavsiya etamiz.
+IP manzillarni standart bo&apos;yicha bloklash texnik jihatdan mumkin, ammo bu markazlashmagan qaror qabul qilish jarayonisiz IP manzillarni bloklash bo&apos;yicha pretsedent yaratadi. MRL tugun operatorlaridan ushbu IP manzillarni standart o&apos;rniga ixtiyoriy ravishda bloklashni so&apos;rashga qaror qildi. Doimiyroq yechim topilmaguncha barcha taqiq ro&apos;yxatlarini yoqishni tavsiya etamiz.
 
-Ushbu masala bo'yicha qo'shimcha ma'lumot va tez-tez so'raladigan savollarni Monero rasmiy repo'ida topishingiz mumkin:
+Ushbu masala bo&apos;yicha qo&apos;shimcha ma&apos;lumot va tez-tez so&apos;raladigan savollarni Monero rasmiy repo&apos;ida topishingiz mumkin:
 https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
@@ -853,7 +861,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>Monero Daemonini to'liq anonimlashtirish uchun TUGUN &gt; TOR &gt; Tor Orqali Hamma Yo'nalishni Belgilang orqali Yashirin RPC-ni yoqing.</translation>
+        <translation>Monero Daemonini to&apos;liq anonimlashtirish uchun TUGUN &gt; TOR &gt; Tor Orqali Hamma Yo&apos;nalishni Belgilang orqali Yashirin RPC-ni yoqing.</translation>
     </message>
 </context>
 <context>
@@ -932,7 +940,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodePrivateNodeScreen.qml" line="202"/>
         <source>Monero Daemon will restart to apply changes.</source>
-        <translation>Monero Daemon o'zgarishlarni qo'llash uchun qayta ishga tushadi.</translation>
+        <translation>Monero Daemon o&apos;zgarishlarni qo&apos;llash uchun qayta ishga tushadi.</translation>
     </message>
 </context>
 <context>
@@ -950,12 +958,12 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="156"/>
         <source>Route All Through Tor</source>
-        <translation>Tor Orqali Hamma Yo'nalishni Belgilang</translation>
+        <translation>Tor Orqali Hamma Yo&apos;nalishni Belgilang</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="189"/>
         <source>Route all data including blockchain sync through Tor.</source>
-        <translation>Barcha ma'lumotlarni, jumladan blokcheyn sinxronizatsiyasini Tor orqali yo'naltiring.</translation>
+        <translation>Barcha ma&apos;lumotlarni, jumladan blokcheyn sinxronizatsiyasini Tor orqali yo&apos;naltiring.</translation>
     </message>
     <message>
         <location filename="../qml/NodeTorScreen.qml" line="204"/>
@@ -1488,19 +1496,19 @@ https://github.com/monero-project/meta/issues/1124</translation>
         <source>Please set your Admin Password. The Admin Password should be at least 8 characters, with uppercase and lowercase letters, number and a special character.
 
 The Admin Password is used to connect to Nodo remotely via SSH. It can be changed later on DEVICE &gt; SYSTEM &gt; ADMIN &amp; SSH.</source>
-        <translation>Iltimos, ma'mur parolingizni belgilang. Ma'mur paroli kamida 8 belgidan iborat bo'lishi, unda katta harf, kichik harf, raqam va maxsus belgilar bo'lishi kerak.
+        <translation>Iltimos, ma&apos;mur parolingizni belgilang. Ma&apos;mur paroli kamida 8 belgidan iborat bo&apos;lishi, unda katta harf, kichik harf, raqam va maxsus belgilar bo&apos;lishi kerak.
 
-Ma'mur paroli Nodo'ga SSH orqali masofadan ulanish uchun ishlatiladi. Uni keyinchalik QURILMA &gt; TIZIM &gt; MA'MUR va SSH bo'limida o'zgartirishingiz mumkin.</translation>
+Ma&apos;mur paroli Nodo&apos;ga SSH orqali masofadan ulanish uchun ishlatiladi. Uni keyinchalik QURILMA &gt; TIZIM &gt; MA&apos;MUR va SSH bo&apos;limida o&apos;zgartirishingiz mumkin.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="166"/>
         <source>New Admin Password</source>
-        <translation>Yangi ma'mur paroli</translation>
+        <translation>Yangi ma&apos;mur paroli</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeAdminPasswordScreen.qml" line="207"/>
         <source>Re-enter Admin Password</source>
-        <translation>Ma'mur parolini qayta kiriting</translation>
+        <translation>Ma&apos;mur parolini qayta kiriting</translation>
     </message>
 </context>
 <context>
@@ -1508,12 +1516,12 @@ Ma'mur paroli Nodo'ga SSH orqali masofadan ulanish uchun ishlatiladi. Uni keyinc
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="31"/>
         <source>Enable All Banlists</source>
-        <translation>Barcha taqiq ro'yxatlarini yoqish</translation>
+        <translation>Barcha taqiq ro&apos;yxatlarini yoqish</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="54"/>
         <source>Boog900, gui.xmr.pm, DNS Banlist</source>
-        <translation>Boog900, gui.xmr.pm, DNS Maniy Ro'yxati</translation>
+        <translation>Boog900, gui.xmr.pm, DNS Maniy Ro&apos;yxati</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeBanlistScreen.qml" line="66"/>
@@ -1526,13 +1534,13 @@ Ma'mur paroli Nodo'ga SSH orqali masofadan ulanish uchun ishlatiladi. Uni keyinc
 
 Blocking the IP addresses by default is technically possible, but it would set a precedent of blocking IP addresses by a decision making process that is not decentralized. MRL has decided to ask node operators to block these IP addresses voluntarily instead of by default. We recommend enabling all banlists until a more permanent solution can be found.
 
-More info on this issue and FAQs can be found on Monero's Official Repo:
+More info on this issue and FAQs can be found on Monero&apos;s Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
-        <translation>Monero Tadqiqot Laboratoriyasi (MRL) barcha Monero tugun operatorlariga gumon qilinayotgan josus tugun IP-manzillarining taqiqlash ro'yxatini yoqishni tavsiya qilishga qaror qildi. Josus tugunlari Monero foydalanuvchilarining maxfiyligini kamaytirishi mumkin.
+        <translation>Monero Tadqiqot Laboratoriyasi (MRL) barcha Monero tugun operatorlariga gumon qilinayotgan josus tugun IP-manzillarining taqiqlash ro&apos;yxatini yoqishni tavsiya qilishga qaror qildi. Josus tugunlari Monero foydalanuvchilarining maxfiyligini kamaytirishi mumkin.
 
-IP manzillarni standart bo'yicha bloklash texnik jihatdan mumkin, ammo bu markazlashmagan qaror qabul qilish jarayoniga asoslanmagan IP manzillarni bloklash bo'yicha pretsedent yaratadi. MRL tugun operatorlaridan ushbu IP manzillarni standart o'rnatish o'rniga ixtiyoriy ravishda bloklashni so'rashga qaror qildi. Doimiyroq yechim topilmaguncha barcha taqiq ro'yxatlarini yoqishni tavsiya etamiz.
+IP manzillarni standart bo&apos;yicha bloklash texnik jihatdan mumkin, ammo bu markazlashmagan qaror qabul qilish jarayoniga asoslanmagan IP manzillarni bloklash bo&apos;yicha pretsedent yaratadi. MRL tugun operatorlaridan ushbu IP manzillarni standart o&apos;rnatish o&apos;rniga ixtiyoriy ravishda bloklashni so&apos;rashga qaror qildi. Doimiyroq yechim topilmaguncha barcha taqiq ro&apos;yxatlarini yoqishni tavsiya etamiz.
 
-Ushbu masala bo'yicha qo'shimcha ma'lumot va tez-tez so'raladigan savollarni Monero rasmiy repo'ida topishingiz mumkin:
+Ushbu masala bo&apos;yicha qo&apos;shimcha ma&apos;lumot va tez-tez so&apos;raladigan savollarni Monero rasmiy repo&apos;ida topishingiz mumkin:
 https://github.com/monero-project/meta/issues/1124</translation>
     </message>
 </context>
@@ -1545,7 +1553,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
 It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <translation>Iltimos, 6 xonali qulf PIN kodini belgilang. Qulf PIN kodi qurilmani qulfdan ochish uchun ishlatiladi.
 
-Uni keyinchalik QURILMA &gt; TIZIM &gt; PIN SOZLAMALARI bo'limida o'zgartirishingiz mumkin.</translation>
+Uni keyinchalik QURILMA &gt; TIZIM &gt; PIN SOZLAMALARI bo&apos;limida o&apos;zgartirishingiz mumkin.</translation>
     </message>
     <message>
         <location filename="../qml/NodoFirstTimeLockPinScreen.qml" line="85"/>
@@ -1637,7 +1645,7 @@ Uni keyinchalik QURILMA &gt; TIZIM &gt; PIN SOZLAMALARI bo'limida o'zgartirishin
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="73"/>
         <source>Incorrect PIN</source>
-        <translation>Noto'g'ri PIN</translation>
+        <translation>Noto&apos;g&apos;ri PIN</translation>
     </message>
     <message>
         <location filename="../qml/NodoLockScreen.qml" line="27"/>
@@ -1799,7 +1807,7 @@ Uni keyinchalik QURILMA &gt; TIZIM &gt; PIN SOZLAMALARI bo'limida o'zgartirishin
     <message>
         <location filename="../qml/NodoMessages.qml" line="85"/>
         <source>New PIN is set</source>
-        <translation>Yangi PIN o'rnatildi</translation>
+        <translation>Yangi PIN o&apos;rnatildi</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="86"/>
@@ -1809,17 +1817,17 @@ Uni keyinchalik QURILMA &gt; TIZIM &gt; PIN SOZLAMALARI bo'limida o'zgartirishin
     <message>
         <location filename="../qml/NodoMessages.qml" line="87"/>
         <source>Failed to change password</source>
-        <translation>Parolni o'zgartirish muvaffaqiyatsiz bo'ldi</translation>
+        <translation>Parolni o&apos;zgartirish muvaffaqiyatsiz bo&apos;ldi</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="88"/>
         <source>Password changed successfully</source>
-        <translation>Parol muvaffaqiyatli o'zgartirildi</translation>
+        <translation>Parol muvaffaqiyatli o&apos;zgartirildi</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="89"/>
-        <source>Input field can't be empty!</source>
-        <translation>Kirish maydoni bo'sh bo'la olmaydi!</translation>
+        <source>Input field can&apos;t be empty!</source>
+        <translation>Kirish maydoni bo&apos;sh bo&apos;la olmaydi!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="90"/>
@@ -1829,12 +1837,12 @@ Uni keyinchalik QURILMA &gt; TIZIM &gt; PIN SOZLAMALARI bo'limida o'zgartirishin
     <message>
         <location filename="../qml/NodoMessages.qml" line="93"/>
         <source>Old password is incorrect!</source>
-        <translation>Eski parol noto'g'ri!</translation>
+        <translation>Eski parol noto&apos;g&apos;ri!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="122"/>
         <source>New PIN is set.</source>
-        <translation>Yangi PIN o'rnatildi.</translation>
+        <translation>Yangi PIN o&apos;rnatildi.</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="123"/>
@@ -1849,7 +1857,7 @@ Uni keyinchalik QURILMA &gt; TIZIM &gt; PIN SOZLAMALARI bo'limida o'zgartirishin
     <message>
         <location filename="../qml/NodoMessages.qml" line="152"/>
         <source>Stopping</source>
-        <translation>To'xtash</translation>
+        <translation>To&apos;xtash</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="80"/>
@@ -1875,17 +1883,17 @@ Uni keyinchalik QURILMA &gt; TIZIM &gt; PIN SOZLAMALARI bo'limida o'zgartirishin
     <message>
         <location filename="../qml/NodoMessages.qml" line="113"/>
         <source>No Error</source>
-        <translation>Xato Yo'q</translation>
+        <translation>Xato Yo&apos;q</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="114"/>
         <source>Restarting tor service failed!</source>
-        <translation>Tor xizmatini qayta ishga tushirish muvaffaqiyatsiz bo'ldi!</translation>
+        <translation>Tor xizmatini qayta ishga tushirish muvaffaqiyatsiz bo&apos;ldi!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="115"/>
         <source>Restarting monerod service failed!</source>
-        <translation>monerod xizmatini qayta ishga tushirish muvaffaqiyatsiz bo'ldi!</translation>
+        <translation>monerod xizmatini qayta ishga tushirish muvaffaqiyatsiz bo&apos;ldi!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="116"/>
@@ -1899,13 +1907,13 @@ Uni keyinchalik QURILMA &gt; TIZIM &gt; PIN SOZLAMALARI bo'limida o'zgartirishin
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="118"/>
-        <source>IP couldn't be read!</source>
-        <translation>IP o'qilolmadi!</translation>
+        <source>IP couldn&apos;t be read!</source>
+        <translation>IP o&apos;qilolmadi!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="121"/>
         <source>Something is wrong!</source>
-        <translation>Biror narsa noto'g'ri!</translation>
+        <translation>Biror narsa noto&apos;g&apos;ri!</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="124"/>
@@ -1925,7 +1933,7 @@ Uni keyinchalik QURILMA &gt; TIZIM &gt; PIN SOZLAMALARI bo'limida o'zgartirishin
     <message>
         <location filename="../qml/NodoMessages.qml" line="137"/>
         <source>No Internet</source>
-        <translation>Internet Yo'q</translation>
+        <translation>Internet Yo&apos;q</translation>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="138"/>
@@ -1964,10 +1972,8 @@ Uni keyinchalik QURILMA &gt; TIZIM &gt; PIN SOZLAMALARI bo'limida o'zgartirishin
         <translation>Sinxronlashtirish</translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="96"/>
-        <location filename="../qml/NodoStatusScreen.qml" line="319"/>
         <source>Update available</source>
-        <translation>Yangilanish mavjud</translation>
+        <translation type="vanished">Yangilanish mavjud</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="258"/>
@@ -1975,15 +1981,12 @@ Uni keyinchalik QURILMA &gt; TIZIM &gt; PIN SOZLAMALARI bo'limida o'zgartirishin
         <translation>Versiya</translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="318"/>
         <source>Update</source>
-        <translation>Yangilash</translation>
+        <translation type="vanished">Yangilash</translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="96"/>
-        <location filename="../qml/NodoStatusScreen.qml" line="319"/>
         <source>Up to date</source>
-        <translation>Eng so'nggi</translation>
+        <translation type="vanished">Eng so&apos;nggi</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="219"/>
@@ -1993,12 +1996,12 @@ Uni keyinchalik QURILMA &gt; TIZIM &gt; PIN SOZLAMALARI bo'limida o'zgartirishin
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="246"/>
         <source>Height</source>
-        <translation>Bo'yi</translation>
+        <translation>Bo&apos;yi</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="270"/>
         <source>Seeds</source>
-        <translation>Urug'lar</translation>
+        <translation>Urug&apos;lar</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="282"/>
@@ -2120,7 +2123,7 @@ Uni keyinchalik QURILMA &gt; TIZIM &gt; PIN SOZLAMALARI bo'limida o'zgartirishin
     <message>
         <location filename="../qml/NodoTimezones.qml" line="6"/>
         <source>(UTC +00:00) Greenwich Mean Time (GMT)</source>
-        <translation>(UTC +00:00) Grenvich O'rtacha Vaqti (GMT)</translation>
+        <translation>(UTC +00:00) Grenvich O&apos;rtacha Vaqti (GMT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="7"/>
@@ -2145,12 +2148,12 @@ Uni keyinchalik QURILMA &gt; TIZIM &gt; PIN SOZLAMALARI bo'limida o'zgartirishin
     <message>
         <location filename="../qml/NodoTimezones.qml" line="11"/>
         <source>(UTC +04:00) Gulf Standard Time (GST)</source>
-        <translation>(UTC +04:00) Ko'rfaz Standart Vaqti (GST)</translation>
+        <translation>(UTC +04:00) Ko&apos;rfaz Standart Vaqti (GST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="12"/>
         <source>(UTC +04:30) Afghanistan Time (AFT)</source>
-        <translation>(UTC +04:30) Afg'oniston Vaqti (AFT)</translation>
+        <translation>(UTC +04:30) Afg&apos;oniston Vaqti (AFT)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="13"/>
@@ -2190,7 +2193,7 @@ Uni keyinchalik QURILMA &gt; TIZIM &gt; PIN SOZLAMALARI bo'limida o'zgartirishin
     <message>
         <location filename="../qml/NodoTimezones.qml" line="20"/>
         <source>(UTC +08:45) Australian Central Western Standard Time (ACWST)</source>
-        <translation>(UTC +08:45) Avstraliyaning Markaziy G'arbiy Standart Vaqti (ACWST)</translation>
+        <translation>(UTC +08:45) Avstraliyaning Markaziy G&apos;arbiy Standart Vaqti (ACWST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="21"/>
@@ -2285,7 +2288,7 @@ Uni keyinchalik QURILMA &gt; TIZIM &gt; PIN SOZLAMALARI bo'limida o'zgartirishin
     <message>
         <location filename="../qml/NodoTimezones.qml" line="39"/>
         <source>(UTC -07:00) Mountain Standard Time (MST)</source>
-        <translation>(UTC -07:00) Tog' Standart Vaqti (MST)</translation>
+        <translation>(UTC -07:00) Tog&apos; Standart Vaqti (MST)</translation>
     </message>
     <message>
         <location filename="../qml/NodoTimezones.qml" line="40"/>
@@ -2329,7 +2332,7 @@ Uni keyinchalik QURILMA &gt; TIZIM &gt; PIN SOZLAMALARI bo'limida o'zgartirishin
         <location filename="../qml/main.qml" line="127"/>
         <source>Shutdown in 5 seconds.
 Release to Cancel.</source>
-        <translation>5 soniyadan so'ng o'chadi.
+        <translation>5 soniyadan so&apos;ng o&apos;chadi.
 Bekor Qilish uchun tugatish.</translation>
     </message>
 </context>

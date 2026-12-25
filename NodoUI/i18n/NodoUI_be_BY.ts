@@ -4,138 +4,146 @@
 <context>
     <name>DeviceDisplayScreen</name>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="35"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="36"/>
         <source>Brightness</source>
         <translation>Яркасць</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="73"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="74"/>
         <source>Night Mode</source>
         <translation>Начны Рэжым</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="209"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="210"/>
         <source>Screensaver</source>
         <translation>Захавальнік Экрана</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="228"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="229"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="250"/>
         <source>Digital Clock</source>
         <translation>Лічбавы Гадзіннік</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="105"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="106"/>
         <source>Flip Display</source>
         <translation>Пераключыць Дысплей</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="175"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="176"/>
         <source>Sync Dot</source>
         <translation>Сінхронная Кропка</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="525"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="535"/>
         <source>News</source>
         <translation>Навіны</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="228"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="444"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="229"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="250"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="454"/>
         <source>Price Ticker</source>
         <translation>Кошт</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="228"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="229"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="250"/>
         <source>Analog Clock Classic</source>
         <translation>Аналагавы Гадзіннік Класічны</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="228"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="229"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="250"/>
         <source>Analog Clock Modern</source>
         <translation>Сучасны Аналагавы Гадзіннік</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="228"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="229"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="250"/>
         <source>Display Off</source>
         <translation>Выключыць Дысплей</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="224"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="228"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="244"/>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="249"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="229"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="250"/>
         <source>None</source>
         <translation>Нічога</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="270"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="225"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="229"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="245"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="250"/>
+        <source>Analog Clock Numeral</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="271"/>
         <source>Start after</source>
         <translation>Пачаць пасля</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="289"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="290"/>
         <source>minutes</source>
         <translation>хвіліны</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="314"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="315"/>
         <source>Language</source>
         <translation>Мова</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="346"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="356"/>
         <source>Keyboard</source>
         <translation>Клавіятура</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="380"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="390"/>
         <source>24-Hour Time</source>
         <translation>24-Гадзінны Час</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="410"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="420"/>
         <source>Time Zone</source>
         <translation>Часны Пояс</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="474"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="484"/>
         <source>Currency</source>
         <translation>Валюта</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="546"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="556"/>
         <source>MANAGE</source>
         <translation>КІРАВАЦЬ</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="357"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="367"/>
         <source>QWERTY</source>
         <translation>QWERTY</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="357"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="367"/>
         <source>QWERTZ</source>
         <translation>QWERTZ</translation>
     </message>
     <message>
-        <location filename="../qml/DeviceDisplayScreen.qml" line="357"/>
+        <location filename="../qml/DeviceDisplayScreen.qml" line="367"/>
         <source>AZERTY</source>
         <translation>AZERTY</translation>
     </message>
@@ -391,22 +399,22 @@
 <context>
     <name>MoneroLWSActiveScreenDelegate</name>
     <message>
-        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="55"/>
+        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="52"/>
         <source>Height</source>
         <translation>Рост</translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="76"/>
+        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="73"/>
         <source>RESCAN</source>
         <translation>Перасканаваць</translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="102"/>
+        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="99"/>
         <source>DEACTIVATE</source>
         <translation>Дэактываваць</translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="66"/>
+        <location filename="../qml/MoneroLWSActiveScreenDelegate.qml" line="63"/>
         <source>Rescan Height</source>
         <translation>Перасканаваць вышыню</translation>
     </message>
@@ -478,12 +486,12 @@
         <translation>Рост</translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="68"/>
+        <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="65"/>
         <source>REACTIVATE</source>
         <translation>АДНАВІЦЬ</translation>
     </message>
     <message>
-        <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="83"/>
+        <location filename="../qml/MoneroLWSInactiveScreenDelegate.qml" line="80"/>
         <source>DELETE</source>
         <translation>ВЫДАЛІЦЬ</translation>
     </message>
@@ -828,7 +836,7 @@
 
 Blocking the IP addresses by default is technically possible, but it would set a precedent of blocking IP addresses by a decision making process that is not decentralized. MRL has decided to ask node operators to block these IP addresses voluntarily instead of by default. We recommend enabling all banlists until a more permanent solution can be found.
 
-More info on this issue and FAQs can be found on Monero's Official Repo:
+More info on this issue and FAQs can be found on Monero&apos;s Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
         <translation>Даследчая лабараторыя Манера (MRL) вырашыла рэкамендаваць усім аператарам вузлоў Манера ўключыць спіс забароны IP-адрасоў падазроных шпіёнскіх вузлоў. Шпіёнскія вузлы могуць знізіць канфідэнцыяльнасць карыстальнікаў Манера.
 
@@ -1363,7 +1371,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="87"/>
         <source>Myanmar Kyat</source>
-        <translation>М'янманскі К'ят</translation>
+        <translation>М&apos;янманскі К&apos;ят</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="88"/>
@@ -1458,7 +1466,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="106"/>
         <source>Vietnamese Dong</source>
-        <translation>В'етнамскі Донг</translation>
+        <translation>В&apos;етнамскі Донг</translation>
     </message>
     <message>
         <location filename="../qml/NodoCurrencies.qml" line="107"/>
@@ -1526,11 +1534,11 @@ The Admin Password is used to connect to Nodo remotely via SSH. It can be change
 
 Blocking the IP addresses by default is technically possible, but it would set a precedent of blocking IP addresses by a decision making process that is not decentralized. MRL has decided to ask node operators to block these IP addresses voluntarily instead of by default. We recommend enabling all banlists until a more permanent solution can be found.
 
-More info on this issue and FAQs can be found on Monero's Official Repo:
+More info on this issue and FAQs can be found on Monero&apos;s Official Repo:
 https://github.com/monero-project/meta/issues/1124</source>
         <translation>Даследчая лабараторыя Monero (MRL) вырашыла рэкамендаваць усім аператарам вузлоў Манера ўключыць спіс забароны IP-адрасоў падазроных шпіёнскіх вузлоў. Шпіёнскія вузлы могуць знізіць канфідэнцыяльнасць карыстальнікаў Манера.
 
-Блакіроўка IP-адрасоў па змаўчанні тэхнічна магчымая, але гэта створыць прэцэдэнт блакіроўкі IP-адрасоў шляхам прыняцця рашэнняў, якія не з'яўляюцца дэцэнтралізаванымі. MRL вырашыла папрасіць аператараў вузлоў блакіраваць гэтыя IP-адрасы добраахвотна, а не па змаўчанні. Мы рэкамендуем уключаць усе спісы забароны да таго часу, пакуль не будзе знойдзена больш пастаяннае рашэнне.
+Блакіроўка IP-адрасоў па змаўчанні тэхнічна магчымая, але гэта створыць прэцэдэнт блакіроўкі IP-адрасоў шляхам прыняцця рашэнняў, якія не з&apos;яўляюцца дэцэнтралізаванымі. MRL вырашыла папрасіць аператараў вузлоў блакіраваць гэтыя IP-адрасы добраахвотна, а не па змаўчанні. Мы рэкамендуем уключаць усе спісы забароны да таго часу, пакуль не будзе знойдзена больш пастаяннае рашэнне.
 
 Больш інфармацыі па гэтым пытанні і адказы на частыя пытанні можна знайсці ў афіцыйным рэпазіторыі Манера:
 https://github.com/monero-project/meta/issues/1124</translation>
@@ -1818,7 +1826,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="89"/>
-        <source>Input field can't be empty!</source>
+        <source>Input field can&apos;t be empty!</source>
         <translation>Паласа ўводу не можа быць пустой!</translation>
     </message>
     <message>
@@ -1899,7 +1907,7 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
     </message>
     <message>
         <location filename="../qml/NodoMessages.qml" line="118"/>
-        <source>IP couldn't be read!</source>
+        <source>IP couldn&apos;t be read!</source>
         <translation>IP не змаглі прачытаць!</translation>
     </message>
     <message>
@@ -1964,10 +1972,8 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <translation>Сінхранізацыя</translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="96"/>
-        <location filename="../qml/NodoStatusScreen.qml" line="319"/>
         <source>Update available</source>
-        <translation>Даступнае абнаўленне</translation>
+        <translation type="vanished">Даступнае абнаўленне</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="258"/>
@@ -1975,15 +1981,12 @@ It can be changed later on DEVICE &gt; SYSTEM &gt; PIN SETTINGS.</source>
         <translation>Версія</translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="318"/>
         <source>Update</source>
-        <translation>Абнаўленне</translation>
+        <translation type="vanished">Абнаўленне</translation>
     </message>
     <message>
-        <location filename="../qml/NodoStatusScreen.qml" line="96"/>
-        <location filename="../qml/NodoStatusScreen.qml" line="319"/>
         <source>Up to date</source>
-        <translation>Актуальна</translation>
+        <translation type="vanished">Актуальна</translation>
     </message>
     <message>
         <location filename="../qml/NodoStatusScreen.qml" line="219"/>
