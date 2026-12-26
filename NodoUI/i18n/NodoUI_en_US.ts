@@ -861,7 +861,7 @@ https://github.com/monero-project/meta/issues/1124</translation>
     <message>
         <location filename="../qml/NodeClearnetScreen.qml" line="175"/>
         <source>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</source>
-        <translation>Enable Hidden RPC with NODO &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</translation>
+        <translation>Enable Hidden RPC with NODE &gt; TOR &gt; Route All Through Tor, to fully anonymize the Monero Daemon.</translation>
     </message>
 </context>
 <context>
