@@ -60,7 +60,7 @@ Item {
         }
 
         Image {
-            id: clock_face_image_classic
+            id: clock_face_image_numeral
             x: 0
             y: 0
             width: parent.width
